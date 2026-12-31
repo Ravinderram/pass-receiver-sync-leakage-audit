@@ -259,9 +259,9 @@ MASELLA_MIN_BALL_PASSER_M = 0.3
 # Absolute path to your downloaded copy of the IDSSE dataset. Set it here, or
 # leave it None and export IDSSE_DATA_DIR instead. Examples:
 #
-#   IDSSE_LOCAL_DATA_DIR = r"C:\Users\ranjit\Downloads\IDSSE"
-#   IDSSE_LOCAL_DATA_DIR = "/home/ranjit/Downloads/IDSSE"
-#   IDSSE_LOCAL_DATA_DIR = "/Users/ranjit/Downloads/IDSSE"
+#   IDSSE_LOCAL_DATA_DIR = r"C:\Users\name\Downloads\IDSSE"
+#   IDSSE_LOCAL_DATA_DIR = "/home/name/Downloads/IDSSE"
+#   IDSSE_LOCAL_DATA_DIR = "/Users/name/Downloads/IDSSE"
 #
 # The folder is read recursively and is NEVER written to. Layout does not
 # matter: step0_inspect_local_data.py finds the files by inspecting them.
@@ -270,7 +270,7 @@ MASELLA_MIN_BALL_PASSER_M = 0.3
 # not import floodlight's downloader, and netguard.py blocks outbound sockets
 # during the run, so a download cannot happen even by accident. A missing match
 # is an error, never a download.
-IDSSE_LOCAL_DATA_DIR =r"C:\Users\USER\Downloads\IDSS"
+IDSSE_LOCAL_DATA_DIR = None
 
 # resolved path, environment variable included
 IDSSE_LOCAL_DIR = (IDSSE_LOCAL_DATA_DIR or _os.environ.get("IDSSE_DATA_DIR")

@@ -1,0 +1,49 @@
+{
+ "fold": 1,
+ "test_match": "J03WPY",
+ "early_stopping_match": "J03WOH",
+ "training_matches": [
+  "J03WQQ",
+  "J03WOY",
+  "J03WR9",
+  "J03WMX",
+  "J03WN1"
+ ],
+ "independently_selected_offset": null,
+ "selection_result": "NO QUALIFYING OFFSET",
+ "lead_times_to_report_s": [
+  0.0,
+  0.2,
+  0.4,
+  0.8,
+  1.2
+ ],
+ "published_reference_offset_s": 0.4,
+ "secondary_tolerance_selections": {
+  "1 points": "NO QUALIFYING OFFSET",
+  "2 points": "NO QUALIFYING OFFSET",
+  "3 points": "NO QUALIFYING OFFSET",
+  "5 points": "0.20"
+ },
+ "passes": {
+  "training": 3064,
+  "early_stopping": 503,
+  "test": 659
+ },
+ "pretraining_matches": [
+  "J03WQQ",
+  "J03WOY",
+  "J03WR9",
+  "J03WMX",
+  "J03WN1"
+ ],
+ "standardisation_fitted_on": [
+  "J03WQQ",
+  "J03WOY",
+  "J03WR9",
+  "J03WMX",
+  "J03WN1"
+ ],
+ "sample_filter": "eligible_all_primary in configurations/phase_03_eligible_passes.csv",
+ "fitted_weights": null
+}

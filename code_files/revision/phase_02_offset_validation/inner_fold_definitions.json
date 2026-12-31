@@ -1,0 +1,548 @@
+[
+ {
+  "outer_fold": 1,
+  "inner_fold": 1,
+  "outer_test": "J03WPY",
+  "validation": "J03WOH",
+  "development": [
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 1,
+  "inner_fold": 2,
+  "outer_test": "J03WPY",
+  "validation": "J03WQQ",
+  "development": [
+   "J03WOH",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 1,
+  "inner_fold": 3,
+  "outer_test": "J03WPY",
+  "validation": "J03WOY",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 1,
+  "inner_fold": 4,
+  "outer_test": "J03WPY",
+  "validation": "J03WR9",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 1,
+  "inner_fold": 5,
+  "outer_test": "J03WPY",
+  "validation": "J03WMX",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 1,
+  "inner_fold": 6,
+  "outer_test": "J03WPY",
+  "validation": "J03WN1",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 2,
+  "inner_fold": 1,
+  "outer_test": "J03WOH",
+  "validation": "J03WPY",
+  "development": [
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 2,
+  "inner_fold": 2,
+  "outer_test": "J03WOH",
+  "validation": "J03WQQ",
+  "development": [
+   "J03WPY",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 2,
+  "inner_fold": 3,
+  "outer_test": "J03WOH",
+  "validation": "J03WOY",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 2,
+  "inner_fold": 4,
+  "outer_test": "J03WOH",
+  "validation": "J03WR9",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WOY",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 2,
+  "inner_fold": 5,
+  "outer_test": "J03WOH",
+  "validation": "J03WMX",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 2,
+  "inner_fold": 6,
+  "outer_test": "J03WOH",
+  "validation": "J03WN1",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 3,
+  "inner_fold": 1,
+  "outer_test": "J03WQQ",
+  "validation": "J03WPY",
+  "development": [
+   "J03WOH",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 3,
+  "inner_fold": 2,
+  "outer_test": "J03WQQ",
+  "validation": "J03WOH",
+  "development": [
+   "J03WPY",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 3,
+  "inner_fold": 3,
+  "outer_test": "J03WQQ",
+  "validation": "J03WOY",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 3,
+  "inner_fold": 4,
+  "outer_test": "J03WQQ",
+  "validation": "J03WR9",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WOY",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 3,
+  "inner_fold": 5,
+  "outer_test": "J03WQQ",
+  "validation": "J03WMX",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WOY",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 3,
+  "inner_fold": 6,
+  "outer_test": "J03WQQ",
+  "validation": "J03WN1",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 4,
+  "inner_fold": 1,
+  "outer_test": "J03WOY",
+  "validation": "J03WPY",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 4,
+  "inner_fold": 2,
+  "outer_test": "J03WOY",
+  "validation": "J03WOH",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 4,
+  "inner_fold": 3,
+  "outer_test": "J03WOY",
+  "validation": "J03WQQ",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 4,
+  "inner_fold": 4,
+  "outer_test": "J03WOY",
+  "validation": "J03WR9",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 4,
+  "inner_fold": 5,
+  "outer_test": "J03WOY",
+  "validation": "J03WMX",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 4,
+  "inner_fold": 6,
+  "outer_test": "J03WOY",
+  "validation": "J03WN1",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WR9",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 5,
+  "inner_fold": 1,
+  "outer_test": "J03WR9",
+  "validation": "J03WPY",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 5,
+  "inner_fold": 2,
+  "outer_test": "J03WR9",
+  "validation": "J03WOH",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WOY",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 5,
+  "inner_fold": 3,
+  "outer_test": "J03WR9",
+  "validation": "J03WQQ",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WOY",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 5,
+  "inner_fold": 4,
+  "outer_test": "J03WR9",
+  "validation": "J03WOY",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 5,
+  "inner_fold": 5,
+  "outer_test": "J03WR9",
+  "validation": "J03WMX",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 5,
+  "inner_fold": 6,
+  "outer_test": "J03WR9",
+  "validation": "J03WN1",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 6,
+  "inner_fold": 1,
+  "outer_test": "J03WMX",
+  "validation": "J03WPY",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 6,
+  "inner_fold": 2,
+  "outer_test": "J03WMX",
+  "validation": "J03WOH",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 6,
+  "inner_fold": 3,
+  "outer_test": "J03WMX",
+  "validation": "J03WQQ",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WOY",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 6,
+  "inner_fold": 4,
+  "outer_test": "J03WMX",
+  "validation": "J03WOY",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 6,
+  "inner_fold": 5,
+  "outer_test": "J03WMX",
+  "validation": "J03WR9",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WN1"
+  ]
+ },
+ {
+  "outer_fold": 6,
+  "inner_fold": 6,
+  "outer_test": "J03WMX",
+  "validation": "J03WN1",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9"
+  ]
+ },
+ {
+  "outer_fold": 7,
+  "inner_fold": 1,
+  "outer_test": "J03WN1",
+  "validation": "J03WPY",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 7,
+  "inner_fold": 2,
+  "outer_test": "J03WN1",
+  "validation": "J03WOH",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 7,
+  "inner_fold": 3,
+  "outer_test": "J03WN1",
+  "validation": "J03WQQ",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 7,
+  "inner_fold": 4,
+  "outer_test": "J03WN1",
+  "validation": "J03WOY",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WR9",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 7,
+  "inner_fold": 5,
+  "outer_test": "J03WN1",
+  "validation": "J03WR9",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WMX"
+  ]
+ },
+ {
+  "outer_fold": 7,
+  "inner_fold": 6,
+  "outer_test": "J03WN1",
+  "validation": "J03WMX",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9"
+  ]
+ }
+]

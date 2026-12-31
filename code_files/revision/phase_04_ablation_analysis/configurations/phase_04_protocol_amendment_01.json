@@ -1,0 +1,66 @@
+{
+ "amendment": 1,
+ "date": "2026-12-30T11:40:32",
+ "base_protocol_sha256": "c13deda41adc903715b629f6e0cc49188d9be6d26013489f0c93d5843fd753e1",
+ "reason": "Experiments that the Phase 4 request asks for or that close a gap found in the feature audit, but that are not in the manifest. Written before any Phase 4 training.",
+ "GB2": {
+  "status": "primary family E",
+  "what": "gradient boosting with the original eight features, player velocity features and 16 ball features; original hyperparameters; same training matches, passes and ten seeds",
+  "runs": "35 jobs with ten fits each"
+ },
+ "GB1V": {
+  "status": "supplementary",
+  "what": "the same without the 16 ball features. GB2 minus GB1V shows the ball features alone; R1 minus GB1V compares two methods that both have no ball information",
+  "runs": "35 jobs with ten fits each"
+ },
+ "R1R": {
+  "status": "supplementary",
+  "what": "rule R1 without pretraining. Pretraining windows are chosen with the ball, and the nearest player to the ball gets the passer place. R1R does not have this path.",
+  "offsets": [
+   0.0,
+   0.2,
+   0.4,
+   0.8,
+   1.2
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "S2": {
+  "status": "supplementary",
+  "what": "rule R1 with the four other filters, to see whether the ball information gap depends on the filter",
+  "offsets": [
+   0.0,
+   0.4
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ]
+ },
+ "masks": {
+  "I4": "ball object absent, distance to ball kept: the ball token mask of the submitted paper (called I1 in the Phase 4 request)",
+  "I5": "ball object absent, distance to ball = mean of the training matches: the second mask of the submitted paper (called I2 in the request)",
+  "I6": "rule R3",
+  "I7": "rule R5"
+ },
+ "S1_masks": "I1 on the S1 models",
+ "mask_names": {
+  "request I1": "I4",
+  "request I2": "I1 (zero, matches R1) and I5 (training mean)",
+  "request I3": "I2"
+ },
+ "analysis": {
+  "supplementary": [
+   "R1R minus R1 (three seeds)",
+   "GB2 minus GB1V",
+   "R1 minus GB1V",
+   "I4 and I5 drops",
+   "S2 gaps against the 9-frame gap with the same three seeds"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+﻿match_id,tracking_hz,open_play_passes,completed_with_team_mate_receiver,excluded_not_completed,excluded_unmapped_player,traced_to_one_xml_event,eligible_at_all_primary_offsets,excluded_window_too_early,reason_for_exclusion,windows_with_missing_values_primary,duplicate_inputs,ambiguous_receiver_labels,passes_sharing_a_frame,stationary_ball_at_emitted_frame,windows_0.0s,windows_0.2s,windows_0.4s,windows_0.8s,windows_1.2s
+J03WPY,25.0,798.0,659.0,139.0,0.0,659.0,659.0,0.0,open play but not completed; window would start before the half,0.0,2.0,2.0,20.0,18.0,659.0,659.0,659.0,659.0,659.0
+J03WOH,25.0,667.0,503.0,164.0,0.0,503.0,503.0,0.0,open play but not completed; window would start before the half,0.0,0.0,0.0,13.0,15.0,503.0,503.0,503.0,503.0,503.0
+J03WQQ,25.0,829.0,670.0,159.0,0.0,670.0,669.0,1.0,open play but not completed; window would start before the half,0.0,4.0,0.0,18.0,34.0,670.0,670.0,670.0,669.0,669.0
+J03WOY,25.0,760.0,566.0,194.0,0.0,566.0,566.0,0.0,open play but not completed; window would start before the half,0.0,0.0,0.0,8.0,23.0,566.0,566.0,566.0,566.0,566.0
+J03WR9,25.0,815.0,655.0,160.0,0.0,655.0,654.0,1.0,open play but not completed; window would start before the half,0.0,4.0,4.0,13.0,17.0,655.0,655.0,655.0,655.0,654.0
+J03WMX,25.0,883.0,722.0,161.0,0.0,722.0,721.0,1.0,open play but not completed; window would start before the half,0.0,4.0,4.0,30.0,14.0,722.0,722.0,722.0,722.0,721.0
+J03WN1,25.0,629.0,455.0,174.0,0.0,455.0,454.0,1.0,open play but not completed; window would start before the half,0.0,2.0,2.0,6.0,13.0,455.0,455.0,454.0,454.0,454.0
+ALL,25.0,5381.0,4230.0,1151.0,0.0,4230.0,4226.0,4.0,,0.0,16.0,12.0,108.0,134.0,4230.0,4230.0,4229.0,4228.0,4226.0

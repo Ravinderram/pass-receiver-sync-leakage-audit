@@ -1,0 +1,10 @@
+﻿setting,label,kind,mirror_train,tta,space,edge,pretrain,pertype,inputs,training_run,shares_weights_run_with,new_networks,new_encoders,epoch_selection,in_size_curve
+plain,Plain reference,reference,no,no,no,no,no,no,"11 columns, pressure and ball distance set to 0",plain,tta,350,0,"validation match, without averaging",yes
+mirror,Train mirroring,individual,yes,no,no,no,no,no,"11 columns, pressure and ball distance set to 0",mirror,both,350,0,"validation match, without averaging",yes
+tta,Test-time averaging,individual,no,yes,no,no,no,no,"11 columns, pressure and ball distance set to 0",plain,plain,0,0,"validation match, with averaging",no
+both,Both mirror settings,composite,yes,yes,no,no,no,no,"11 columns, pressure and ball distance set to 0",mirror,mirror,0,0,"validation match, with averaging",no
+space,Space features,individual,no,no,yes,no,no,no,11 features,space,none,350,0,"validation match, without averaging",yes
+edge,Edge attention,individual,no,no,no,yes,no,no,"11 columns, pressure and ball distance set to 0",edge,none,350,0,"validation match, without averaging",no
+pretrain,Pretraining,individual,no,no,no,no,yes,no,"11 columns, pressure and ball distance set to 0",pretrain,none,350,350,"validation match, without averaging",yes
+pertype,Per-type normalisation,individual,no,no,no,no,no,yes,"11 columns, pressure and ball distance set to 0",pertype,none,350,0,"validation match, without averaging",no
+everything,Everything (= Phase 3 full model),composite,yes,yes,yes,yes,yes,yes,11 features,Phase 3 full model,none,0,0,"validation match, with averaging",yes

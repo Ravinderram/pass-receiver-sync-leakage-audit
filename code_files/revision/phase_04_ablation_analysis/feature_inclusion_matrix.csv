@@ -1,0 +1,9 @@
+﻿experiments,role and presence flags,"player positions, 13 steps",distance to nearest opponent,player velocity,"ball position, last step","ball position, 12 earlier steps",ball velocity,distance to ball,ball in attention,start weights
+"full (Phase 3), R6, S1",yes,yes,yes,yes,yes,yes,yes,yes,yes,own encoder (R6: none)
+"R1, R1R, S2, I1",yes,yes,yes,yes,no,no,no,no,no,own ball-free encoder (R1R: none; I1: frozen Phase 3 model)
+"R2, I2",yes,yes,yes,yes,yes,yes,no,yes,yes,own encoder (I2: frozen Phase 3 model)
+"R3, I6",yes,yes,yes,no,yes,yes,yes,yes,yes,own encoder (I6: frozen Phase 3 model)
+"R4, I3",yes,yes,yes,no,yes,yes,no,yes,yes,own encoder (I3: frozen Phase 3 model)
+"R5, I7",yes,yes,yes,yes,yes,no,no,"yes, static ball",yes,own encoder (I7: frozen Phase 3 model)
+I4,yes,yes,yes,yes,no,no,no,yes,no,frozen Phase 3 model
+I5,yes,yes,yes,yes,no,no,no,no (training mean),no,frozen Phase 3 model

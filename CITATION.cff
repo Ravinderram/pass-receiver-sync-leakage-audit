@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Synchronisation and Leakage in Pass-Receiver Prediction: code and results"
+type: software
+version: 2.0.0
+license: MIT
+repository-code: "https://github.com/Ravinderram/pass-receiver-sync-leakage-audit"
+authors:
+  - family-names: Singh
+    given-names: Ranjit

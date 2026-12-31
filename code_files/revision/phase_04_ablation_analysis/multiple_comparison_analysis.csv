@@ -1,0 +1,29 @@
+﻿family,comparison,offset_s,tests_in_family,mean_points,p_sign_flip,p_holm,smallest_possible_p_holm,below_0_05_after_holm,reading
+A,full minus R1,0.0,5.0,6.16966784358287,0.015625,0.078125,0.078125,False,consistent
+A,full minus R1,0.2,5.0,3.257963693379982,0.015625,0.078125,0.078125,False,consistent
+A,full minus R1,0.4,5.0,2.955550608725587,0.015625,0.078125,0.078125,False,consistent
+A,full minus R1,0.8,5.0,2.219729189063656,0.0625,0.125,0.078125,False,uncertain
+A,full minus R1,1.2,5.0,1.62181175296095,0.0625,0.125,0.078125,False,uncertain
+B,full minus R2,0.0,5.0,0.05894993149559943,0.78125,1.0,0.078125,False,uncertain
+B,full minus R2,0.2,5.0,-0.17466375252909885,0.203125,1.0,0.078125,False,uncertain
+B,full minus R2,0.4,5.0,-0.0839879769992234,0.609375,1.0,0.078125,False,uncertain
+B,full minus R2,0.8,5.0,-0.30138821410109534,0.203125,1.0,0.078125,False,uncertain
+B,full minus R2,1.2,5.0,0.019462865675462827,0.796875,1.0,0.078125,False,uncertain
+C,R1 minus I1,0.0,5.0,53.71644096357847,0.015625,0.078125,0.078125,False,consistent
+C,R1 minus I1,0.2,5.0,54.00367937481508,0.015625,0.078125,0.078125,False,consistent
+C,R1 minus I1,0.4,5.0,52.303329360650636,0.015625,0.078125,0.078125,False,consistent
+C,R1 minus I1,0.8,5.0,44.015965534654576,0.015625,0.078125,0.078125,False,consistent
+C,R1 minus I1,1.2,5.0,37.99663373569331,0.015625,0.078125,0.078125,False,consistent
+D,full minus R6,0.0,5.0,0.8077704990641701,0.046875,0.09375,0.078125,False,uncertain
+D,full minus R6,0.2,5.0,0.8641638896682489,0.015625,0.078125,0.078125,False,consistent
+D,full minus R6,0.4,5.0,1.6835233523482402,0.015625,0.078125,0.078125,False,consistent
+D,full minus R6,0.8,5.0,0.3864945719310406,0.1875,0.1875,0.078125,False,uncertain
+D,full minus R6,1.2,5.0,0.6046830184095052,0.03125,0.09375,0.078125,False,uncertain
+E,full minus GB2,0.0,5.0,4.286561607780818,0.015625,0.078125,0.078125,False,consistent
+E,full minus GB2,0.2,5.0,6.026636451010197,0.015625,0.078125,0.078125,False,consistent
+E,full minus GB2,0.4,5.0,5.181967902630769,0.015625,0.078125,0.078125,False,consistent
+E,full minus GB2,0.8,5.0,1.8958040942780081,0.015625,0.078125,0.078125,False,consistent
+E,full minus GB2,1.2,5.0,2.4826864222068967,0.015625,0.078125,0.078125,False,consistent
+F,cross-offset drop: full minus R1,0.4,3.0,3.4516130359306048,0.03125,0.0625,0.046875,False,uncertain
+F,cross-offset drop: full minus R2,0.4,3.0,0.2319234367914718,0.359375,0.359375,0.046875,False,uncertain
+F,cross-offset drop: full minus R5,0.4,3.0,2.5271970576544835,0.015625,0.046875,0.046875,True,consistent

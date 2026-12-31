@@ -1,0 +1,54 @@
+﻿family,comparison,mean_difference,matches_positive,p_raw,p_holm,smallest_possible_p_holm,interpretation
+primary,"ball direction - nearest, 0.0 s",0.12132614021120304,7,0.015625,0.078125,0.078125,not below 5% after Holm; this is not evidence of equality or of no leakage
+primary,"ball direction - nearest, 0.2 s",0.04461619647044322,6,0.046875,0.140625,0.078125,not below 5% after Holm; this is not evidence of equality or of no leakage
+primary,"ball direction - nearest, 0.4 s",0.04842859379464681,6,0.03125,0.125,0.078125,not below 5% after Holm; this is not evidence of equality or of no leakage
+primary,"ball direction - nearest, 0.8 s",0.03858371056443669,6,0.0625,0.140625,0.078125,not below 5% after Holm; this is not evidence of equality or of no leakage
+primary,"ball direction - nearest, 1.2 s",0.027211811680684723,5,0.125,0.140625,0.078125,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary A,excess at 0.0 s - excess at 0.4 s,0.07289754641655621,7,0.015625,0.0625,0.0625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary A,excess at 0.2 s - excess at 0.4 s,-0.003812397324203592,2,0.4375,0.4375,0.0625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary A,excess at 0.8 s - excess at 0.4 s,-0.009844883230210119,0,0.015625,0.0625,0.0625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary A,excess at 1.2 s - excess at 0.4 s,-0.02121678211396209,1,0.03125,0.0625,0.0625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"passer direction - nearest, 0.0 s",0.11127059448321089,7,0.015625,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"passer direction - nearest, 0.2 s",0.10536588219267992,7,0.015625,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"passer direction - nearest, 0.4 s",0.09173612723968114,7,0.015625,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"passer direction - nearest, 0.8 s",0.06074532208504332,6,0.03125,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"passer direction - nearest, 1.2 s",0.05036562261661951,6,0.046875,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"most advanced - nearest, 0.0 s",-0.20929077071111712,0,0.015625,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"most advanced - nearest, 0.2 s",-0.2004893304232433,0,0.015625,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"most advanced - nearest, 0.4 s",-0.18610636580761544,0,0.015625,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"most advanced - nearest, 0.8 s",-0.17302174238367002,0,0.015625,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary B,"most advanced - nearest, 1.2 s",-0.1573179642363021,0,0.015625,0.15625,0.15625,not below 5% after Holm; this is not evidence of equality or of no leakage
+secondary C,ball direction - nearest at the DataBallPy emitted frame,0.3051470120312158,7,0.015625,0.046875,0.046875,different from zero at 5% after Holm
+secondary C,ball direction - nearest at the own synchroniser emitted frame,0.1211789835562425,7,0.015625,0.046875,0.046875,different from zero at 5% after Holm
+secondary C,"excess of DataBallPy - excess of own synchroniser, emitted frame",0.18396802847497332,7,0.015625,0.046875,0.046875,different from zero at 5% after Holm
+exploratory,"ball direction - nearest, 0.00 s",0.12132614021120304,7,0.015625,0.484375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.04 s",0.09240079395601775,7,0.015625,0.484375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.08 s",0.09439749158362606,7,0.015625,0.484375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.12 s",0.08138984662715432,7,0.015625,0.484375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.16 s",0.05058857051705147,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.20 s",0.04461619647044322,6,0.046875,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.24 s",0.0467545371766741,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.28 s",0.049023244389240155,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.32 s",0.04808818346502709,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.36 s",0.05104025935900945,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.40 s",0.04842859379464681,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.44 s",0.048439347588255875,6,0.046875,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.48 s",0.04951400931450064,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.52 s",0.04891048682157897,6,0.046875,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.56 s",0.05108855575600884,6,0.046875,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.60 s",0.0491964682322889,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.64 s",0.04772210119960294,6,0.046875,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.68 s",0.04771689618592519,6,0.046875,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.72 s",0.04807797176140681,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.76 s",0.042785219905885644,6,0.03125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.80 s",0.03858371056443669,6,0.0625,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.84 s",0.03425542382545833,6,0.0625,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.88 s",0.033202209428320875,6,0.078125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.92 s",0.031188943317557328,6,0.09375,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 0.96 s",0.03202408519590718,6,0.078125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 1.00 s",0.029863481043042237,6,0.078125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 1.04 s",0.029562744787161168,6,0.078125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 1.08 s",0.025237010604326402,6,0.15625,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 1.12 s",0.029995432177622884,6,0.109375,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 1.16 s",0.028086185112668527,5,0.09375,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage
+exploratory,"ball direction - nearest, 1.20 s",0.027211811680684723,5,0.125,0.84375,0.484375,not below 5% after Holm; this is not evidence of equality or of no leakage

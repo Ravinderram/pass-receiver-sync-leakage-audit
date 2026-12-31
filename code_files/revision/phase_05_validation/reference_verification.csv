@@ -1,0 +1,207 @@
+﻿quantity,offset_s,recomputed,reference,tolerance,agrees,source
+Full network,0.0,69.3465211365596,69.3,0.050000001,True,out_of_fold_predictions.parquet
+Full network,0.4,63.81147939918531,63.8,0.050000001,True,out_of_fold_predictions.parquet
+"R1, trained without the ball",0.0,63.17685329297673,63.2,0.050000001,True,R1.parquet
+"R1, trained without the ball",0.4,60.85592879045972,60.9,0.050000001,True,R1.parquet
+GB2,0.0,65.05995952877879,65.1,0.050000001,True,GB2.parquet
+GB2,0.4,58.62951149655453,58.6,0.050000001,True,GB2.parquet
+"GB2, filter causal7, 10 seeds",0.0,65.90320676168825,65.90320676168825,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 10 seeds",0.2,60.388350845912996,60.388350845912996,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 10 seeds",0.4,58.416233265776974,58.416233265776974,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 10 seeds",0.8,53.48697332919152,53.48697332919152,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 10 seeds",1.2,47.074369858821626,47.074369858821626,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 3 seeds",0.0,65.8358781091444,65.8358781091444,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 3 seeds",0.2,60.40431619292354,60.40431619292354,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 3 seeds",0.4,58.403267310599404,58.403267310599404,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 3 seeds",0.8,53.46802678141326,53.46802678141326,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal7, 3 seeds",1.2,47.32489057737055,47.324890577370546,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal7, 3 seeds",0.0,69.84958352576047,69.84958352576047,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal7, 3 seeds",0.2,66.70573815004714,66.70573815004714,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal7, 3 seeds",0.4,64.02967716079611,64.02967716079611,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal7, 3 seeds",0.8,55.61449635218304,55.61449635218304,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal7, 3 seeds",1.2,49.569164913146224,49.56916491314622,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 10 seeds",0.0,64.70087560279654,64.70087560279654,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 10 seeds",0.2,60.3680080704332,60.3680080704332,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 10 seeds",0.4,58.43855951034167,58.43855951034167,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 10 seeds",0.8,52.86594023538844,52.86594023538844,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 10 seeds",1.2,46.996536110969615,46.996536110969615,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 3 seeds",0.0,64.56431665858489,64.56431665858489,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 3 seeds",0.2,60.4952917594124,60.4952917594124,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 3 seeds",0.4,58.435681206321924,58.435681206321924,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 3 seeds",0.8,52.736300286999835,52.736300286999835,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter causal13, 3 seeds",1.2,47.213303197398886,47.21330319739888,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal13, 3 seeds",0.0,69.3622309686111,69.3622309686111,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal13, 3 seeds",0.2,66.04510547433753,66.04510547433753,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal13, 3 seeds",0.4,63.081125187152956,63.081125187152956,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal13, 3 seeds",0.8,54.87395957238951,54.87395957238951,1e-06,True,filter_gb2_accuracy.csv
+"network, filter causal13, 3 seeds",1.2,49.32371412560638,49.32371412560638,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 10 seeds",0.0,64.02640528645163,64.02640528645163,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 10 seeds",0.2,60.060120188520685,60.060120188520685,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 10 seeds",0.4,58.299975174373216,58.299975174373216,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 10 seeds",0.8,52.51490952146446,52.51490952146446,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 10 seeds",1.2,46.72213729041014,46.72213729041014,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 3 seeds",0.0,64.11488705239739,64.11488705239739,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 3 seeds",0.2,59.96249480848827,59.96249480848827,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 3 seeds",0.4,58.253568681608215,58.253568681608215,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 3 seeds",0.8,52.70125156743657,52.70125156743657,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter cutoff_aware, 3 seeds",1.2,46.81346145259126,46.81346145259126,1e-06,True,filter_gb2_accuracy.csv
+"network, filter cutoff_aware, 3 seeds",0.0,68.07528093217421,68.07528093217421,1e-06,True,filter_gb2_accuracy.csv
+"network, filter cutoff_aware, 3 seeds",0.2,64.9368588047568,64.9368588047568,1e-06,True,filter_gb2_accuracy.csv
+"network, filter cutoff_aware, 3 seeds",0.4,61.04415645649802,61.04415645649802,1e-06,True,filter_gb2_accuracy.csv
+"network, filter cutoff_aware, 3 seeds",0.8,54.30446431841365,54.30446431841365,1e-06,True,filter_gb2_accuracy.csv
+"network, filter cutoff_aware, 3 seeds",1.2,49.5829459013645,49.5829459013645,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 10 seeds",0.0,66.73042386250494,66.73042386250494,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 10 seeds",0.2,60.337710322384616,60.337710322384616,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 10 seeds",0.4,58.9831769124625,58.9831769124625,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 10 seeds",0.8,53.86444489910285,53.86444489910285,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 10 seeds",1.2,47.08841210335123,47.08841210335123,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 3 seeds",0.0,66.70711735325825,66.70711735325825,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 3 seeds",0.2,60.36279952951003,60.36279952951003,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 3 seeds",0.4,58.94969008457186,58.94969008457186,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 3 seeds",0.8,53.973735283023586,53.973735283023586,1e-06,True,filter_gb2_accuracy.csv
+"GB2, filter raw_backward, 3 seeds",1.2,47.04801729017578,47.04801729017577,1e-06,True,filter_gb2_accuracy.csv
+"network, filter raw_backward, 3 seeds",0.0,70.21414878023042,70.21414878023042,1e-06,True,filter_gb2_accuracy.csv
+"network, filter raw_backward, 3 seeds",0.2,66.40252502142533,66.40252502142533,1e-06,True,filter_gb2_accuracy.csv
+"network, filter raw_backward, 3 seeds",0.4,63.68044199434164,63.68044199434164,1e-06,True,filter_gb2_accuracy.csv
+"network, filter raw_backward, 3 seeds",0.8,55.209294387065896,55.209294387065896,1e-06,True,filter_gb2_accuracy.csv
+"network, filter raw_backward, 3 seeds",1.2,49.21544060739505,49.21544060739505,1e-06,True,filter_gb2_accuracy.csv
+"T10 plain, 5 matches",0.0,58.54223165444934,58.54223165444934,1e-06,True,ablation_table_accuracy.csv
+"T10 plain, 5 matches",0.2,55.86925285004902,55.86925285004902,1e-06,True,ablation_table_accuracy.csv
+"T10 plain, 5 matches",0.4,53.469351732266034,53.469351732266034,1e-06,True,ablation_table_accuracy.csv
+"T10 plain, 5 matches",0.8,44.70591077925318,44.70591077925318,1e-06,True,ablation_table_accuracy.csv
+"T10 plain, 5 matches",1.2,39.75047322346659,39.75047322346659,1e-06,True,ablation_table_accuracy.csv
+"T10 mirror, 5 matches",0.0,60.02458260246263,60.02458260246263,1e-06,True,ablation_table_accuracy.csv
+"T10 mirror, 5 matches",0.2,57.70589637091138,57.70589637091138,1e-06,True,ablation_table_accuracy.csv
+"T10 mirror, 5 matches",0.4,55.29801058830811,55.29801058830811,1e-06,True,ablation_table_accuracy.csv
+"T10 mirror, 5 matches",0.8,46.29665303701238,46.29665303701238,1e-06,True,ablation_table_accuracy.csv
+"T10 mirror, 5 matches",1.2,41.80438795998534,41.80438795998534,1e-06,True,ablation_table_accuracy.csv
+"T10 tta, 5 matches",0.0,59.882335175503776,59.882335175503776,1e-06,True,ablation_table_accuracy.csv
+"T10 tta, 5 matches",0.2,57.28865160878065,57.28865160878065,1e-06,True,ablation_table_accuracy.csv
+"T10 tta, 5 matches",0.4,54.82703311423768,54.82703311423768,1e-06,True,ablation_table_accuracy.csv
+"T10 tta, 5 matches",0.8,46.089056337398056,46.08905633739805,1e-06,True,ablation_table_accuracy.csv
+"T10 tta, 5 matches",1.2,41.44768199975309,41.44768199975308,1e-06,True,ablation_table_accuracy.csv
+"T10 both, 5 matches",0.0,60.781939055437775,60.781939055437775,1e-06,True,ablation_table_accuracy.csv
+"T10 both, 5 matches",0.2,58.452014567269316,58.452014567269316,1e-06,True,ablation_table_accuracy.csv
+"T10 both, 5 matches",0.4,56.238898454774436,56.238898454774436,1e-06,True,ablation_table_accuracy.csv
+"T10 both, 5 matches",0.8,47.43212932581052,47.43212932581052,1e-06,True,ablation_table_accuracy.csv
+"T10 both, 5 matches",1.2,42.56907055828991,42.56907055828991,1e-06,True,ablation_table_accuracy.csv
+"T10 space, 5 matches",0.0,65.9907812457986,65.9907812457986,1e-06,True,ablation_table_accuracy.csv
+"T10 space, 5 matches",0.2,63.47639174265055,63.47639174265055,1e-06,True,ablation_table_accuracy.csv
+"T10 space, 5 matches",0.4,59.56785959824212,59.56785959824212,1e-06,True,ablation_table_accuracy.csv
+"T10 space, 5 matches",0.8,51.87635797179839,51.87635797179839,1e-06,True,ablation_table_accuracy.csv
+"T10 space, 5 matches",1.2,46.93282283411399,46.93282283411399,1e-06,True,ablation_table_accuracy.csv
+"T10 edge, 5 matches",0.0,58.507240928436566,58.507240928436566,1e-06,True,ablation_table_accuracy.csv
+"T10 edge, 5 matches",0.2,56.063238848014706,56.063238848014706,1e-06,True,ablation_table_accuracy.csv
+"T10 edge, 5 matches",0.4,53.21882934059641,53.21882934059641,1e-06,True,ablation_table_accuracy.csv
+"T10 edge, 5 matches",0.8,44.76618813211839,44.76618813211838,1e-06,True,ablation_table_accuracy.csv
+"T10 edge, 5 matches",1.2,39.95123007732792,39.95123007732792,1e-06,True,ablation_table_accuracy.csv
+"T10 pretrain, 5 matches",0.0,58.48008873098306,58.48008873098306,1e-06,True,ablation_table_accuracy.csv
+"T10 pretrain, 5 matches",0.2,56.34644447157785,56.34644447157785,1e-06,True,ablation_table_accuracy.csv
+"T10 pretrain, 5 matches",0.4,53.96495950567439,53.96495950567439,1e-06,True,ablation_table_accuracy.csv
+"T10 pretrain, 5 matches",0.8,44.9941736147694,44.9941736147694,1e-06,True,ablation_table_accuracy.csv
+"T10 pretrain, 5 matches",1.2,40.31827962081264,40.31827962081264,1e-06,True,ablation_table_accuracy.csv
+"T10 pertype, 5 matches",0.0,58.320031669832595,58.320031669832595,1e-06,True,ablation_table_accuracy.csv
+"T10 pertype, 5 matches",0.2,56.08352828841012,56.08352828841012,1e-06,True,ablation_table_accuracy.csv
+"T10 pertype, 5 matches",0.4,53.70342468234751,53.70342468234751,1e-06,True,ablation_table_accuracy.csv
+"T10 pertype, 5 matches",0.8,45.19140341301668,45.19140341301668,1e-06,True,ablation_table_accuracy.csv
+"T10 pertype, 5 matches",1.2,40.46040305244159,40.46040305244159,1e-06,True,ablation_table_accuracy.csv
+"T11 plain, 1 matches",0.0,47.3230789281419,47.323078928141896,1e-06,True,training_size_accuracy.csv
+"T11 plain, 1 matches",0.2,44.060628819641614,44.060628819641614,1e-06,True,training_size_accuracy.csv
+"T11 plain, 1 matches",0.4,40.996996833637205,40.9969968336372,1e-06,True,training_size_accuracy.csv
+"T11 plain, 1 matches",0.8,34.62994471834228,34.62994471834228,1e-06,True,training_size_accuracy.csv
+"T11 plain, 1 matches",1.2,32.32956393919347,32.32956393919347,1e-06,True,training_size_accuracy.csv
+"T11 plain, 2 matches",0.0,53.09821810698866,53.09821810698866,1e-06,True,training_size_accuracy.csv
+"T11 plain, 2 matches",0.2,51.501801283202816,51.501801283202816,1e-06,True,training_size_accuracy.csv
+"T11 plain, 2 matches",0.4,48.35027179472045,48.35027179472045,1e-06,True,training_size_accuracy.csv
+"T11 plain, 2 matches",0.8,40.45043172371482,40.45043172371482,1e-06,True,training_size_accuracy.csv
+"T11 plain, 2 matches",1.2,35.63144115933578,35.63144115933578,1e-06,True,training_size_accuracy.csv
+"T11 plain, 3 matches",0.0,56.72423271162338,56.72423271162338,1e-06,True,training_size_accuracy.csv
+"T11 plain, 3 matches",0.2,54.270079484266645,54.270079484266645,1e-06,True,training_size_accuracy.csv
+"T11 plain, 3 matches",0.4,51.64165341442442,51.64165341442442,1e-06,True,training_size_accuracy.csv
+"T11 plain, 3 matches",0.8,42.80601400108943,42.80601400108943,1e-06,True,training_size_accuracy.csv
+"T11 plain, 3 matches",1.2,37.46161548357021,37.46161548357021,1e-06,True,training_size_accuracy.csv
+"T11 plain, 4 matches",0.0,57.73077909002395,57.73077909002395,1e-06,True,training_size_accuracy.csv
+"T11 plain, 4 matches",0.2,55.495781761760256,55.495781761760256,1e-06,True,training_size_accuracy.csv
+"T11 plain, 4 matches",0.4,52.791947499467376,52.791947499467376,1e-06,True,training_size_accuracy.csv
+"T11 plain, 4 matches",0.8,44.473262478993796,44.47326247899379,1e-06,True,training_size_accuracy.csv
+"T11 plain, 4 matches",1.2,39.645716732505534,39.645716732505534,1e-06,True,training_size_accuracy.csv
+"T11 space, 1 matches",0.0,56.287205223202484,56.287205223202484,1e-06,True,training_size_accuracy.csv
+"T11 space, 1 matches",0.2,51.29815693747,51.29815693747,1e-06,True,training_size_accuracy.csv
+"T11 space, 1 matches",0.4,50.50802493096861,50.50802493096861,1e-06,True,training_size_accuracy.csv
+"T11 space, 1 matches",0.8,47.03027384165154,47.030273841651535,1e-06,True,training_size_accuracy.csv
+"T11 space, 1 matches",1.2,42.84357257461585,42.84357257461585,1e-06,True,training_size_accuracy.csv
+"T11 space, 2 matches",0.0,61.0025452281908,61.0025452281908,1e-06,True,training_size_accuracy.csv
+"T11 space, 2 matches",0.2,56.05830944122368,56.05830944122368,1e-06,True,training_size_accuracy.csv
+"T11 space, 2 matches",0.4,52.651738300635586,52.651738300635586,1e-06,True,training_size_accuracy.csv
+"T11 space, 2 matches",0.8,48.28600262410479,48.28600262410479,1e-06,True,training_size_accuracy.csv
+"T11 space, 2 matches",1.2,43.59247149577331,43.59247149577331,1e-06,True,training_size_accuracy.csv
+"T11 space, 3 matches",0.0,63.26362708083798,63.26362708083798,1e-06,True,training_size_accuracy.csv
+"T11 space, 3 matches",0.2,59.398451651681604,59.398451651681604,1e-06,True,training_size_accuracy.csv
+"T11 space, 3 matches",0.4,55.95884825307892,55.95884825307892,1e-06,True,training_size_accuracy.csv
+"T11 space, 3 matches",0.8,49.66876035856925,49.66876035856925,1e-06,True,training_size_accuracy.csv
+"T11 space, 3 matches",1.2,44.96985763363928,44.96985763363928,1e-06,True,training_size_accuracy.csv
+"T11 space, 4 matches",0.0,64.6843282465791,64.6843282465791,1e-06,True,training_size_accuracy.csv
+"T11 space, 4 matches",0.2,62.18723530073779,62.18723530073779,1e-06,True,training_size_accuracy.csv
+"T11 space, 4 matches",0.4,58.15095205169554,58.15095205169554,1e-06,True,training_size_accuracy.csv
+"T11 space, 4 matches",0.8,51.15946024778243,51.15946024778243,1e-06,True,training_size_accuracy.csv
+"T11 space, 4 matches",1.2,46.19394516565861,46.19394516565861,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 1 matches",0.0,52.96048464548132,52.96048464548132,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 1 matches",0.2,50.98889596962466,50.98889596962466,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 1 matches",0.4,48.330156006267345,48.33015600626734,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 1 matches",0.8,39.44087140234446,39.440871402344456,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 1 matches",1.2,34.62131442043967,34.62131442043966,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 2 matches",0.0,56.5669574285918,56.5669574285918,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 2 matches",0.2,54.21959955727063,54.21959955727063,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 2 matches",0.4,52.11487686209683,52.11487686209683,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 2 matches",0.8,43.6636288625594,43.6636288625594,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 2 matches",1.2,38.35023065352804,38.35023065352804,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 3 matches",0.0,58.75803882366417,58.75803882366417,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 3 matches",0.2,56.17030678275851,56.17030678275851,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 3 matches",0.4,53.53175345150063,53.53175345150063,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 3 matches",0.8,45.34325000001522,45.34325000001521,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 3 matches",1.2,40.30152631146331,40.301526311463306,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 4 matches",0.0,59.55274044073812,59.55274044073812,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 4 matches",0.2,56.99723103472206,56.99723103472206,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 4 matches",0.4,54.6705543361357,54.6705543361357,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 4 matches",0.8,46.348558147788765,46.34855814778876,1e-06,True,training_size_accuracy.csv
+"T11 mirror, 4 matches",1.2,41.3225879959327,41.32258799593269,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 1 matches",0.0,47.33924443322751,47.33924443322751,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 1 matches",0.2,43.84529873804553,43.84529873804553,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 1 matches",0.4,41.570330695839594,41.570330695839594,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 1 matches",0.8,34.9470535846919,34.9470535846919,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 1 matches",1.2,32.41269350375196,32.41269350375196,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 2 matches",0.0,52.772622154314185,52.772622154314185,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 2 matches",0.2,50.445454324037954,50.445454324037954,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 2 matches",0.4,48.176301357032905,48.176301357032905,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 2 matches",0.8,40.78327796754478,40.78327796754478,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 2 matches",1.2,35.66019120726937,35.66019120726937,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 3 matches",0.0,55.59499412899653,55.59499412899653,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 3 matches",0.2,53.647142525294775,53.647142525294775,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 3 matches",0.4,52.10583763242481,52.10583763242481,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 3 matches",0.8,42.69333891558343,42.69333891558343,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 3 matches",1.2,37.93187076735053,37.93187076735053,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 4 matches",0.0,57.91555612600215,57.91555612600215,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 4 matches",0.2,55.69381325929547,55.69381325929547,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 4 matches",0.4,53.300299865350894,53.300299865350894,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 4 matches",0.8,44.816196996980835,44.81619699698083,1e-06,True,training_size_accuracy.csv
+"T11 pretrain, 4 matches",1.2,39.85136244406905,39.851362444069046,1e-06,True,training_size_accuracy.csv
+"T11 everything, 1 matches",0.0,59.07349249999171,59.07349249999171,1e-06,True,training_size_accuracy.csv
+"T11 everything, 1 matches",0.2,55.33076800929134,55.33076800929134,1e-06,True,training_size_accuracy.csv
+"T11 everything, 1 matches",0.4,52.22153627411564,52.22153627411564,1e-06,True,training_size_accuracy.csv
+"T11 everything, 1 matches",0.8,48.600853736003316,48.600853736003316,1e-06,True,training_size_accuracy.csv
+"T11 everything, 1 matches",1.2,44.10995210729162,44.10995210729161,1e-06,True,training_size_accuracy.csv
+"T11 everything, 2 matches",0.0,64.75688684810092,64.75688684810092,1e-06,True,training_size_accuracy.csv
+"T11 everything, 2 matches",0.2,61.485510786716326,61.485510786716326,1e-06,True,training_size_accuracy.csv
+"T11 everything, 2 matches",0.4,56.81662395133086,56.81662395133086,1e-06,True,training_size_accuracy.csv
+"T11 everything, 2 matches",0.8,50.84964462735174,50.84964462735174,1e-06,True,training_size_accuracy.csv
+"T11 everything, 2 matches",1.2,46.0005875814213,46.0005875814213,1e-06,True,training_size_accuracy.csv
+"T11 everything, 3 matches",0.0,67.78423481899873,67.78423481899873,1e-06,True,training_size_accuracy.csv
+"T11 everything, 3 matches",0.2,64.55202201369893,64.55202201369893,1e-06,True,training_size_accuracy.csv
+"T11 everything, 3 matches",0.4,61.183378879083186,61.183378879083186,1e-06,True,training_size_accuracy.csv
+"T11 everything, 3 matches",0.8,53.47812270240715,53.47812270240715,1e-06,True,training_size_accuracy.csv
+"T11 everything, 3 matches",1.2,48.03044765601633,48.03044765601633,1e-06,True,training_size_accuracy.csv
+"T11 everything, 4 matches",0.0,68.9506378522849,68.9506378522849,1e-06,True,training_size_accuracy.csv
+"T11 everything, 4 matches",0.2,65.86001050929127,65.86001050929127,1e-06,True,training_size_accuracy.csv
+"T11 everything, 4 matches",0.4,62.986434788359155,62.986434788359155,1e-06,True,training_size_accuracy.csv
+"T11 everything, 4 matches",0.8,54.38200576027895,54.38200576027895,1e-06,True,training_size_accuracy.csv
+"T11 everything, 4 matches",1.2,49.221946079713106,49.221946079713106,1e-06,True,training_size_accuracy.csv

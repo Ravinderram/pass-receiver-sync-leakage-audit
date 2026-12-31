@@ -1,0 +1,289 @@
+﻿part,match_id,offset_s,change,passes,model,ball_free_input_max_change,player_geometry_identical,candidates_identical,ball_free_probability_max_change,full_input_max_change,full_model_probability_max_change,passed
+supervised input,J03WPY,0.0,other trajectory,15,trained R1 model,0.0,True,True,0.0,62.41502380371094,0.9646310941682039,True
+supervised input,J03WPY,0.0,random positions,15,trained R1 model,0.0,True,True,0.0,1068.279296875,0.9995878815086798,True
+supervised input,J03WPY,0.0,reversed movement,15,trained R1 model,0.0,True,True,0.0,41.51911544799805,0.9621655462487861,True
+supervised input,J03WPY,0.0,stationary ball,15,trained R1 model,0.0,True,True,0.0,42.072139739990234,0.9541137224030191,True
+supervised input,J03WPY,0.0,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,90.35791778564453,0.8258477391912475,True
+supervised input,J03WPY,0.0,random velocities,15,trained R1 model,0.0,True,True,0.0,48.990318298339844,0.7200560669333397,True
+supervised input,J03WPY,0.0,control: one opponent moved 1 m,15,trained R1 model,1.4141557216644287,False,True,0.03527250496029888,1.414215087890625,0.08127672381807038,True
+supervised input,J03WPY,0.0,control: passer velocity changed,15,trained R1 model,1.1001074314117432,True,True,0.32645422175797,2.000000476837158,0.30322153239014643,True
+supervised input,J03WPY,0.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,69.55097961425781,0.9811946984002003,True
+supervised input,J03WPY,0.2,random positions,15,trained R1 model,0.0,True,True,0.0,1061.45556640625,0.985964421714568,True
+supervised input,J03WPY,0.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,43.74748229980469,0.9207172418432811,True
+supervised input,J03WPY,0.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,43.75128173828125,0.8170855444140113,True
+supervised input,J03WPY,0.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,91.94937133789062,0.8852257983581103,True
+supervised input,J03WPY,0.2,random velocities,15,trained R1 model,0.0,True,True,0.0,36.71131134033203,0.24808566494590548,True
+supervised input,J03WPY,0.2,control: one opponent moved 1 m,15,trained R1 model,1.4140039682388306,False,True,0.07917085404916224,1.4140039682388306,0.019054141708347516,True
+supervised input,J03WPY,0.2,control: passer velocity changed,15,trained R1 model,1.0611891746520996,True,True,0.43163363028209756,2.000000238418579,0.2780069340866869,True
+supervised input,J03WPY,0.4,other trajectory,15,trained R1 model,0.0,True,True,0.0,57.2708854675293,0.8903900840466882,True
+supervised input,J03WPY,0.4,random positions,15,trained R1 model,0.0,True,True,0.0,925.6448364257812,0.9718656487201542,True
+supervised input,J03WPY,0.4,reversed movement,15,trained R1 model,0.0,True,True,0.0,34.40275955200195,0.9244597210108598,True
+supervised input,J03WPY,0.4,stationary ball,15,trained R1 model,0.0,True,True,0.0,30.04166603088379,0.9521668784636532,True
+supervised input,J03WPY,0.4,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,78.4985580444336,0.9135967198937825,True
+supervised input,J03WPY,0.4,random velocities,15,trained R1 model,0.0,True,True,0.0,51.15076446533203,0.21048139499102647,True
+supervised input,J03WPY,0.4,control: one opponent moved 1 m,15,trained R1 model,1.4142136573791504,False,True,0.03202815333055886,1.4142136573791504,0.034408499694918104,True
+supervised input,J03WPY,0.4,control: passer velocity changed,15,trained R1 model,1.0820285081863403,True,True,0.530836732652559,2.000000238418579,0.5205342868637151,True
+supervised input,J03WPY,0.8,other trajectory,15,trained R1 model,0.0,True,True,0.0,55.137516021728516,0.9526060254462948,True
+supervised input,J03WPY,0.8,random positions,15,trained R1 model,0.0,True,True,0.0,1144.1070556640625,0.9882825051038511,True
+supervised input,J03WPY,0.8,reversed movement,15,trained R1 model,0.0,True,True,0.0,41.25,0.8587597190951134,True
+supervised input,J03WPY,0.8,stationary ball,15,trained R1 model,0.0,True,True,0.0,39.578914642333984,0.8340164989318228,True
+supervised input,J03WPY,0.8,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,101.0736312866211,0.8907435887859949,True
+supervised input,J03WPY,0.8,random velocities,15,trained R1 model,0.0,True,True,0.0,55.643699645996094,0.1449243987309995,True
+supervised input,J03WPY,0.8,control: one opponent moved 1 m,15,trained R1 model,1.4123873710632324,False,True,0.03802460828255699,1.413980484008789,0.03899066211066584,True
+supervised input,J03WPY,0.8,control: passer velocity changed,15,trained R1 model,1.0666183233261108,True,True,0.3620996711361894,2.000000238418579,0.21020422865061889,True
+supervised input,J03WPY,1.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,54.9760856628418,0.8357877080087789,True
+supervised input,J03WPY,1.2,random positions,15,trained R1 model,0.0,True,True,0.0,959.0001831054688,0.8561794507331388,True
+supervised input,J03WPY,1.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,48.37440490722656,0.7993249392853407,True
+supervised input,J03WPY,1.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,41.050819396972656,0.7852277449832705,True
+supervised input,J03WPY,1.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,84.18272399902344,0.7566505117386885,True
+supervised input,J03WPY,1.2,random velocities,15,trained R1 model,0.0,True,True,0.0,40.39247131347656,0.13782299670127518,True
+supervised input,J03WPY,1.2,control: one opponent moved 1 m,15,trained R1 model,1.4142050743103027,False,True,0.019802818673713113,1.4142074584960938,0.04323304934245295,True
+supervised input,J03WPY,1.2,control: passer velocity changed,15,trained R1 model,1.0770628452301025,True,True,0.22287376911028922,2.000000238418579,0.2602518996033033,True
+pretraining input and loss,J03WPY,,"other trajectory, ball target moved 25 m",40,new network,0.0,True,True,0.0,66.7168960571289,59.63414287567139,True
+supervised input,J03WOH,0.0,other trajectory,15,trained R1 model,0.0,True,True,0.0,72.77748107910156,0.9987299313827441,True
+supervised input,J03WOH,0.0,random positions,15,trained R1 model,0.0,True,True,0.0,885.8196411132812,0.9828529070793528,True
+supervised input,J03WOH,0.0,reversed movement,15,trained R1 model,0.0,True,True,0.0,42.18333435058594,0.9768120718218878,True
+supervised input,J03WOH,0.0,stationary ball,15,trained R1 model,0.0,True,True,0.0,30.29691505432129,0.8550817434566229,True
+supervised input,J03WOH,0.0,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,99.40428161621094,0.943762133668691,True
+supervised input,J03WOH,0.0,random velocities,15,trained R1 model,0.0,True,True,0.0,48.3447151184082,0.36926067919338595,True
+supervised input,J03WOH,0.0,control: one opponent moved 1 m,15,trained R1 model,1.4142112731933594,False,True,0.015973082657369297,1.4142112731933594,0.030147273668445024,True
+supervised input,J03WOH,0.0,control: passer velocity changed,15,trained R1 model,1.1036180257797241,True,True,0.374913806474077,2.000000238418579,0.5580945836557625,True
+supervised input,J03WOH,0.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,52.54816436767578,0.9632343743477134,True
+supervised input,J03WOH,0.2,random positions,15,trained R1 model,0.0,True,True,0.0,1084.9110107421875,0.8674586226240176,True
+supervised input,J03WOH,0.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,47.57110595703125,0.8298124650172274,True
+supervised input,J03WOH,0.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,47.57504653930664,0.8245539530348054,True
+supervised input,J03WOH,0.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,81.466552734375,0.873098431246376,True
+supervised input,J03WOH,0.2,random velocities,15,trained R1 model,0.0,True,True,0.0,50.11879348754883,0.14772078785706166,True
+supervised input,J03WOH,0.2,control: one opponent moved 1 m,15,trained R1 model,1.4141950607299805,False,True,0.13655323789314677,1.4141950607299805,0.046328138828177434,True
+supervised input,J03WOH,0.2,control: passer velocity changed,15,trained R1 model,1.0996311902999878,True,True,0.520821688288234,2.000000238418579,0.50259668794383,True
+supervised input,J03WOH,0.4,other trajectory,15,trained R1 model,0.0,True,True,0.0,58.877994537353516,0.9455196971349437,True
+supervised input,J03WOH,0.4,random positions,15,trained R1 model,0.0,True,True,0.0,1050.35693359375,0.9951163835592828,True
+supervised input,J03WOH,0.4,reversed movement,15,trained R1 model,0.0,True,True,0.0,29.595476150512695,0.7894617515827693,True
+supervised input,J03WOH,0.4,stationary ball,15,trained R1 model,0.0,True,True,0.0,29.641138076782227,0.7805994576586683,True
+supervised input,J03WOH,0.4,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,78.78067016601562,0.8582893854457332,True
+supervised input,J03WOH,0.4,random velocities,15,trained R1 model,0.0,True,True,0.0,38.744483947753906,0.07580935905151615,True
+supervised input,J03WOH,0.4,control: one opponent moved 1 m,15,trained R1 model,1.4131630659103394,False,True,0.09693499635161806,1.414133071899414,0.17082378973572698,True
+supervised input,J03WOH,0.4,control: passer velocity changed,15,trained R1 model,1.1073544025421143,True,True,0.43249600475342775,2.000000238418579,0.4334379300325556,True
+supervised input,J03WOH,0.8,other trajectory,15,trained R1 model,0.0,True,True,0.0,66.59587097167969,0.9039735358436884,True
+supervised input,J03WOH,0.8,random positions,15,trained R1 model,0.0,True,True,0.0,1028.59912109375,0.9639074533514422,True
+supervised input,J03WOH,0.8,reversed movement,15,trained R1 model,0.0,True,True,0.0,70.83717346191406,0.9614024245186105,True
+supervised input,J03WOH,0.8,stationary ball,15,trained R1 model,0.0,True,True,0.0,51.034881591796875,0.9257065380481175,True
+supervised input,J03WOH,0.8,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,95.16587829589844,0.8992120775321164,True
+supervised input,J03WOH,0.8,random velocities,15,trained R1 model,0.0,True,True,0.0,41.78438186645508,0.07768109555596497,True
+supervised input,J03WOH,0.8,control: one opponent moved 1 m,15,trained R1 model,1.4142131805419922,False,True,0.07952938132581888,1.414215087890625,0.11114232102828658,True
+supervised input,J03WOH,0.8,control: passer velocity changed,15,trained R1 model,1.1205536127090454,True,True,0.31930761701234367,2.000000476837158,0.06091287774350268,True
+supervised input,J03WOH,1.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,72.75747680664062,0.8447854945239404,True
+supervised input,J03WOH,1.2,random positions,15,trained R1 model,0.0,True,True,0.0,819.3826293945312,0.8752109833183241,True
+supervised input,J03WOH,1.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,47.7898063659668,0.9281853961102927,True
+supervised input,J03WOH,1.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,47.93464279174805,0.9448048358798029,True
+supervised input,J03WOH,1.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,95.72000122070312,0.8068245814982398,True
+supervised input,J03WOH,1.2,random velocities,15,trained R1 model,0.0,True,True,0.0,63.27106475830078,0.08024267982618472,True
+supervised input,J03WOH,1.2,control: one opponent moved 1 m,15,trained R1 model,1.4142131805419922,False,True,0.07975397621040792,1.4142131805419922,0.10508375602857789,True
+supervised input,J03WOH,1.2,control: passer velocity changed,15,trained R1 model,1.1371052265167236,True,True,0.3560895089394267,2.000000238418579,0.19970162640790778,True
+pretraining input and loss,J03WOH,,"other trajectory, ball target moved 25 m",40,new network,0.0,True,True,0.0,73.52847290039062,55.521939277648926,True
+supervised input,J03WQQ,0.0,other trajectory,15,trained R1 model,0.0,True,True,0.0,61.976810455322266,0.9900032827922426,True
+supervised input,J03WQQ,0.0,random positions,15,trained R1 model,0.0,True,True,0.0,990.4600219726562,0.9853124736102046,True
+supervised input,J03WQQ,0.0,reversed movement,15,trained R1 model,0.0,True,True,0.0,31.74335289001465,0.9448341605869456,True
+supervised input,J03WQQ,0.0,stationary ball,15,trained R1 model,0.0,True,True,0.0,31.74245262145996,0.935386686150777,True
+supervised input,J03WQQ,0.0,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,77.95315551757812,0.8738640708661354,True
+supervised input,J03WQQ,0.0,random velocities,15,trained R1 model,0.0,True,True,0.0,45.31031036376953,0.4329159446019148,True
+supervised input,J03WQQ,0.0,control: one opponent moved 1 m,15,trained R1 model,1.4141998291015625,False,True,0.10955700071766436,1.4141998291015625,0.09681977853281765,True
+supervised input,J03WQQ,0.0,control: passer velocity changed,15,trained R1 model,1.094940423965454,True,True,0.631539729115115,2.000000238418579,0.5978588463219324,True
+supervised input,J03WQQ,0.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,66.47198486328125,0.9756936808757937,True
+supervised input,J03WQQ,0.2,random positions,15,trained R1 model,0.0,True,True,0.0,1046.320068359375,0.9643725815713844,True
+supervised input,J03WQQ,0.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,24.282846450805664,0.9734438481514454,True
+supervised input,J03WQQ,0.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,22.351333618164062,0.9786047859582138,True
+supervised input,J03WQQ,0.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,77.26460266113281,0.9501339449142211,True
+supervised input,J03WQQ,0.2,random velocities,15,trained R1 model,0.0,True,True,0.0,37.347633361816406,0.052100355494077655,True
+supervised input,J03WQQ,0.2,control: one opponent moved 1 m,15,trained R1 model,1.4142131805419922,False,True,0.1623751835038637,1.4142131805419922,0.20913722982558264,True
+supervised input,J03WQQ,0.2,control: passer velocity changed,15,trained R1 model,1.0920196771621704,True,True,0.46569344778771327,2.000000238418579,0.5062885748768011,True
+supervised input,J03WQQ,0.4,other trajectory,15,trained R1 model,0.0,True,True,0.0,64.42572021484375,0.9136024313303339,True
+supervised input,J03WQQ,0.4,random positions,15,trained R1 model,0.0,True,True,0.0,1170.2357177734375,0.9641011286249588,True
+supervised input,J03WQQ,0.4,reversed movement,15,trained R1 model,0.0,True,True,0.0,40.230350494384766,0.9562642433505655,True
+supervised input,J03WQQ,0.4,stationary ball,15,trained R1 model,0.0,True,True,0.0,41.66764831542969,0.9516098164384871,True
+supervised input,J03WQQ,0.4,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,83.65437316894531,0.8969157404265616,True
+supervised input,J03WQQ,0.4,random velocities,15,trained R1 model,0.0,True,True,0.0,38.437164306640625,0.305164271263409,True
+supervised input,J03WQQ,0.4,control: one opponent moved 1 m,15,trained R1 model,1.4142141342163086,False,True,0.17809031631522332,1.4142141342163086,0.14720144580636085,True
+supervised input,J03WQQ,0.4,control: passer velocity changed,15,trained R1 model,1.1004607677459717,True,True,0.5606173545854092,2.000000238418579,0.2868341432753121,True
+supervised input,J03WQQ,0.8,other trajectory,15,trained R1 model,0.0,True,True,0.0,69.65522766113281,0.9307360376470603,True
+supervised input,J03WQQ,0.8,random positions,15,trained R1 model,0.0,True,True,0.0,1065.596923828125,0.9868147281774403,True
+supervised input,J03WQQ,0.8,reversed movement,15,trained R1 model,0.0,True,True,0.0,31.639934539794922,0.8048565213333772,True
+supervised input,J03WQQ,0.8,stationary ball,15,trained R1 model,0.0,True,True,0.0,30.41899299621582,0.7952406769746664,True
+supervised input,J03WQQ,0.8,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,85.80299377441406,0.8502662394267065,True
+supervised input,J03WQQ,0.8,random velocities,15,trained R1 model,0.0,True,True,0.0,43.37784194946289,0.13131972729496028,True
+supervised input,J03WQQ,0.8,control: one opponent moved 1 m,15,trained R1 model,1.4142100811004639,False,True,0.07726166229409209,1.4142100811004639,0.16848727812463343,True
+supervised input,J03WQQ,0.8,control: passer velocity changed,15,trained R1 model,1.1154829263687134,True,True,0.3695442047158963,2.000000238418579,0.32311769408722785,True
+supervised input,J03WQQ,1.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,72.84599304199219,0.9455735834620541,True
+supervised input,J03WQQ,1.2,random positions,15,trained R1 model,0.0,True,True,0.0,930.4608154296875,0.98781167005002,True
+supervised input,J03WQQ,1.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,35.5848503112793,0.776983317646311,True
+supervised input,J03WQQ,1.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,32.59783935546875,0.7475837300447412,True
+supervised input,J03WQQ,1.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,92.7350845336914,0.7666144159967592,True
+supervised input,J03WQQ,1.2,random velocities,15,trained R1 model,0.0,True,True,0.0,43.680030822753906,0.4931789754324273,True
+supervised input,J03WQQ,1.2,control: one opponent moved 1 m,15,trained R1 model,1.4142036437988281,False,True,0.045830488739390496,1.4142036437988281,0.05594913474750174,True
+supervised input,J03WQQ,1.2,control: passer velocity changed,15,trained R1 model,1.1340594291687012,True,True,0.2504461313670806,2.000000238418579,0.19273016249303734,True
+pretraining input and loss,J03WQQ,,"other trajectory, ball target moved 25 m",40,new network,0.0,True,True,0.0,74.7469253540039,59.757901668548584,True
+supervised input,J03WOY,0.0,other trajectory,15,trained R1 model,0.0,True,True,0.0,65.22549438476562,0.9799804359373357,True
+supervised input,J03WOY,0.0,random positions,15,trained R1 model,0.0,True,True,0.0,1013.5125122070312,0.9788736993385574,True
+supervised input,J03WOY,0.0,reversed movement,15,trained R1 model,0.0,True,True,0.0,51.44166564941406,0.9100356964521956,True
+supervised input,J03WOY,0.0,stationary ball,15,trained R1 model,0.0,True,True,0.0,23.23421859741211,0.8772375159433355,True
+supervised input,J03WOY,0.0,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,91.97115325927734,0.8495946199907215,True
+supervised input,J03WOY,0.0,random velocities,15,trained R1 model,0.0,True,True,0.0,45.351165771484375,0.6816426036174954,True
+supervised input,J03WOY,0.0,control: one opponent moved 1 m,15,trained R1 model,1.413583755493164,False,True,0.006862600524707552,1.413583755493164,0.024172843856377635,True
+supervised input,J03WOY,0.0,control: passer velocity changed,15,trained R1 model,1.0525493621826172,True,True,0.5423088100686603,2.000000238418579,0.690818782612833,True
+supervised input,J03WOY,0.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,67.50849151611328,0.9950851231152175,True
+supervised input,J03WOY,0.2,random positions,15,trained R1 model,0.0,True,True,0.0,1106.0123291015625,0.9971658781006,True
+supervised input,J03WOY,0.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,38.05115509033203,0.8945250116341996,True
+supervised input,J03WOY,0.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,37.675045013427734,0.8740016804321733,True
+supervised input,J03WOY,0.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,104.42451477050781,0.8788702708358112,True
+supervised input,J03WOY,0.2,random velocities,15,trained R1 model,0.0,True,True,0.0,39.6937370300293,0.13402892895327434,True
+supervised input,J03WOY,0.2,control: one opponent moved 1 m,15,trained R1 model,1.4137005805969238,False,True,0.009901933003988173,1.4137005805969238,0.008561037095922264,True
+supervised input,J03WOY,0.2,control: passer velocity changed,15,trained R1 model,1.0190160274505615,True,True,0.5313616871999447,2.000000238418579,0.3305870689306163,True
+supervised input,J03WOY,0.4,other trajectory,15,trained R1 model,0.0,True,True,0.0,69.880615234375,0.8925556040520504,True
+supervised input,J03WOY,0.4,random positions,15,trained R1 model,0.0,True,True,0.0,939.1614379882812,0.9769052133005746,True
+supervised input,J03WOY,0.4,reversed movement,15,trained R1 model,0.0,True,True,0.0,56.340152740478516,0.8829845644875738,True
+supervised input,J03WOY,0.4,stationary ball,15,trained R1 model,0.0,True,True,0.0,35.202392578125,0.9027622073279259,True
+supervised input,J03WOY,0.4,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,90.0536117553711,0.8840499307131943,True
+supervised input,J03WOY,0.4,random velocities,15,trained R1 model,0.0,True,True,0.0,46.379215240478516,0.16359086893371422,True
+supervised input,J03WOY,0.4,control: one opponent moved 1 m,15,trained R1 model,1.4141278266906738,False,True,0.04523821297072582,1.414215087890625,0.026118206499795585,True
+supervised input,J03WOY,0.4,control: passer velocity changed,15,trained R1 model,1.0421829223632812,True,True,0.43734070683508613,2.000000238418579,0.4821492062299215,True
+supervised input,J03WOY,0.8,other trajectory,15,trained R1 model,0.0,True,True,0.0,57.11731719970703,0.730129052865568,True
+supervised input,J03WOY,0.8,random positions,15,trained R1 model,0.0,True,True,0.0,908.2838745117188,0.9814570422064002,True
+supervised input,J03WOY,0.8,reversed movement,15,trained R1 model,0.0,True,True,0.0,93.4792709350586,0.8469773955670286,True
+supervised input,J03WOY,0.8,stationary ball,15,trained R1 model,0.0,True,True,0.0,52.48181915283203,0.7049062242873906,True
+supervised input,J03WOY,0.8,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,101.98511505126953,0.8469877645785558,True
+supervised input,J03WOY,0.8,random velocities,15,trained R1 model,0.0,True,True,0.0,46.731109619140625,0.0683663817862355,True
+supervised input,J03WOY,0.8,control: one opponent moved 1 m,15,trained R1 model,1.413875699043274,False,True,0.08561316493115312,1.4141883850097656,0.14200788308034862,True
+supervised input,J03WOY,0.8,control: passer velocity changed,15,trained R1 model,1.0405998229980469,True,True,0.49693975682017577,2.000000238418579,0.2729689861762968,True
+supervised input,J03WOY,1.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,66.60993194580078,0.5559049775310534,True
+supervised input,J03WOY,1.2,random positions,15,trained R1 model,0.0,True,True,0.0,951.1859130859375,0.907779054289906,True
+supervised input,J03WOY,1.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,32.15399169921875,0.6022521584689705,True
+supervised input,J03WOY,1.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,32.15156936645508,0.5884205777490635,True
+supervised input,J03WOY,1.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,103.79837036132812,0.7446982747254562,True
+supervised input,J03WOY,1.2,random velocities,15,trained R1 model,0.0,True,True,0.0,38.11639404296875,0.3234610297470259,True
+supervised input,J03WOY,1.2,control: one opponent moved 1 m,15,trained R1 model,1.4142131805419922,False,True,0.006733707001552958,1.4142131805419922,0.005260213966023886,True
+supervised input,J03WOY,1.2,control: passer velocity changed,15,trained R1 model,1.06284499168396,True,True,0.21846759211069966,2.000000476837158,0.16896965587278717,True
+pretraining input and loss,J03WOY,,"other trajectory, ball target moved 25 m",40,new network,0.0,True,True,0.0,97.71733856201172,57.88543462753296,True
+supervised input,J03WR9,0.0,other trajectory,15,trained R1 model,0.0,True,True,0.0,56.666595458984375,0.9330684283706836,True
+supervised input,J03WR9,0.0,random positions,15,trained R1 model,0.0,True,True,0.0,852.4561767578125,0.9773821438051671,True
+supervised input,J03WR9,0.0,reversed movement,15,trained R1 model,0.0,True,True,0.0,24.293020248413086,0.9064279078672469,True
+supervised input,J03WR9,0.0,stationary ball,15,trained R1 model,0.0,True,True,0.0,23.876447677612305,0.8296056312139376,True
+supervised input,J03WR9,0.0,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,79.57108306884766,0.8820493080807594,True
+supervised input,J03WR9,0.0,random velocities,15,trained R1 model,0.0,True,True,0.0,37.37318420410156,0.6631467386359935,True
+supervised input,J03WR9,0.0,control: one opponent moved 1 m,15,trained R1 model,1.4141860008239746,False,True,0.10090574354316356,1.4142024517059326,0.11821341227671145,True
+supervised input,J03WR9,0.0,control: passer velocity changed,15,trained R1 model,1.053834080696106,True,True,0.5847096714076437,2.000000238418579,0.626762261383619,True
+supervised input,J03WR9,0.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,55.35555648803711,0.9532439865368462,True
+supervised input,J03WR9,0.2,random positions,15,trained R1 model,0.0,True,True,0.0,1097.4183349609375,0.9754603282817556,True
+supervised input,J03WR9,0.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,21.018095016479492,0.8700326570506149,True
+supervised input,J03WR9,0.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,21.006746292114258,0.9438841595420359,True
+supervised input,J03WR9,0.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,85.9767074584961,0.90830348889611,True
+supervised input,J03WR9,0.2,random velocities,15,trained R1 model,0.0,True,True,0.0,43.89550018310547,0.560173213542164,True
+supervised input,J03WR9,0.2,control: one opponent moved 1 m,15,trained R1 model,1.4029512405395508,False,True,0.08501104213114707,1.4049463272094727,0.05580812139937319,True
+supervised input,J03WR9,0.2,control: passer velocity changed,15,trained R1 model,1.017401933670044,True,True,0.613272146910818,2.000000238418579,0.3210736011033299,True
+supervised input,J03WR9,0.4,other trajectory,15,trained R1 model,0.0,True,True,0.0,72.62747955322266,0.9577510492481516,True
+supervised input,J03WR9,0.4,random positions,15,trained R1 model,0.0,True,True,0.0,754.8062133789062,0.9603463985355962,True
+supervised input,J03WR9,0.4,reversed movement,15,trained R1 model,0.0,True,True,0.0,42.12699890136719,0.8453117907430705,True
+supervised input,J03WR9,0.4,stationary ball,15,trained R1 model,0.0,True,True,0.0,37.94181442260742,0.8914599819066293,True
+supervised input,J03WR9,0.4,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,95.58999633789062,0.8748250572156742,True
+supervised input,J03WR9,0.4,random velocities,15,trained R1 model,0.0,True,True,0.0,41.48567199707031,0.2478475841372214,True
+supervised input,J03WR9,0.4,control: one opponent moved 1 m,15,trained R1 model,1.4142117500305176,False,True,0.09570029505892996,1.4142117500305176,0.15546784480411435,True
+supervised input,J03WR9,0.4,control: passer velocity changed,15,trained R1 model,1.0409667491912842,True,True,0.30680730364500086,2.000000238418579,0.3914791452866775,True
+supervised input,J03WR9,0.8,other trajectory,15,trained R1 model,0.0,True,True,0.0,65.49122619628906,0.9346574338247483,True
+supervised input,J03WR9,0.8,random positions,15,trained R1 model,0.0,True,True,0.0,955.7307739257812,0.9729900941621142,True
+supervised input,J03WR9,0.8,reversed movement,15,trained R1 model,0.0,True,True,0.0,27.02104949951172,0.7832777072981171,True
+supervised input,J03WR9,0.8,stationary ball,15,trained R1 model,0.0,True,True,0.0,26.884824752807617,0.8017344293793892,True
+supervised input,J03WR9,0.8,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,91.24727630615234,0.8768681866324428,True
+supervised input,J03WR9,0.8,random velocities,15,trained R1 model,0.0,True,True,0.0,38.593597412109375,0.19879389323451258,True
+supervised input,J03WR9,0.8,control: one opponent moved 1 m,15,trained R1 model,1.4141902923583984,False,True,0.09153451063705659,1.4141902923583984,0.1372259925621933,True
+supervised input,J03WR9,0.8,control: passer velocity changed,15,trained R1 model,1.037263035774231,True,True,0.2476704296072961,2.000000238418579,0.4759436789251616,True
+supervised input,J03WR9,1.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,69.0554428100586,0.9502770288442004,True
+supervised input,J03WR9,1.2,random positions,15,trained R1 model,0.0,True,True,0.0,884.1548461914062,0.9899140475317671,True
+supervised input,J03WR9,1.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,34.790184020996094,0.8408456889289432,True
+supervised input,J03WR9,1.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,34.507999420166016,0.8096619965531093,True
+supervised input,J03WR9,1.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,105.21756744384766,0.8875770319846227,True
+supervised input,J03WR9,1.2,random velocities,15,trained R1 model,0.0,True,True,0.0,41.25559997558594,0.3014837453978434,True
+supervised input,J03WR9,1.2,control: one opponent moved 1 m,15,trained R1 model,1.4141783714294434,False,True,0.0727656567654889,1.4142084121704102,0.06939177017123178,True
+supervised input,J03WR9,1.2,control: passer velocity changed,15,trained R1 model,1.0586142539978027,True,True,0.32011915790101453,2.000000238418579,0.3539143660992927,True
+pretraining input and loss,J03WR9,,"other trajectory, ball target moved 25 m",40,new network,0.0,True,True,0.0,77.91751098632812,54.7645206451416,True
+supervised input,J03WMX,0.0,other trajectory,15,trained R1 model,0.0,True,True,0.0,65.91797637939453,0.9402092866781971,True
+supervised input,J03WMX,0.0,random positions,15,trained R1 model,0.0,True,True,0.0,1087.2850341796875,0.9972608501750698,True
+supervised input,J03WMX,0.0,reversed movement,15,trained R1 model,0.0,True,True,0.0,36.07892990112305,0.9805185325475084,True
+supervised input,J03WMX,0.0,stationary ball,15,trained R1 model,0.0,True,True,0.0,36.06990432739258,0.9446474396744442,True
+supervised input,J03WMX,0.0,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,85.86143493652344,0.9049496420279632,True
+supervised input,J03WMX,0.0,random velocities,15,trained R1 model,0.0,True,True,0.0,43.1085090637207,0.7747368246502732,True
+supervised input,J03WMX,0.0,control: one opponent moved 1 m,15,trained R1 model,1.4139375686645508,False,True,0.14213349361454325,1.414215087890625,0.18691546093280964,True
+supervised input,J03WMX,0.0,control: passer velocity changed,15,trained R1 model,1.0582348108291626,True,True,0.401568293312455,2.000000476837158,0.7318228809368882,True
+supervised input,J03WMX,0.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,56.73458480834961,0.8925996917872122,True
+supervised input,J03WMX,0.2,random positions,15,trained R1 model,0.0,True,True,0.0,874.7332763671875,0.9599258820105177,True
+supervised input,J03WMX,0.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,33.76490783691406,0.8668476724868661,True
+supervised input,J03WMX,0.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,33.95436477661133,0.8597142053643331,True
+supervised input,J03WMX,0.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,95.54087829589844,0.8609301852388734,True
+supervised input,J03WMX,0.2,random velocities,15,trained R1 model,0.0,True,True,0.0,41.147254943847656,0.05692209633528034,True
+supervised input,J03WMX,0.2,control: one opponent moved 1 m,15,trained R1 model,1.4141836166381836,False,True,0.08524835210847503,1.4141836166381836,0.23813429008613068,True
+supervised input,J03WMX,0.2,control: passer velocity changed,15,trained R1 model,1.022239089012146,True,True,0.33598075078779305,2.000000476837158,0.4179712186778025,True
+supervised input,J03WMX,0.4,other trajectory,15,trained R1 model,0.0,True,True,0.0,64.58740234375,0.9905075870071999,True
+supervised input,J03WMX,0.4,random positions,15,trained R1 model,0.0,True,True,0.0,999.61669921875,0.9853650888821325,True
+supervised input,J03WMX,0.4,reversed movement,15,trained R1 model,0.0,True,True,0.0,35.211631774902344,0.8865956350152984,True
+supervised input,J03WMX,0.4,stationary ball,15,trained R1 model,0.0,True,True,0.0,30.762495040893555,0.8599493272654661,True
+supervised input,J03WMX,0.4,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,97.84041595458984,0.9246506659678598,True
+supervised input,J03WMX,0.4,random velocities,15,trained R1 model,0.0,True,True,0.0,44.66712188720703,0.2981383916687558,True
+supervised input,J03WMX,0.4,control: one opponent moved 1 m,15,trained R1 model,1.4141826629638672,False,True,0.009772468438438438,1.4141826629638672,0.07630831511249483,True
+supervised input,J03WMX,0.4,control: passer velocity changed,15,trained R1 model,1.0451453924179077,True,True,0.29473960339905947,2.000000238418579,0.34645351594605067,True
+supervised input,J03WMX,0.8,other trajectory,15,trained R1 model,0.0,True,True,0.0,72.91438293457031,0.9088944317748416,True
+supervised input,J03WMX,0.8,random positions,15,trained R1 model,0.0,True,True,0.0,960.4365844726562,0.9694788914202808,True
+supervised input,J03WMX,0.8,reversed movement,15,trained R1 model,0.0,True,True,0.0,33.241668701171875,0.8373718904415673,True
+supervised input,J03WMX,0.8,stationary ball,15,trained R1 model,0.0,True,True,0.0,28.60678482055664,0.8634694228254717,True
+supervised input,J03WMX,0.8,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,108.91021728515625,0.922987300333261,True
+supervised input,J03WMX,0.8,random velocities,15,trained R1 model,0.0,True,True,0.0,49.096649169921875,0.2107422365105745,True
+supervised input,J03WMX,0.8,control: one opponent moved 1 m,15,trained R1 model,1.414196252822876,False,True,0.16119416585096935,1.4142122268676758,0.22773723686495567,True
+supervised input,J03WMX,0.8,control: passer velocity changed,15,trained R1 model,1.0399638414382935,True,True,0.2386057529414085,2.000000238418579,0.5059659105963075,True
+supervised input,J03WMX,1.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,107.74223327636719,0.9211627167371033,True
+supervised input,J03WMX,1.2,random positions,15,trained R1 model,0.0,True,True,0.0,908.0955810546875,0.9837385586788553,True
+supervised input,J03WMX,1.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,112.4454574584961,0.9280265732365047,True
+supervised input,J03WMX,1.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,112.4454574584961,0.8293895981316934,True
+supervised input,J03WMX,1.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,116.4454574584961,0.8953754993503382,True
+supervised input,J03WMX,1.2,random velocities,15,trained R1 model,0.0,True,True,0.0,94.004638671875,0.21670415701553974,True
+supervised input,J03WMX,1.2,control: one opponent moved 1 m,15,trained R1 model,1.413116455078125,False,True,0.02748794882060139,1.4139938354492188,0.0284704895941935,True
+supervised input,J03WMX,1.2,control: passer velocity changed,15,trained R1 model,1.0596312284469604,True,True,0.17595779051109106,2.000000476837158,0.25280163641809267,True
+pretraining input and loss,J03WMX,,"other trajectory, ball target moved 25 m",40,new network,0.0,True,True,0.0,72.89693450927734,52.27842092514038,True
+supervised input,J03WN1,0.0,other trajectory,15,trained R1 model,0.0,True,True,0.0,56.59054183959961,0.996680456581554,True
+supervised input,J03WN1,0.0,random positions,15,trained R1 model,0.0,True,True,0.0,931.824951171875,0.9968252259429733,True
+supervised input,J03WN1,0.0,reversed movement,15,trained R1 model,0.0,True,True,0.0,44.74673080444336,0.9871789359063882,True
+supervised input,J03WN1,0.0,stationary ball,15,trained R1 model,0.0,True,True,0.0,44.7420768737793,0.8724604031169888,True
+supervised input,J03WN1,0.0,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,88.26811218261719,0.9164099331006763,True
+supervised input,J03WN1,0.0,random velocities,15,trained R1 model,0.0,True,True,0.0,42.676692962646484,0.6878849086308706,True
+supervised input,J03WN1,0.0,control: one opponent moved 1 m,15,trained R1 model,1.406606674194336,False,True,0.01199886701626346,1.4142112731933594,0.00865097238000756,True
+supervised input,J03WN1,0.0,control: passer velocity changed,15,trained R1 model,1.0792059898376465,True,True,0.30568017079038545,2.000000476837158,0.6641292408290237,True
+supervised input,J03WN1,0.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,62.01798629760742,0.9721053812967456,True
+supervised input,J03WN1,0.2,random positions,15,trained R1 model,0.0,True,True,0.0,1069.73046875,0.9809167846790596,True
+supervised input,J03WN1,0.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,66.7212142944336,0.9520530511358541,True
+supervised input,J03WN1,0.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,66.7212142944336,0.9605386936854148,True
+supervised input,J03WN1,0.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,87.10636901855469,0.8888946652268302,True
+supervised input,J03WN1,0.2,random velocities,15,trained R1 model,0.0,True,True,0.0,64.3271484375,0.1797426939446337,True
+supervised input,J03WN1,0.2,control: one opponent moved 1 m,15,trained R1 model,1.4014277458190918,False,True,0.004434468163922789,1.4141998291015625,0.002723382781839076,True
+supervised input,J03WN1,0.2,control: passer velocity changed,15,trained R1 model,1.043412208557129,True,True,0.5657166702004747,2.000000238418579,0.5033892456045854,True
+supervised input,J03WN1,0.4,other trajectory,15,trained R1 model,0.0,True,True,0.0,59.53738784790039,0.9774473547538354,True
+supervised input,J03WN1,0.4,random positions,15,trained R1 model,0.0,True,True,0.0,1050.7701416015625,0.9292426025452043,True
+supervised input,J03WN1,0.4,reversed movement,15,trained R1 model,0.0,True,True,0.0,40.792205810546875,0.9049725131448867,True
+supervised input,J03WN1,0.4,stationary ball,15,trained R1 model,0.0,True,True,0.0,33.25082015991211,0.7569515400534997,True
+supervised input,J03WN1,0.4,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,93.1358413696289,0.9109977337216248,True
+supervised input,J03WN1,0.4,random velocities,15,trained R1 model,0.0,True,True,0.0,40.27025604248047,0.6444140386741856,True
+supervised input,J03WN1,0.4,control: one opponent moved 1 m,15,trained R1 model,1.4119720458984375,False,True,0.010064571391776689,1.41290283203125,0.0015819596622206333,True
+supervised input,J03WN1,0.4,control: passer velocity changed,15,trained R1 model,1.0631948709487915,True,True,0.4171596645066102,2.000000238418579,0.5426828028521025,True
+supervised input,J03WN1,0.8,other trajectory,15,trained R1 model,0.0,True,True,0.0,71.47747802734375,0.9773440883563488,True
+supervised input,J03WN1,0.8,random positions,15,trained R1 model,0.0,True,True,0.0,833.4902954101562,0.97894459884537,True
+supervised input,J03WN1,0.8,reversed movement,15,trained R1 model,0.0,True,True,0.0,38.40833282470703,0.8614087496685099,True
+supervised input,J03WN1,0.8,stationary ball,15,trained R1 model,0.0,True,True,0.0,32.95283889770508,0.8494499604282391,True
+supervised input,J03WN1,0.8,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,100.64868927001953,0.8890830864536775,True
+supervised input,J03WN1,0.8,random velocities,15,trained R1 model,0.0,True,True,0.0,47.8323860168457,0.08398379764047487,True
+supervised input,J03WN1,0.8,control: one opponent moved 1 m,15,trained R1 model,1.4142093658447266,False,True,0.008471153002297782,1.414215087890625,0.019388665394338145,True
+supervised input,J03WN1,0.8,control: passer velocity changed,15,trained R1 model,1.0499470233917236,True,True,0.3771915589581087,2.000000476837158,0.3125215186904848,True
+supervised input,J03WN1,1.2,other trajectory,15,trained R1 model,0.0,True,True,0.0,66.39826965332031,0.7959445148866378,True
+supervised input,J03WN1,1.2,random positions,15,trained R1 model,0.0,True,True,0.0,1007.0565185546875,0.9945171561787551,True
+supervised input,J03WN1,1.2,reversed movement,15,trained R1 model,0.0,True,True,0.0,53.62128448486328,0.9670706960248957,True
+supervised input,J03WN1,1.2,stationary ball,15,trained R1 model,0.0,True,True,0.0,53.62466812133789,0.9813819222162111,True
+supervised input,J03WN1,1.2,synthetic straight line,15,trained R1 model,0.0,True,True,0.0,81.51004791259766,0.7062362635497145,True
+supervised input,J03WN1,1.2,random velocities,15,trained R1 model,0.0,True,True,0.0,37.99306869506836,0.15210313263241437,True
+supervised input,J03WN1,1.2,control: one opponent moved 1 m,15,trained R1 model,1.3869056701660156,False,True,0.015230373897299587,1.3869056701660156,0.019504670786505834,True
+supervised input,J03WN1,1.2,control: passer velocity changed,15,trained R1 model,1.0604300498962402,True,True,0.30254288587511835,2.000000238418579,0.1599996205820693,True
+pretraining input and loss,J03WN1,,"other trajectory, ball target moved 25 m",40,new network,0.0,True,True,0.0,249.99118041992188,57.86527919769287,True
+cached tensors,all,0.4,all ball values in the cached tensor set to 99,50,,0.0,True,True,0.0,,,True

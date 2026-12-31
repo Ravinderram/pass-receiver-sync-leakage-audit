@@ -1,0 +1,15 @@
+# Versions used for the results. Python 3.12.
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==22.0.0
+scipy==1.18.1
+scikit-learn==1.9.0
+matplotlib==3.11.1
+mplsoccer==1.8.0
+floodlight==1.2.0
+databallpy==0.8.1
+torch==2.5.1
+# Metrica matches only
+kloppy==3.19.1
+# Tests only
+pytest==9.2.0

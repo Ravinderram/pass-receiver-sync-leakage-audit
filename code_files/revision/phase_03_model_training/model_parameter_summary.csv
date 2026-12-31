@@ -1,0 +1,20 @@
+﻿layer,shape,parameters
+gru.weight_ih_l0,192 x 11,2112
+gru.weight_hh_l0,192 x 64,12288
+gru.bias_ih_l0,192,192
+gru.bias_hh_l0,192,192
+attn.in_proj_weight,192 x 64,12288
+attn.in_proj_bias,192,192
+attn.out_proj.weight,64 x 64,4096
+attn.out_proj.bias,64,64
+norm.weight,64,64
+norm.bias,64,64
+edge.0.weight,16 x 3,48
+edge.0.bias,16,16
+edge.2.weight,4 x 16,64
+edge.2.bias,4,4
+head.0.weight,64 x 64,4096
+head.0.bias,64,64
+head.2.weight,1 x 64,64
+head.2.bias,1,1
+total,,35909

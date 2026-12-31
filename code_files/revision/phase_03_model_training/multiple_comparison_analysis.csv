@@ -1,0 +1,27 @@
+﻿family,status,comparison,offset_s,comparisons_in_family,mean_difference_points,p_sign_flip,p_holm,below_0_05_after_holm
+A,primary,model minus gradient boosting,0.0,5,20.039552692423488,0.015625,0.078125,False
+A,primary,model minus gradient boosting,0.2,5,18.313497709563773,0.015625,0.078125,False
+A,primary,model minus gradient boosting,0.4,5,17.213421152804464,0.015625,0.078125,False
+A,primary,model minus gradient boosting,0.8,5,11.872446671138377,0.015625,0.078125,False
+A,primary,model minus gradient boosting,1.2,5,8.900887993729135,0.015625,0.078125,False
+B,primary,model minus ball direction,0.0,5,28.77099860367858,0.015625,0.078125,False
+B,primary,model minus ball direction,0.2,5,34.42120993123052,0.015625,0.078125,False
+B,primary,model minus ball direction,0.4,5,32.59461045830368,0.015625,0.078125,False
+B,primary,model minus ball direction,0.8,5,26.317234654737995,0.015625,0.078125,False
+B,primary,model minus ball direction,1.2,5,23.268380373636138,0.015625,0.078125,False
+C,secondary,model minus nearest teammate,0.0,10,40.90361262479889,0.015625,0.15625,False
+C,secondary,model minus nearest teammate,0.2,10,38.88282957827484,0.015625,0.15625,False
+C,secondary,model minus nearest teammate,0.4,10,37.437469837768354,0.015625,0.15625,False
+C,secondary,model minus nearest teammate,0.8,10,30.175605711181667,0.015625,0.15625,False
+C,secondary,model minus nearest teammate,1.2,10,25.989561541704607,0.015625,0.15625,False
+C,secondary,model minus passer direction,0.0,10,29.776553176477794,0.015625,0.15625,False
+C,secondary,model minus passer direction,0.2,10,28.346241359006846,0.015625,0.15625,False
+C,secondary,model minus passer direction,0.4,10,28.263857113800245,0.015625,0.15625,False
+C,secondary,model minus passer direction,0.8,10,24.101073502677338,0.015625,0.15625,False
+C,secondary,model minus passer direction,1.2,10,20.952999280042658,0.015625,0.15625,False
+D,secondary,model at 0.2 s minus model at 0.0 s,0.2,4,-2.965075785748169,0.015625,0.0625,False
+D,secondary,model at 0.4 s minus model at 0.2 s,0.4,4,-2.5699659516261315,0.015625,0.0625,False
+D,secondary,model at 0.8 s minus model at 0.4 s,0.8,4,-8.727609738018772,0.015625,0.0625,False
+D,secondary,model at 1.2 s minus model at 0.8 s,1.2,4,-5.563405964244841,0.015625,0.0625,False
+E,secondary,"trained 0.0 s, tested 0.4 s, minus the same model tested at 0.0 s",0.4,2,-9.402398323294298,0.015625,0.03125,True
+E,secondary,"trained 0.0 s, tested 0.4 s, minus the model trained at 0.4 s",0.4,2,-3.8673565859199983,0.015625,0.03125,True

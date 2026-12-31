@@ -1,0 +1,58 @@
+﻿item,Metrica 1,Metrica 2,Metrica 3,Bundesliga (three ELASTIC matches)
+format,CSV,CSV,EPTS and JSON,
+frames,145006,141156,143761,
+frames_per_second,25.0,25.0,25.0,
+frame_gaps,0,0,0,
+periods,2,2,2,
+home_goalkeeper,Player11,Player11,P3578,
+away_goalkeeper,Player25,Player25,P3595,
+goalkeeper_source,position,position,metadata and position,
+home_side_first_half,-1.0,1.0,1.0,
+home_side_second_half,1.0,-1.0,-1.0,
+players_home,14,14,17,
+players_away,14,12,18,
+substitutes_used,6,4,13,
+frames_with_22_players,0.9999586224018316,0.9999716625577375,1.0,
+frames_without_ball,0.3913975973407997,0.4100711269800788,0.3222362114899034,
+player_x_range_m,-55.6 to 57.5,-56.0 to 57.8,-56.3 to 56.2,
+player_y_range_m,-37.4 to 37.4,-37.4 to 37.4,-36.8 to 39.3,
+events,1745,1935,3620,
+pass_events,799,964,1121,
+failed_passes_filed_as_ball_lost,257,233,288,
+start_after_end,0,0,0,
+events_outside_their_period,0,0,0,
+excluded: set piece,77,75,82,
+own_shift_period_1_frames,-1,-1,-2,
+own_shift_period_2_frames,-2,-2,-2,
+passes_for_import,722,889,1039,
+own_minus_provider_median_frames,0.0,0.0,0.0,
+own_equals_provider_within_2,0.8019390581717452,0.7615298087739033,0.7382098171318575,
+import_check,period 1: 81 gaps in the frame numbers; period 2: 72 gaps in the frame numbers,period 1: 80 gaps in the frame numbers; period 2: 86 gaps in the frame numbers,period 1: 76 gaps in the frame numbers; period 2: 81 gaps in the frame numbers,
+passes_usable_everywhere,659,801,923,
+passes_lost_after_import,63,88,116,
+"lost, at least once: nan_window",61,88,116,
+"lost, at least once: early",2.0,0,0,
+"usable, own 0.0 s",693,853,988,
+"usable, own 0.2 s",693,855,992,
+"usable, own 0.4 s",690,852,990,
+"usable, own 0.8 s",680,841,971,
+"usable, own 1.2 s",677,826,958,
+"usable, provider 0.0 s",688,844,979,
+"usable, provider 0.2 s",693,853,997,
+"usable, provider 0.4 s",687,849,990,
+"usable, provider 0.8 s",676,836,971,
+"usable, provider 1.2 s",674,822,956,
+ball_missing_at_event,0.0,0.0,0.0,0.0
+median_ball_to_event_m,0.3464694275819874,0.3613667411370339,0.0648275874917416,2.5134311832738425
+ball_to_event_below_1m,0.9722991689750692,0.9797525309336332,0.9672762271414822,0.14108125905878707
+median_ball_to_passer_m,0.093083957275569,0.1000209977954605,0.0759459702683427,0.5389235372699855
+ball_to_passer_below_1m,0.9750692520775625,0.9808773903262092,0.9076034648700674,0.9686837102567439
+median_ball_to_receiver_at_end_m,0.2245395288139696,0.1980796849755177,0.2068547376784017,0.48812265543664485
+flight_frames,22463.0,26246.0,36073.0,21523.666666666668
+flight_straight_2mm,0.8783777767884966,0.8941934008991846,0.8798547390014693,0.040255546351087634
+flight_straight_10mm,0.9150158037661932,0.9280271279433056,0.92437557175727,0.11445242067900578
+flight_median_second_difference_mm,1.0499999999993292,1.0499999999993292,1.0499999999993292,26.88165034082037
+between_frames,22134.0,24923.0,29667.0,16200.333333333334
+between_straight_2mm,0.2417547664226981,0.2335192392569113,0.599925843529848,0.047189781837129297
+between_straight_10mm,0.942802927622662,0.9357220238334067,0.9484612532443456,0.1270836863411544
+between_median_second_difference_mm,3.4310494021576923,3.5584406697308992,1.2509596316427714,26.635682616382912

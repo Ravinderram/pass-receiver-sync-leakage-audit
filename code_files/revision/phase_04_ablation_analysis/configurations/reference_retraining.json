@@ -1,0 +1,32 @@
+[
+ {
+  "fold": 1,
+  "offset": 0.4,
+  "seed": 0,
+  "encoder_identical": true,
+  "model_identical": true,
+  "pretrain_seconds": 9.003752708435059,
+  "main_seconds": 18.006262063980103,
+  "epochs": 41
+ },
+ {
+  "fold": 4,
+  "offset": 0.0,
+  "seed": 3,
+  "encoder_identical": true,
+  "model_identical": true,
+  "pretrain_seconds": 6.576292276382446,
+  "main_seconds": 18.066173553466797,
+  "epochs": 42
+ },
+ {
+  "fold": 6,
+  "offset": 1.2,
+  "seed": 7,
+  "encoder_identical": true,
+  "model_identical": true,
+  "pretrain_seconds": 6.482221364974976,
+  "main_seconds": 8.838058710098267,
+  "epochs": 20
+ }
+]

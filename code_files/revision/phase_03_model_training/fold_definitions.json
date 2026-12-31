@@ -1,0 +1,198 @@
+[
+ {
+  "fold": 1,
+  "test_match": [
+   "J03WPY"
+  ],
+  "validation_match": "J03WOH",
+  "training_matches": [
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ],
+  "pretraining_matches": [
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ],
+  "passes": {
+   "training": 3064,
+   "validation": 503,
+   "test": 659
+  }
+ },
+ {
+  "fold": 2,
+  "test_match": [
+   "J03WOH"
+  ],
+  "validation_match": "J03WQQ",
+  "training_matches": [
+   "J03WPY",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ],
+  "pretraining_matches": [
+   "J03WPY",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ],
+  "passes": {
+   "training": 3054,
+   "validation": 669,
+   "test": 503
+  }
+ },
+ {
+  "fold": 3,
+  "test_match": [
+   "J03WQQ"
+  ],
+  "validation_match": "J03WOY",
+  "training_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ],
+  "pretraining_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ],
+  "passes": {
+   "training": 2991,
+   "validation": 566,
+   "test": 669
+  }
+ },
+ {
+  "fold": 4,
+  "test_match": [
+   "J03WOY"
+  ],
+  "validation_match": "J03WR9",
+  "training_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WMX",
+   "J03WN1"
+  ],
+  "pretraining_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WMX",
+   "J03WN1"
+  ],
+  "passes": {
+   "training": 3006,
+   "validation": 654,
+   "test": 566
+  }
+ },
+ {
+  "fold": 5,
+  "test_match": [
+   "J03WR9"
+  ],
+  "validation_match": "J03WMX",
+  "training_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WN1"
+  ],
+  "pretraining_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WN1"
+  ],
+  "passes": {
+   "training": 2851,
+   "validation": 721,
+   "test": 654
+  }
+ },
+ {
+  "fold": 6,
+  "test_match": [
+   "J03WMX"
+  ],
+  "validation_match": "J03WN1",
+  "training_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9"
+  ],
+  "pretraining_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9"
+  ],
+  "passes": {
+   "training": 3051,
+   "validation": 454,
+   "test": 721
+  }
+ },
+ {
+  "fold": 7,
+  "test_match": [
+   "J03WN1"
+  ],
+  "validation_match": "J03WPY",
+  "training_matches": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ],
+  "pretraining_matches": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ],
+  "passes": {
+   "training": 3113,
+   "validation": 659,
+   "test": 454
+  }
+ },
+ {
+  "fold": "original split (secondary)",
+  "test_match": [
+   "J03WMX",
+   "J03WN1"
+  ],
+  "validation_match": "J03WR9",
+  "training_matches": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY"
+  ]
+ }
+]

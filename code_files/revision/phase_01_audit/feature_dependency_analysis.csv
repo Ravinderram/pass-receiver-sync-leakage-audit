@@ -1,0 +1,15 @@
+﻿feature_index,feature,source,tensor_axis,depends_on_frames_after_cutoff,passes_tested_at_0p4s,percent_passes_affected_players,percent_passes_affected_ball,median_change_players_last_step,median_change_ball_last_step,max_change_any_step,change_in_corrected_mode,contains_receiver_information,status_original,status_corrected
+0,x,"filtered position, rotated so that the passing team attacks +x","(pass, 13 steps, 23 objects, 11 features)","YES, through the filter",4229.0,100.0,99.9527074958619,0.0833568572998046,0.1596126556396484,6.7999114990234375,0.0,NO,FAIL,PASS
+1,y,same,"(pass, 13 steps, 23 objects, 11 features)","YES, through the filter",4229.0,100.0,99.9527074958619,0.0833568572998046,0.1596126556396484,6.7999114990234375,0.0,NO,FAIL,PASS
+2,vx,central difference of filtered x,"(pass, 13 steps, 23 objects, 11 features)","YES, through the filter",4229.0,100.0,99.9527074958619,0.6066832542419434,0.6997307240962982,36.46684646606383,0.0,NO,FAIL,PASS
+3,vy,central difference of filtered y,"(pass, 13 steps, 23 objects, 11 features)","YES, through the filter",4229.0,100.0,99.9527074958619,0.6066832542419434,0.6997307240962982,36.46684646606383,0.0,NO,FAIL,PASS
+4,is_teammate,constant per slot,"(pass, 13 steps, 23 objects, 11 features)",NO,4229.0,0.0,0.0,0.0,0.0,0.0,0.0,NO,PASS,PASS
+5,is_opponent,constant per slot,"(pass, 13 steps, 23 objects, 11 features)",NO,4229.0,0.0,0.0,0.0,0.0,0.0,0.0,NO,PASS,PASS
+6,is_ball,constant per slot,"(pass, 13 steps, 23 objects, 11 features)",NO,4229.0,0.0,0.0,0.0,0.0,0.0,0.0,NO,PASS,PASS
+7,is_passer,constant per slot; the passer comes from the event,"(pass, 13 steps, 23 objects, 11 features)",NO,4229.0,0.0,0.0,0.0,0.0,0.0,0.0,NO,PASS,PASS
+8,is_present,line-up at the emitted frame,"(pass, 13 steps, 23 objects, 11 features)","by design, no effect found",4229.0,0.0,0.0,0.0,0.0,0.0,0.0,NO,PASS,PASS
+9,nearest_opponent_distance,"minimum distance to the other team, same frame","(pass, 13 steps, 23 objects, 11 features)","YES, through the filter",4229.0,100.0,100.0,0.0675649642944336,0.0675649642944336,3.9567184448242174,0.0,NO,FAIL,PASS
+10,distance_to_ball,"distance to the ball, same frame","(pass, 13 steps, 23 objects, 11 features)","YES, through the filter",4229.0,100.0,100.0,0.1961784362792968,0.1961784362792968,2.34768295288086,0.0,NO,FAIL,PASS
+,geometric attention bias,"dx, dy, distance of standardised x, y at the last step",,"YES, through the filter",,,,,,,,NO,FAIL,PASS
+,candidate ordering,team-mates in ascending teamsheet slot,,NO,,,,,,,,NO,PASS,PASS
+,absent-player mask,is_present at the last step,,"by design, no effect found",,,,,,,,NO,PASS,PASS

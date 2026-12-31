@@ -1,0 +1,86 @@
+[
+ {
+  "fold": 1,
+  "test": "J03WPY",
+  "development": [
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "fold": 2,
+  "test": "J03WOH",
+  "development": [
+   "J03WPY",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "fold": 3,
+  "test": "J03WQQ",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "fold": 4,
+  "test": "J03WOY",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WR9",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "fold": 5,
+  "test": "J03WR9",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WMX",
+   "J03WN1"
+  ]
+ },
+ {
+  "fold": 6,
+  "test": "J03WMX",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WN1"
+  ]
+ },
+ {
+  "fold": 7,
+  "test": "J03WN1",
+  "development": [
+   "J03WPY",
+   "J03WOH",
+   "J03WQQ",
+   "J03WOY",
+   "J03WR9",
+   "J03WMX"
+  ]
+ }
+]

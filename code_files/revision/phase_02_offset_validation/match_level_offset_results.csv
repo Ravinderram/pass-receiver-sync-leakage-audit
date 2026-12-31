@@ -1,0 +1,1576 @@
+﻿population,match_id,offset_frames,offset_s,probe,passes,accuracy
+primary: common to the 5 primary offsets,J03WPY,0,0.0,ball_direction,659,0.424886191198786
+primary: common to the 5 primary offsets,J03WOH,0,0.0,ball_direction,503,0.43141153081510936
+primary: common to the 5 primary offsets,J03WQQ,0,0.0,ball_direction,669,0.4110612855007474
+primary: common to the 5 primary offsets,J03WOY,0,0.0,ball_direction,566,0.4081272084805654
+primary: common to the 5 primary offsets,J03WR9,0,0.0,ball_direction,654,0.3944954128440367
+primary: common to the 5 primary offsets,J03WMX,0,0.0,ball_direction,721,0.39805825242718446
+primary: common to the 5 primary offsets,J03WN1,0,0.0,ball_direction,454,0.3722466960352423
+primary: common to the 5 primary offsets,J03WPY,0,0.0,nearest_teammate,659,0.29893778452200304
+primary: common to the 5 primary offsets,J03WOH,0,0.0,nearest_teammate,503,0.2783300198807157
+primary: common to the 5 primary offsets,J03WQQ,0,0.0,nearest_teammate,669,0.28101644245142005
+primary: common to the 5 primary offsets,J03WOY,0,0.0,nearest_teammate,566,0.25618374558303886
+primary: common to the 5 primary offsets,J03WR9,0,0.0,nearest_teammate,654,0.27217125382262997
+primary: common to the 5 primary offsets,J03WMX,0,0.0,nearest_teammate,721,0.29819694868238555
+primary: common to the 5 primary offsets,J03WN1,0,0.0,nearest_teammate,454,0.30616740088105726
+primary: common to the 5 primary offsets,J03WPY,0,0.0,passer_direction,659,0.424886191198786
+primary: common to the 5 primary offsets,J03WOH,0,0.0,passer_direction,503,0.40159045725646125
+primary: common to the 5 primary offsets,J03WQQ,0,0.0,passer_direction,669,0.3841554559043348
+primary: common to the 5 primary offsets,J03WOY,0,0.0,passer_direction,566,0.41872791519434627
+primary: common to the 5 primary offsets,J03WR9,0,0.0,passer_direction,654,0.3256880733944954
+primary: common to the 5 primary offsets,J03WMX,0,0.0,passer_direction,721,0.42718446601941745
+primary: common to the 5 primary offsets,J03WN1,0,0.0,passer_direction,454,0.3876651982378855
+primary: common to the 5 primary offsets,J03WPY,0,0.0,most_advanced,659,0.0622154779969651
+primary: common to the 5 primary offsets,J03WOH,0,0.0,most_advanced,503,0.07157057654075547
+primary: common to the 5 primary offsets,J03WQQ,0,0.0,most_advanced,669,0.07025411061285501
+primary: common to the 5 primary offsets,J03WOY,0,0.0,most_advanced,566,0.09717314487632508
+primary: common to the 5 primary offsets,J03WR9,0,0.0,most_advanced,654,0.05963302752293578
+primary: common to the 5 primary offsets,J03WMX,0,0.0,most_advanced,721,0.0638002773925104
+primary: common to the 5 primary offsets,J03WN1,0,0.0,most_advanced,454,0.1013215859030837
+primary: common to the 5 primary offsets,J03WPY,0,0.0,random,659,0.1
+primary: common to the 5 primary offsets,J03WOH,0,0.0,random,503,0.1
+primary: common to the 5 primary offsets,J03WQQ,0,0.0,random,669,0.10197641587776118
+primary: common to the 5 primary offsets,J03WOY,0,0.0,random,566,0.1
+primary: common to the 5 primary offsets,J03WR9,0,0.0,random,654,0.1
+primary: common to the 5 primary offsets,J03WMX,0,0.0,random,721,0.1
+primary: common to the 5 primary offsets,J03WN1,0,0.0,random,454,0.10469897209985315
+primary: common to the 5 primary offsets,J03WPY,5,0.2,ball_direction,659,0.3550834597875569
+primary: common to the 5 primary offsets,J03WOH,5,0.2,ball_direction,503,0.3359840954274354
+primary: common to the 5 primary offsets,J03WQQ,5,0.2,ball_direction,669,0.3333333333333333
+primary: common to the 5 primary offsets,J03WOY,5,0.2,ball_direction,566,0.3215547703180212
+primary: common to the 5 primary offsets,J03WR9,5,0.2,ball_direction,654,0.28134556574923547
+primary: common to the 5 primary offsets,J03WMX,5,0.2,ball_direction,721,0.34119278779472956
+primary: common to the 5 primary offsets,J03WN1,5,0.2,ball_direction,454,0.2687224669603524
+primary: common to the 5 primary offsets,J03WPY,5,0.2,nearest_teammate,659,0.30349013657056145
+primary: common to the 5 primary offsets,J03WOH,5,0.2,nearest_teammate,503,0.2644135188866799
+primary: common to the 5 primary offsets,J03WQQ,5,0.2,nearest_teammate,669,0.2705530642750374
+primary: common to the 5 primary offsets,J03WOY,5,0.2,nearest_teammate,566,0.2420494699646643
+primary: common to the 5 primary offsets,J03WR9,5,0.2,nearest_teammate,654,0.2599388379204893
+primary: common to the 5 primary offsets,J03WMX,5,0.2,nearest_teammate,721,0.2871012482662968
+primary: common to the 5 primary offsets,J03WN1,5,0.2,nearest_teammate,454,0.2973568281938326
+primary: common to the 5 primary offsets,J03WPY,5,0.2,passer_direction,659,0.40212443095599393
+primary: common to the 5 primary offsets,J03WOH,5,0.2,passer_direction,503,0.3757455268389662
+primary: common to the 5 primary offsets,J03WQQ,5,0.2,passer_direction,669,0.3901345291479821
+primary: common to the 5 primary offsets,J03WOY,5,0.2,passer_direction,566,0.38869257950530034
+primary: common to the 5 primary offsets,J03WR9,5,0.2,passer_direction,654,0.3149847094801223
+primary: common to the 5 primary offsets,J03WMX,5,0.2,passer_direction,721,0.4119278779472954
+primary: common to the 5 primary offsets,J03WN1,5,0.2,passer_direction,454,0.3788546255506608
+primary: common to the 5 primary offsets,J03WPY,5,0.2,most_advanced,659,0.0637329286798179
+primary: common to the 5 primary offsets,J03WOH,5,0.2,most_advanced,503,0.07157057654075547
+primary: common to the 5 primary offsets,J03WQQ,5,0.2,most_advanced,669,0.06726457399103139
+primary: common to the 5 primary offsets,J03WOY,5,0.2,most_advanced,566,0.09717314487632508
+primary: common to the 5 primary offsets,J03WR9,5,0.2,most_advanced,654,0.05963302752293578
+primary: common to the 5 primary offsets,J03WMX,5,0.2,most_advanced,721,0.0651872399445215
+primary: common to the 5 primary offsets,J03WN1,5,0.2,most_advanced,454,0.09691629955947137
+primary: common to the 5 primary offsets,J03WPY,5,0.2,random,659,0.1
+primary: common to the 5 primary offsets,J03WOH,5,0.2,random,503,0.1
+primary: common to the 5 primary offsets,J03WQQ,5,0.2,random,669,0.10197641587776118
+primary: common to the 5 primary offsets,J03WOY,5,0.2,random,566,0.1
+primary: common to the 5 primary offsets,J03WR9,5,0.2,random,654,0.1
+primary: common to the 5 primary offsets,J03WMX,5,0.2,random,721,0.1
+primary: common to the 5 primary offsets,J03WN1,5,0.2,random,454,0.10469897209985315
+primary: common to the 5 primary offsets,J03WPY,10,0.4,ball_direction,659,0.33839150227617604
+primary: common to the 5 primary offsets,J03WOH,10,0.4,ball_direction,503,0.3359840954274354
+primary: common to the 5 primary offsets,J03WQQ,10,0.4,ball_direction,669,0.34080717488789236
+primary: common to the 5 primary offsets,J03WOY,10,0.4,ball_direction,566,0.31802120141342755
+primary: common to the 5 primary offsets,J03WR9,10,0.4,ball_direction,654,0.28440366972477066
+primary: common to the 5 primary offsets,J03WMX,10,0.4,ball_direction,721,0.3120665742024965
+primary: common to the 5 primary offsets,J03WN1,10,0.4,ball_direction,454,0.2555066079295154
+primary: common to the 5 primary offsets,J03WPY,10,0.4,nearest_teammate,659,0.2928679817905918
+primary: common to the 5 primary offsets,J03WOH,10,0.4,nearest_teammate,503,0.2584493041749503
+primary: common to the 5 primary offsets,J03WQQ,10,0.4,nearest_teammate,669,0.2571001494768311
+primary: common to the 5 primary offsets,J03WOY,10,0.4,nearest_teammate,566,0.22791519434628976
+primary: common to the 5 primary offsets,J03WR9,10,0.4,nearest_teammate,654,0.25688073394495414
+primary: common to the 5 primary offsets,J03WMX,10,0.4,nearest_teammate,721,0.27323162274618584
+primary: common to the 5 primary offsets,J03WN1,10,0.4,nearest_teammate,454,0.27973568281938327
+primary: common to the 5 primary offsets,J03WPY,10,0.4,passer_direction,659,0.3899848254931715
+primary: common to the 5 primary offsets,J03WOH,10,0.4,passer_direction,503,0.36381709741550694
+primary: common to the 5 primary offsets,J03WQQ,10,0.4,passer_direction,669,0.37070254110612855
+primary: common to the 5 primary offsets,J03WOY,10,0.4,passer_direction,566,0.3657243816254417
+primary: common to the 5 primary offsets,J03WR9,10,0.4,passer_direction,654,0.3012232415902141
+primary: common to the 5 primary offsets,J03WMX,10,0.4,passer_direction,721,0.37309292649098474
+primary: common to the 5 primary offsets,J03WN1,10,0.4,passer_direction,454,0.3237885462555066
+primary: common to the 5 primary offsets,J03WPY,10,0.4,most_advanced,659,0.06980273141122914
+primary: common to the 5 primary offsets,J03WOH,10,0.4,most_advanced,503,0.073558648111332
+primary: common to the 5 primary offsets,J03WQQ,10,0.4,most_advanced,669,0.07025411061285501
+primary: common to the 5 primary offsets,J03WOY,10,0.4,most_advanced,566,0.09717314487632508
+primary: common to the 5 primary offsets,J03WR9,10,0.4,most_advanced,654,0.06116207951070336
+primary: common to the 5 primary offsets,J03WMX,10,0.4,most_advanced,721,0.06796116504854369
+primary: common to the 5 primary offsets,J03WN1,10,0.4,most_advanced,454,0.10352422907488987
+primary: common to the 5 primary offsets,J03WPY,10,0.4,random,659,0.1
+primary: common to the 5 primary offsets,J03WOH,10,0.4,random,503,0.1
+primary: common to the 5 primary offsets,J03WQQ,10,0.4,random,669,0.10197641587776118
+primary: common to the 5 primary offsets,J03WOY,10,0.4,random,566,0.1
+primary: common to the 5 primary offsets,J03WR9,10,0.4,random,654,0.1
+primary: common to the 5 primary offsets,J03WMX,10,0.4,random,721,0.1
+primary: common to the 5 primary offsets,J03WN1,10,0.4,random,454,0.10469897209985315
+primary: common to the 5 primary offsets,J03WPY,20,0.8,ball_direction,659,0.3141122913505311
+primary: common to the 5 primary offsets,J03WOH,20,0.8,ball_direction,503,0.3240556660039761
+primary: common to the 5 primary offsets,J03WQQ,20,0.8,ball_direction,669,0.30493273542600896
+primary: common to the 5 primary offsets,J03WOY,20,0.8,ball_direction,566,0.2879858657243816
+primary: common to the 5 primary offsets,J03WR9,20,0.8,ball_direction,654,0.26452599388379205
+primary: common to the 5 primary offsets,J03WMX,20,0.8,ball_direction,721,0.2801664355062413
+primary: common to the 5 primary offsets,J03WN1,20,0.8,ball_direction,454,0.23788546255506607
+primary: common to the 5 primary offsets,J03WPY,20,0.8,nearest_teammate,659,0.2701062215477997
+primary: common to the 5 primary offsets,J03WOH,20,0.8,nearest_teammate,503,0.2524850894632207
+primary: common to the 5 primary offsets,J03WQQ,20,0.8,nearest_teammate,669,0.23916292974588937
+primary: common to the 5 primary offsets,J03WOY,20,0.8,nearest_teammate,566,0.2137809187279152
+primary: common to the 5 primary offsets,J03WR9,20,0.8,nearest_teammate,654,0.2415902140672783
+primary: common to the 5 primary offsets,J03WMX,20,0.8,nearest_teammate,721,0.2621359223300971
+primary: common to the 5 primary offsets,J03WN1,20,0.8,nearest_teammate,454,0.2643171806167401
+primary: common to the 5 primary offsets,J03WPY,20,0.8,passer_direction,659,0.3550834597875569
+primary: common to the 5 primary offsets,J03WOH,20,0.8,passer_direction,503,0.3121272365805169
+primary: common to the 5 primary offsets,J03WQQ,20,0.8,passer_direction,669,0.3482810164424514
+primary: common to the 5 primary offsets,J03WOY,20,0.8,passer_direction,566,0.30742049469964666
+primary: common to the 5 primary offsets,J03WR9,20,0.8,passer_direction,654,0.27675840978593275
+primary: common to the 5 primary offsets,J03WMX,20,0.8,passer_direction,721,0.3356449375866852
+primary: common to the 5 primary offsets,J03WN1,20,0.8,passer_direction,454,0.23348017621145375
+primary: common to the 5 primary offsets,J03WPY,20,0.8,most_advanced,659,0.07132018209408195
+primary: common to the 5 primary offsets,J03WOH,20,0.8,most_advanced,503,0.06560636182902585
+primary: common to the 5 primary offsets,J03WQQ,20,0.8,most_advanced,669,0.07174887892376682
+primary: common to the 5 primary offsets,J03WOY,20,0.8,most_advanced,566,0.09540636042402827
+primary: common to the 5 primary offsets,J03WR9,20,0.8,most_advanced,654,0.05963302752293578
+primary: common to the 5 primary offsets,J03WMX,20,0.8,most_advanced,721,0.0651872399445215
+primary: common to the 5 primary offsets,J03WN1,20,0.8,most_advanced,454,0.10352422907488987
+primary: common to the 5 primary offsets,J03WPY,20,0.8,random,659,0.1
+primary: common to the 5 primary offsets,J03WOH,20,0.8,random,503,0.1
+primary: common to the 5 primary offsets,J03WQQ,20,0.8,random,669,0.10197641587776118
+primary: common to the 5 primary offsets,J03WOY,20,0.8,random,566,0.1
+primary: common to the 5 primary offsets,J03WR9,20,0.8,random,654,0.1
+primary: common to the 5 primary offsets,J03WMX,20,0.8,random,721,0.1
+primary: common to the 5 primary offsets,J03WN1,20,0.8,random,454,0.10469897209985315
+primary: common to the 5 primary offsets,J03WPY,30,1.2,ball_direction,659,0.2473444613050076
+primary: common to the 5 primary offsets,J03WOH,30,1.2,ball_direction,503,0.2962226640159046
+primary: common to the 5 primary offsets,J03WQQ,30,1.2,ball_direction,669,0.2944693572496263
+primary: common to the 5 primary offsets,J03WOY,30,1.2,ball_direction,566,0.2597173144876325
+primary: common to the 5 primary offsets,J03WR9,30,1.2,ball_direction,654,0.2599388379204893
+primary: common to the 5 primary offsets,J03WMX,30,1.2,ball_direction,721,0.26629680998613037
+primary: common to the 5 primary offsets,J03WN1,30,1.2,ball_direction,454,0.21365638766519823
+primary: common to the 5 primary offsets,J03WPY,30,1.2,nearest_teammate,659,0.25948406676783003
+primary: common to the 5 primary offsets,J03WOH,30,1.2,nearest_teammate,503,0.24453280318091453
+primary: common to the 5 primary offsets,J03WQQ,30,1.2,nearest_teammate,669,0.23168908819133036
+primary: common to the 5 primary offsets,J03WOY,30,1.2,nearest_teammate,566,0.1872791519434629
+primary: common to the 5 primary offsets,J03WR9,30,1.2,nearest_teammate,654,0.22782874617737003
+primary: common to the 5 primary offsets,J03WMX,30,1.2,nearest_teammate,721,0.24965325936199723
+primary: common to the 5 primary offsets,J03WN1,30,1.2,nearest_teammate,454,0.24669603524229075
+primary: common to the 5 primary offsets,J03WPY,30,1.2,passer_direction,659,0.3186646433990895
+primary: common to the 5 primary offsets,J03WOH,30,1.2,passer_direction,503,0.31411530815109345
+primary: common to the 5 primary offsets,J03WQQ,30,1.2,passer_direction,669,0.3004484304932735
+primary: common to the 5 primary offsets,J03WOY,30,1.2,passer_direction,566,0.2879858657243816
+primary: common to the 5 primary offsets,J03WR9,30,1.2,passer_direction,654,0.24617737003058104
+primary: common to the 5 primary offsets,J03WMX,30,1.2,passer_direction,721,0.3120665742024965
+primary: common to the 5 primary offsets,J03WN1,30,1.2,passer_direction,454,0.22026431718061673
+primary: common to the 5 primary offsets,J03WPY,30,1.2,most_advanced,659,0.07738998482549317
+primary: common to the 5 primary offsets,J03WOH,30,1.2,most_advanced,503,0.06958250497017893
+primary: common to the 5 primary offsets,J03WQQ,30,1.2,most_advanced,669,0.07473841554559044
+primary: common to the 5 primary offsets,J03WOY,30,1.2,most_advanced,566,0.09363957597173145
+primary: common to the 5 primary offsets,J03WR9,30,1.2,most_advanced,654,0.06269113149847094
+primary: common to the 5 primary offsets,J03WMX,30,1.2,most_advanced,721,0.06657420249653259
+primary: common to the 5 primary offsets,J03WN1,30,1.2,most_advanced,454,0.1013215859030837
+primary: common to the 5 primary offsets,J03WPY,30,1.2,random,659,0.1
+primary: common to the 5 primary offsets,J03WOH,30,1.2,random,503,0.1
+primary: common to the 5 primary offsets,J03WQQ,30,1.2,random,669,0.10197641587776118
+primary: common to the 5 primary offsets,J03WOY,30,1.2,random,566,0.1
+primary: common to the 5 primary offsets,J03WR9,30,1.2,random,654,0.1
+primary: common to the 5 primary offsets,J03WMX,30,1.2,random,721,0.1
+primary: common to the 5 primary offsets,J03WN1,30,1.2,random,454,0.10469897209985315
+all eligible passes,J03WPY,0,0.0,ball_direction,659,0.424886191198786
+all eligible passes,J03WOH,0,0.0,ball_direction,503,0.43141153081510936
+all eligible passes,J03WQQ,0,0.0,ball_direction,670,0.41044776119402987
+all eligible passes,J03WOY,0,0.0,ball_direction,566,0.4081272084805654
+all eligible passes,J03WR9,0,0.0,ball_direction,655,0.39541984732824426
+all eligible passes,J03WMX,0,0.0,ball_direction,722,0.3975069252077562
+all eligible passes,J03WN1,0,0.0,ball_direction,455,0.37362637362637363
+all eligible passes,J03WPY,0,0.0,nearest_teammate,659,0.29893778452200304
+all eligible passes,J03WOH,0,0.0,nearest_teammate,503,0.2783300198807157
+all eligible passes,J03WQQ,0,0.0,nearest_teammate,670,0.28059701492537314
+all eligible passes,J03WOY,0,0.0,nearest_teammate,566,0.25618374558303886
+all eligible passes,J03WR9,0,0.0,nearest_teammate,655,0.2717557251908397
+all eligible passes,J03WMX,0,0.0,nearest_teammate,722,0.29916897506925205
+all eligible passes,J03WN1,0,0.0,nearest_teammate,455,0.3054945054945055
+all eligible passes,J03WPY,0,0.0,passer_direction,659,0.424886191198786
+all eligible passes,J03WOH,0,0.0,passer_direction,503,0.40159045725646125
+all eligible passes,J03WQQ,0,0.0,passer_direction,670,0.3850746268656716
+all eligible passes,J03WOY,0,0.0,passer_direction,566,0.41872791519434627
+all eligible passes,J03WR9,0,0.0,passer_direction,655,0.3251908396946565
+all eligible passes,J03WMX,0,0.0,passer_direction,722,0.4265927977839335
+all eligible passes,J03WN1,0,0.0,passer_direction,455,0.389010989010989
+all eligible passes,J03WPY,0,0.0,most_advanced,659,0.0622154779969651
+all eligible passes,J03WOH,0,0.0,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,0,0.0,most_advanced,670,0.07014925373134329
+all eligible passes,J03WOY,0,0.0,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,0,0.0,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,0,0.0,most_advanced,722,0.06371191135734072
+all eligible passes,J03WN1,0,0.0,most_advanced,455,0.1010989010989011
+all eligible passes,J03WPY,0,0.0,random,659,0.1
+all eligible passes,J03WOH,0,0.0,random,503,0.1
+all eligible passes,J03WQQ,0,0.0,random,670,0.10197346600331675
+all eligible passes,J03WOY,0,0.0,random,566,0.1
+all eligible passes,J03WR9,0,0.0,random,655,0.1
+all eligible passes,J03WMX,0,0.0,random,722,0.1
+all eligible passes,J03WN1,0,0.0,random,455,0.10471306471306471
+all eligible passes,J03WPY,1,0.04,ball_direction,659,0.38088012139605465
+all eligible passes,J03WOH,1,0.04,ball_direction,503,0.3956262425447316
+all eligible passes,J03WQQ,1,0.04,ball_direction,670,0.382089552238806
+all eligible passes,J03WOY,1,0.04,ball_direction,566,0.3833922261484099
+all eligible passes,J03WR9,1,0.04,ball_direction,655,0.33587786259541985
+all eligible passes,J03WMX,1,0.04,ball_direction,722,0.3767313019390582
+all eligible passes,J03WN1,1,0.04,ball_direction,455,0.35824175824175825
+all eligible passes,J03WPY,1,0.04,nearest_teammate,659,0.30045523520485584
+all eligible passes,J03WOH,1,0.04,nearest_teammate,503,0.268389662027833
+all eligible passes,J03WQQ,1,0.04,nearest_teammate,670,0.28059701492537314
+all eligible passes,J03WOY,1,0.04,nearest_teammate,566,0.25618374558303886
+all eligible passes,J03WR9,1,0.04,nearest_teammate,655,0.26259541984732826
+all eligible passes,J03WMX,1,0.04,nearest_teammate,722,0.296398891966759
+all eligible passes,J03WN1,1,0.04,nearest_teammate,455,0.3010989010989011
+all eligible passes,J03WPY,1,0.04,passer_direction,659,0.40971168437025796
+all eligible passes,J03WOH,1,0.04,passer_direction,503,0.3996023856858847
+all eligible passes,J03WQQ,1,0.04,passer_direction,670,0.39104477611940297
+all eligible passes,J03WOY,1,0.04,passer_direction,566,0.3992932862190813
+all eligible passes,J03WR9,1,0.04,passer_direction,655,0.32213740458015266
+all eligible passes,J03WMX,1,0.04,passer_direction,722,0.42105263157894735
+all eligible passes,J03WN1,1,0.04,passer_direction,455,0.3802197802197802
+all eligible passes,J03WPY,1,0.04,most_advanced,659,0.0637329286798179
+all eligible passes,J03WOH,1,0.04,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,1,0.04,most_advanced,670,0.06716417910447761
+all eligible passes,J03WOY,1,0.04,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,1,0.04,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,1,0.04,most_advanced,722,0.06371191135734072
+all eligible passes,J03WN1,1,0.04,most_advanced,455,0.10329670329670329
+all eligible passes,J03WPY,1,0.04,random,659,0.1
+all eligible passes,J03WOH,1,0.04,random,503,0.1
+all eligible passes,J03WQQ,1,0.04,random,670,0.10197346600331675
+all eligible passes,J03WOY,1,0.04,random,566,0.1
+all eligible passes,J03WR9,1,0.04,random,655,0.1
+all eligible passes,J03WMX,1,0.04,random,722,0.1
+all eligible passes,J03WN1,1,0.04,random,455,0.10471306471306471
+all eligible passes,J03WPY,2,0.08,ball_direction,659,0.3990895295902883
+all eligible passes,J03WOH,2,0.08,ball_direction,503,0.3817097415506958
+all eligible passes,J03WQQ,2,0.08,ball_direction,670,0.38656716417910447
+all eligible passes,J03WOY,2,0.08,ball_direction,566,0.37809187279151946
+all eligible passes,J03WR9,2,0.08,ball_direction,655,0.33129770992366414
+all eligible passes,J03WMX,2,0.08,ball_direction,722,0.3878116343490305
+all eligible passes,J03WN1,2,0.08,ball_direction,455,0.35604395604395606
+all eligible passes,J03WPY,2,0.08,nearest_teammate,659,0.30197268588770865
+all eligible passes,J03WOH,2,0.08,nearest_teammate,503,0.268389662027833
+all eligible passes,J03WQQ,2,0.08,nearest_teammate,670,0.27313432835820894
+all eligible passes,J03WOY,2,0.08,nearest_teammate,566,0.254416961130742
+all eligible passes,J03WR9,2,0.08,nearest_teammate,655,0.2641221374045801
+all eligible passes,J03WMX,2,0.08,nearest_teammate,722,0.296398891966759
+all eligible passes,J03WN1,2,0.08,nearest_teammate,455,0.3010989010989011
+all eligible passes,J03WPY,2,0.08,passer_direction,659,0.417298937784522
+all eligible passes,J03WOH,2,0.08,passer_direction,503,0.3976143141153082
+all eligible passes,J03WQQ,2,0.08,passer_direction,670,0.39552238805970147
+all eligible passes,J03WOY,2,0.08,passer_direction,566,0.3957597173144876
+all eligible passes,J03WR9,2,0.08,passer_direction,655,0.3145038167938931
+all eligible passes,J03WMX,2,0.08,passer_direction,722,0.4182825484764543
+all eligible passes,J03WN1,2,0.08,passer_direction,455,0.3824175824175824
+all eligible passes,J03WPY,2,0.08,most_advanced,659,0.0637329286798179
+all eligible passes,J03WOH,2,0.08,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,2,0.08,most_advanced,670,0.06716417910447761
+all eligible passes,J03WOY,2,0.08,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,2,0.08,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,2,0.08,most_advanced,722,0.062326869806094184
+all eligible passes,J03WN1,2,0.08,most_advanced,455,0.0967032967032967
+all eligible passes,J03WPY,2,0.08,random,659,0.1
+all eligible passes,J03WOH,2,0.08,random,503,0.1
+all eligible passes,J03WQQ,2,0.08,random,670,0.10197346600331675
+all eligible passes,J03WOY,2,0.08,random,566,0.1
+all eligible passes,J03WR9,2,0.08,random,655,0.1
+all eligible passes,J03WMX,2,0.08,random,722,0.1
+all eligible passes,J03WN1,2,0.08,random,455,0.10471306471306471
+all eligible passes,J03WPY,3,0.12,ball_direction,659,0.37936267071320184
+all eligible passes,J03WOH,3,0.12,ball_direction,503,0.3697813121272366
+all eligible passes,J03WQQ,3,0.12,ball_direction,670,0.3761194029850746
+all eligible passes,J03WOY,3,0.12,ball_direction,566,0.3674911660777385
+all eligible passes,J03WR9,3,0.12,ball_direction,655,0.31603053435114503
+all eligible passes,J03WMX,3,0.12,ball_direction,722,0.37119113573407203
+all eligible passes,J03WN1,3,0.12,ball_direction,455,0.34065934065934067
+all eligible passes,J03WPY,3,0.12,nearest_teammate,659,0.29893778452200304
+all eligible passes,J03WOH,3,0.12,nearest_teammate,503,0.27037773359840955
+all eligible passes,J03WQQ,3,0.12,nearest_teammate,670,0.26865671641791045
+all eligible passes,J03WOY,3,0.12,nearest_teammate,566,0.254416961130742
+all eligible passes,J03WR9,3,0.12,nearest_teammate,655,0.26259541984732826
+all eligible passes,J03WMX,3,0.12,nearest_teammate,722,0.2922437673130194
+all eligible passes,J03WN1,3,0.12,nearest_teammate,455,0.3032967032967033
+all eligible passes,J03WPY,3,0.12,passer_direction,659,0.4142640364188164
+all eligible passes,J03WOH,3,0.12,passer_direction,503,0.3856858846918489
+all eligible passes,J03WQQ,3,0.12,passer_direction,670,0.39104477611940297
+all eligible passes,J03WOY,3,0.12,passer_direction,566,0.39045936395759717
+all eligible passes,J03WR9,3,0.12,passer_direction,655,0.31755725190839695
+all eligible passes,J03WMX,3,0.12,passer_direction,722,0.4155124653739612
+all eligible passes,J03WN1,3,0.12,passer_direction,455,0.37362637362637363
+all eligible passes,J03WPY,3,0.12,most_advanced,659,0.0637329286798179
+all eligible passes,J03WOH,3,0.12,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,3,0.12,most_advanced,670,0.06716417910447761
+all eligible passes,J03WOY,3,0.12,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,3,0.12,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,3,0.12,most_advanced,722,0.06371191135734072
+all eligible passes,J03WN1,3,0.12,most_advanced,455,0.0967032967032967
+all eligible passes,J03WPY,3,0.12,random,659,0.1
+all eligible passes,J03WOH,3,0.12,random,503,0.1
+all eligible passes,J03WQQ,3,0.12,random,670,0.10197346600331675
+all eligible passes,J03WOY,3,0.12,random,566,0.1
+all eligible passes,J03WR9,3,0.12,random,655,0.1
+all eligible passes,J03WMX,3,0.12,random,722,0.1
+all eligible passes,J03WN1,3,0.12,random,455,0.10471306471306471
+all eligible passes,J03WPY,4,0.16,ball_direction,659,0.3520485584218513
+all eligible passes,J03WOH,4,0.16,ball_direction,503,0.3379721669980119
+all eligible passes,J03WQQ,4,0.16,ball_direction,670,0.3373134328358209
+all eligible passes,J03WOY,4,0.16,ball_direction,566,0.34275618374558303
+all eligible passes,J03WR9,4,0.16,ball_direction,655,0.29923664122137406
+all eligible passes,J03WMX,4,0.16,ball_direction,722,0.3518005540166205
+all eligible passes,J03WN1,4,0.16,ball_direction,455,0.2703296703296703
+all eligible passes,J03WPY,4,0.16,nearest_teammate,659,0.30197268588770865
+all eligible passes,J03WOH,4,0.16,nearest_teammate,503,0.2664015904572565
+all eligible passes,J03WQQ,4,0.16,nearest_teammate,670,0.2701492537313433
+all eligible passes,J03WOY,4,0.16,nearest_teammate,566,0.24734982332155478
+all eligible passes,J03WR9,4,0.16,nearest_teammate,655,0.26106870229007634
+all eligible passes,J03WMX,4,0.16,nearest_teammate,722,0.29085872576177285
+all eligible passes,J03WN1,4,0.16,nearest_teammate,455,0.2989010989010989
+all eligible passes,J03WPY,4,0.16,passer_direction,659,0.40819423368740515
+all eligible passes,J03WOH,4,0.16,passer_direction,503,0.3817097415506958
+all eligible passes,J03WQQ,4,0.16,passer_direction,670,0.39552238805970147
+all eligible passes,J03WOY,4,0.16,passer_direction,566,0.38869257950530034
+all eligible passes,J03WR9,4,0.16,passer_direction,655,0.3145038167938931
+all eligible passes,J03WMX,4,0.16,passer_direction,722,0.4155124653739612
+all eligible passes,J03WN1,4,0.16,passer_direction,455,0.37142857142857144
+all eligible passes,J03WPY,4,0.16,most_advanced,659,0.06525037936267071
+all eligible passes,J03WOH,4,0.16,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,4,0.16,most_advanced,670,0.06417910447761194
+all eligible passes,J03WOY,4,0.16,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,4,0.16,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,4,0.16,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,4,0.16,most_advanced,455,0.0967032967032967
+all eligible passes,J03WPY,4,0.16,random,659,0.1
+all eligible passes,J03WOH,4,0.16,random,503,0.1
+all eligible passes,J03WQQ,4,0.16,random,670,0.10197346600331675
+all eligible passes,J03WOY,4,0.16,random,566,0.1
+all eligible passes,J03WR9,4,0.16,random,655,0.1
+all eligible passes,J03WMX,4,0.16,random,722,0.1
+all eligible passes,J03WN1,4,0.16,random,455,0.10471306471306471
+all eligible passes,J03WPY,5,0.2,ball_direction,659,0.3550834597875569
+all eligible passes,J03WOH,5,0.2,ball_direction,503,0.3359840954274354
+all eligible passes,J03WQQ,5,0.2,ball_direction,670,0.3328358208955224
+all eligible passes,J03WOY,5,0.2,ball_direction,566,0.3215547703180212
+all eligible passes,J03WR9,5,0.2,ball_direction,655,0.28091603053435116
+all eligible passes,J03WMX,5,0.2,ball_direction,722,0.3407202216066482
+all eligible passes,J03WN1,5,0.2,ball_direction,455,0.2703296703296703
+all eligible passes,J03WPY,5,0.2,nearest_teammate,659,0.30349013657056145
+all eligible passes,J03WOH,5,0.2,nearest_teammate,503,0.2644135188866799
+all eligible passes,J03WQQ,5,0.2,nearest_teammate,670,0.2701492537313433
+all eligible passes,J03WOY,5,0.2,nearest_teammate,566,0.2420494699646643
+all eligible passes,J03WR9,5,0.2,nearest_teammate,655,0.2595419847328244
+all eligible passes,J03WMX,5,0.2,nearest_teammate,722,0.2880886426592798
+all eligible passes,J03WN1,5,0.2,nearest_teammate,455,0.2967032967032967
+all eligible passes,J03WPY,5,0.2,passer_direction,659,0.40212443095599393
+all eligible passes,J03WOH,5,0.2,passer_direction,503,0.3757455268389662
+all eligible passes,J03WQQ,5,0.2,passer_direction,670,0.39104477611940297
+all eligible passes,J03WOY,5,0.2,passer_direction,566,0.38869257950530034
+all eligible passes,J03WR9,5,0.2,passer_direction,655,0.3145038167938931
+all eligible passes,J03WMX,5,0.2,passer_direction,722,0.4113573407202216
+all eligible passes,J03WN1,5,0.2,passer_direction,455,0.3802197802197802
+all eligible passes,J03WPY,5,0.2,most_advanced,659,0.0637329286798179
+all eligible passes,J03WOH,5,0.2,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,5,0.2,most_advanced,670,0.06716417910447761
+all eligible passes,J03WOY,5,0.2,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,5,0.2,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,5,0.2,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,5,0.2,most_advanced,455,0.0967032967032967
+all eligible passes,J03WPY,5,0.2,random,659,0.1
+all eligible passes,J03WOH,5,0.2,random,503,0.1
+all eligible passes,J03WQQ,5,0.2,random,670,0.10197346600331675
+all eligible passes,J03WOY,5,0.2,random,566,0.1
+all eligible passes,J03WR9,5,0.2,random,655,0.1
+all eligible passes,J03WMX,5,0.2,random,722,0.1
+all eligible passes,J03WN1,5,0.2,random,455,0.10471306471306471
+all eligible passes,J03WPY,6,0.24,ball_direction,659,0.3490136570561457
+all eligible passes,J03WOH,6,0.24,ball_direction,503,0.3399602385685885
+all eligible passes,J03WQQ,6,0.24,ball_direction,670,0.32985074626865674
+all eligible passes,J03WOY,6,0.24,ball_direction,566,0.31625441696113077
+all eligible passes,J03WR9,6,0.24,ball_direction,655,0.29770992366412213
+all eligible passes,J03WMX,6,0.24,ball_direction,722,0.32271468144044324
+all eligible passes,J03WN1,6,0.24,ball_direction,454,0.2665198237885463
+all eligible passes,J03WPY,6,0.24,nearest_teammate,659,0.30045523520485584
+all eligible passes,J03WOH,6,0.24,nearest_teammate,503,0.26043737574552683
+all eligible passes,J03WQQ,6,0.24,nearest_teammate,670,0.26417910447761195
+all eligible passes,J03WOY,6,0.24,nearest_teammate,566,0.23498233215547704
+all eligible passes,J03WR9,6,0.24,nearest_teammate,655,0.2580152671755725
+all eligible passes,J03WMX,6,0.24,nearest_teammate,722,0.2853185595567867
+all eligible passes,J03WN1,6,0.24,nearest_teammate,454,0.29295154185022027
+all eligible passes,J03WPY,6,0.24,passer_direction,659,0.3990895295902883
+all eligible passes,J03WOH,6,0.24,passer_direction,503,0.3797216699801193
+all eligible passes,J03WQQ,6,0.24,passer_direction,670,0.3895522388059702
+all eligible passes,J03WOY,6,0.24,passer_direction,566,0.39752650176678445
+all eligible passes,J03WR9,6,0.24,passer_direction,655,0.30381679389312977
+all eligible passes,J03WMX,6,0.24,passer_direction,722,0.4002770083102493
+all eligible passes,J03WN1,6,0.24,passer_direction,454,0.35462555066079293
+all eligible passes,J03WPY,6,0.24,most_advanced,659,0.0622154779969651
+all eligible passes,J03WOH,6,0.24,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,6,0.24,most_advanced,670,0.06865671641791045
+all eligible passes,J03WOY,6,0.24,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,6,0.24,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,6,0.24,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,6,0.24,most_advanced,454,0.1013215859030837
+all eligible passes,J03WPY,6,0.24,random,659,0.1
+all eligible passes,J03WOH,6,0.24,random,503,0.1
+all eligible passes,J03WQQ,6,0.24,random,670,0.10197346600331675
+all eligible passes,J03WOY,6,0.24,random,566,0.1
+all eligible passes,J03WR9,6,0.24,random,655,0.1
+all eligible passes,J03WMX,6,0.24,random,722,0.1
+all eligible passes,J03WN1,6,0.24,random,454,0.10469897209985315
+all eligible passes,J03WPY,7,0.28,ball_direction,659,0.3581183611532625
+all eligible passes,J03WOH,7,0.28,ball_direction,503,0.3320079522862823
+all eligible passes,J03WQQ,7,0.28,ball_direction,670,0.3328358208955224
+all eligible passes,J03WOY,7,0.28,ball_direction,566,0.30565371024734983
+all eligible passes,J03WR9,7,0.28,ball_direction,655,0.2931297709923664
+all eligible passes,J03WMX,7,0.28,ball_direction,722,0.33102493074792244
+all eligible passes,J03WN1,7,0.28,ball_direction,454,0.27973568281938327
+all eligible passes,J03WPY,7,0.28,nearest_teammate,659,0.29742033383915023
+all eligible passes,J03WOH,7,0.28,nearest_teammate,503,0.26043737574552683
+all eligible passes,J03WQQ,7,0.28,nearest_teammate,670,0.26417910447761195
+all eligible passes,J03WOY,7,0.28,nearest_teammate,566,0.23674911660777384
+all eligible passes,J03WR9,7,0.28,nearest_teammate,655,0.26106870229007634
+all eligible passes,J03WMX,7,0.28,nearest_teammate,722,0.28254847645429365
+all eligible passes,J03WN1,7,0.28,nearest_teammate,454,0.28854625550660795
+all eligible passes,J03WPY,7,0.28,passer_direction,659,0.40212443095599393
+all eligible passes,J03WOH,7,0.28,passer_direction,503,0.37773359840954274
+all eligible passes,J03WQQ,7,0.28,passer_direction,670,0.3850746268656716
+all eligible passes,J03WOY,7,0.28,passer_direction,566,0.38162544169611307
+all eligible passes,J03WR9,7,0.28,passer_direction,655,0.2961832061068702
+all eligible passes,J03WMX,7,0.28,passer_direction,722,0.3988919667590028
+all eligible passes,J03WN1,7,0.28,passer_direction,454,0.3458149779735683
+all eligible passes,J03WPY,7,0.28,most_advanced,659,0.06676783004552352
+all eligible passes,J03WOH,7,0.28,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,7,0.28,most_advanced,670,0.06865671641791045
+all eligible passes,J03WOY,7,0.28,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,7,0.28,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,7,0.28,most_advanced,722,0.0664819944598338
+all eligible passes,J03WN1,7,0.28,most_advanced,454,0.1013215859030837
+all eligible passes,J03WPY,7,0.28,random,659,0.1
+all eligible passes,J03WOH,7,0.28,random,503,0.1
+all eligible passes,J03WQQ,7,0.28,random,670,0.10197346600331675
+all eligible passes,J03WOY,7,0.28,random,566,0.1
+all eligible passes,J03WR9,7,0.28,random,655,0.1
+all eligible passes,J03WMX,7,0.28,random,722,0.1
+all eligible passes,J03WN1,7,0.28,random,454,0.10469897209985315
+all eligible passes,J03WPY,8,0.32,ball_direction,659,0.34597875569044007
+all eligible passes,J03WOH,8,0.32,ball_direction,503,0.34393638170974156
+all eligible passes,J03WQQ,8,0.32,ball_direction,670,0.33134328358208953
+all eligible passes,J03WOY,8,0.32,ball_direction,566,0.31625441696113077
+all eligible passes,J03WR9,8,0.32,ball_direction,655,0.2870229007633588
+all eligible passes,J03WMX,8,0.32,ball_direction,722,0.32271468144044324
+all eligible passes,J03WN1,8,0.32,ball_direction,454,0.27312775330396477
+all eligible passes,J03WPY,8,0.32,nearest_teammate,659,0.29893778452200304
+all eligible passes,J03WOH,8,0.32,nearest_teammate,503,0.26043737574552683
+all eligible passes,J03WQQ,8,0.32,nearest_teammate,670,0.26417910447761195
+all eligible passes,J03WOY,8,0.32,nearest_teammate,566,0.2332155477031802
+all eligible passes,J03WR9,8,0.32,nearest_teammate,655,0.26106870229007634
+all eligible passes,J03WMX,8,0.32,nearest_teammate,722,0.28116343490304707
+all eligible passes,J03WN1,8,0.32,nearest_teammate,454,0.28634361233480177
+all eligible passes,J03WPY,8,0.32,passer_direction,659,0.3960546282245827
+all eligible passes,J03WOH,8,0.32,passer_direction,503,0.3757455268389662
+all eligible passes,J03WQQ,8,0.32,passer_direction,670,0.3850746268656716
+all eligible passes,J03WOY,8,0.32,passer_direction,566,0.37809187279151946
+all eligible passes,J03WR9,8,0.32,passer_direction,655,0.2916030534351145
+all eligible passes,J03WMX,8,0.32,passer_direction,722,0.389196675900277
+all eligible passes,J03WN1,8,0.32,passer_direction,454,0.34140969162995594
+all eligible passes,J03WPY,8,0.32,most_advanced,659,0.06828528072837632
+all eligible passes,J03WOH,8,0.32,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,8,0.32,most_advanced,670,0.07014925373134329
+all eligible passes,J03WOY,8,0.32,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,8,0.32,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,8,0.32,most_advanced,722,0.06786703601108034
+all eligible passes,J03WN1,8,0.32,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,8,0.32,random,659,0.1
+all eligible passes,J03WOH,8,0.32,random,503,0.1
+all eligible passes,J03WQQ,8,0.32,random,670,0.10197346600331675
+all eligible passes,J03WOY,8,0.32,random,566,0.1
+all eligible passes,J03WR9,8,0.32,random,655,0.1
+all eligible passes,J03WMX,8,0.32,random,722,0.1
+all eligible passes,J03WN1,8,0.32,random,454,0.10469897209985315
+all eligible passes,J03WPY,9,0.36,ball_direction,659,0.34597875569044007
+all eligible passes,J03WOH,9,0.36,ball_direction,503,0.3399602385685885
+all eligible passes,J03WQQ,9,0.36,ball_direction,670,0.3402985074626866
+all eligible passes,J03WOY,9,0.36,ball_direction,566,0.31095406360424027
+all eligible passes,J03WR9,9,0.36,ball_direction,655,0.2824427480916031
+all eligible passes,J03WMX,9,0.36,ball_direction,722,0.32825484764542934
+all eligible passes,J03WN1,9,0.36,ball_direction,454,0.2709251101321586
+all eligible passes,J03WPY,9,0.36,nearest_teammate,659,0.2943854324734446
+all eligible passes,J03WOH,9,0.36,nearest_teammate,503,0.2544731610337972
+all eligible passes,J03WQQ,9,0.36,nearest_teammate,670,0.26119402985074625
+all eligible passes,J03WOY,9,0.36,nearest_teammate,566,0.2332155477031802
+all eligible passes,J03WR9,9,0.36,nearest_teammate,655,0.2595419847328244
+all eligible passes,J03WMX,9,0.36,nearest_teammate,722,0.2770083102493075
+all eligible passes,J03WN1,9,0.36,nearest_teammate,454,0.28193832599118945
+all eligible passes,J03WPY,9,0.36,passer_direction,659,0.38391502276176026
+all eligible passes,J03WOH,9,0.36,passer_direction,503,0.36182902584493043
+all eligible passes,J03WQQ,9,0.36,passer_direction,670,0.3746268656716418
+all eligible passes,J03WOY,9,0.36,passer_direction,566,0.3745583038869258
+all eligible passes,J03WR9,9,0.36,passer_direction,655,0.2961832061068702
+all eligible passes,J03WMX,9,0.36,passer_direction,722,0.37950138504155123
+all eligible passes,J03WN1,9,0.36,passer_direction,454,0.33259911894273125
+all eligible passes,J03WPY,9,0.36,most_advanced,659,0.06828528072837632
+all eligible passes,J03WOH,9,0.36,most_advanced,503,0.073558648111332
+all eligible passes,J03WQQ,9,0.36,most_advanced,670,0.07164179104477612
+all eligible passes,J03WOY,9,0.36,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,9,0.36,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,9,0.36,most_advanced,722,0.06925207756232687
+all eligible passes,J03WN1,9,0.36,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,9,0.36,random,659,0.1
+all eligible passes,J03WOH,9,0.36,random,503,0.1
+all eligible passes,J03WQQ,9,0.36,random,670,0.10197346600331675
+all eligible passes,J03WOY,9,0.36,random,566,0.1
+all eligible passes,J03WR9,9,0.36,random,655,0.1
+all eligible passes,J03WMX,9,0.36,random,722,0.1
+all eligible passes,J03WN1,9,0.36,random,454,0.10469897209985315
+all eligible passes,J03WPY,10,0.4,ball_direction,659,0.33839150227617604
+all eligible passes,J03WOH,10,0.4,ball_direction,503,0.3359840954274354
+all eligible passes,J03WQQ,10,0.4,ball_direction,670,0.3417910447761194
+all eligible passes,J03WOY,10,0.4,ball_direction,566,0.31802120141342755
+all eligible passes,J03WR9,10,0.4,ball_direction,655,0.28396946564885495
+all eligible passes,J03WMX,10,0.4,ball_direction,722,0.31301939058171746
+all eligible passes,J03WN1,10,0.4,ball_direction,454,0.2555066079295154
+all eligible passes,J03WPY,10,0.4,nearest_teammate,659,0.2928679817905918
+all eligible passes,J03WOH,10,0.4,nearest_teammate,503,0.2584493041749503
+all eligible passes,J03WQQ,10,0.4,nearest_teammate,670,0.25671641791044775
+all eligible passes,J03WOY,10,0.4,nearest_teammate,566,0.22791519434628976
+all eligible passes,J03WR9,10,0.4,nearest_teammate,655,0.2564885496183206
+all eligible passes,J03WMX,10,0.4,nearest_teammate,722,0.2742382271468144
+all eligible passes,J03WN1,10,0.4,nearest_teammate,454,0.27973568281938327
+all eligible passes,J03WPY,10,0.4,passer_direction,659,0.3899848254931715
+all eligible passes,J03WOH,10,0.4,passer_direction,503,0.36381709741550694
+all eligible passes,J03WQQ,10,0.4,passer_direction,670,0.3701492537313433
+all eligible passes,J03WOY,10,0.4,passer_direction,566,0.3657243816254417
+all eligible passes,J03WR9,10,0.4,passer_direction,655,0.300763358778626
+all eligible passes,J03WMX,10,0.4,passer_direction,722,0.37257617728531855
+all eligible passes,J03WN1,10,0.4,passer_direction,454,0.3237885462555066
+all eligible passes,J03WPY,10,0.4,most_advanced,659,0.06980273141122914
+all eligible passes,J03WOH,10,0.4,most_advanced,503,0.073558648111332
+all eligible passes,J03WQQ,10,0.4,most_advanced,670,0.07014925373134329
+all eligible passes,J03WOY,10,0.4,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,10,0.4,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,10,0.4,most_advanced,722,0.06786703601108034
+all eligible passes,J03WN1,10,0.4,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,10,0.4,random,659,0.1
+all eligible passes,J03WOH,10,0.4,random,503,0.1
+all eligible passes,J03WQQ,10,0.4,random,670,0.10197346600331675
+all eligible passes,J03WOY,10,0.4,random,566,0.1
+all eligible passes,J03WR9,10,0.4,random,655,0.1
+all eligible passes,J03WMX,10,0.4,random,722,0.1
+all eligible passes,J03WN1,10,0.4,random,454,0.10469897209985315
+all eligible passes,J03WPY,11,0.44,ball_direction,659,0.33839150227617604
+all eligible passes,J03WOH,11,0.44,ball_direction,503,0.33399602385685884
+all eligible passes,J03WQQ,11,0.44,ball_direction,670,0.3417910447761194
+all eligible passes,J03WOY,11,0.44,ball_direction,566,0.31802120141342755
+all eligible passes,J03WR9,11,0.44,ball_direction,655,0.27938931297709924
+all eligible passes,J03WMX,11,0.44,ball_direction,722,0.32409972299168976
+all eligible passes,J03WN1,11,0.44,ball_direction,454,0.2422907488986784
+all eligible passes,J03WPY,11,0.44,nearest_teammate,659,0.2928679817905918
+all eligible passes,J03WOH,11,0.44,nearest_teammate,503,0.25646123260437376
+all eligible passes,J03WQQ,11,0.44,nearest_teammate,670,0.2537313432835821
+all eligible passes,J03WOY,11,0.44,nearest_teammate,566,0.22614840989399293
+all eligible passes,J03WR9,11,0.44,nearest_teammate,655,0.2595419847328244
+all eligible passes,J03WMX,11,0.44,nearest_teammate,722,0.27285318559556787
+all eligible passes,J03WN1,11,0.44,nearest_teammate,454,0.2775330396475771
+all eligible passes,J03WPY,11,0.44,passer_direction,659,0.38239757207890746
+all eligible passes,J03WOH,11,0.44,passer_direction,503,0.37375745526838966
+all eligible passes,J03WQQ,11,0.44,passer_direction,670,0.3716417910447761
+all eligible passes,J03WOY,11,0.44,passer_direction,566,0.36042402826855124
+all eligible passes,J03WR9,11,0.44,passer_direction,655,0.30229007633587784
+all eligible passes,J03WMX,11,0.44,passer_direction,722,0.37257617728531855
+all eligible passes,J03WN1,11,0.44,passer_direction,454,0.3303964757709251
+all eligible passes,J03WPY,11,0.44,most_advanced,659,0.06980273141122914
+all eligible passes,J03WOH,11,0.44,most_advanced,503,0.073558648111332
+all eligible passes,J03WQQ,11,0.44,most_advanced,670,0.07164179104477612
+all eligible passes,J03WOY,11,0.44,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,11,0.44,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,11,0.44,most_advanced,722,0.0664819944598338
+all eligible passes,J03WN1,11,0.44,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,11,0.44,random,659,0.1
+all eligible passes,J03WOH,11,0.44,random,503,0.1
+all eligible passes,J03WQQ,11,0.44,random,670,0.10197346600331675
+all eligible passes,J03WOY,11,0.44,random,566,0.1
+all eligible passes,J03WR9,11,0.44,random,655,0.1
+all eligible passes,J03WMX,11,0.44,random,722,0.1
+all eligible passes,J03WN1,11,0.44,random,454,0.10469897209985315
+all eligible passes,J03WPY,12,0.48,ball_direction,659,0.34749620637329287
+all eligible passes,J03WOH,12,0.48,ball_direction,503,0.3260437375745527
+all eligible passes,J03WQQ,12,0.48,ball_direction,670,0.34328358208955223
+all eligible passes,J03WOY,12,0.48,ball_direction,566,0.31448763250883394
+all eligible passes,J03WR9,12,0.48,ball_direction,655,0.2748091603053435
+all eligible passes,J03WMX,12,0.48,ball_direction,722,0.31301939058171746
+all eligible passes,J03WN1,12,0.48,ball_direction,454,0.2643171806167401
+all eligible passes,J03WPY,12,0.48,nearest_teammate,659,0.2943854324734446
+all eligible passes,J03WOH,12,0.48,nearest_teammate,503,0.26043737574552683
+all eligible passes,J03WQQ,12,0.48,nearest_teammate,670,0.2537313432835821
+all eligible passes,J03WOY,12,0.48,nearest_teammate,566,0.22438162544169613
+all eligible passes,J03WR9,12,0.48,nearest_teammate,655,0.2595419847328244
+all eligible passes,J03WMX,12,0.48,nearest_teammate,722,0.27146814404432135
+all eligible passes,J03WN1,12,0.48,nearest_teammate,454,0.27312775330396477
+all eligible passes,J03WPY,12,0.48,passer_direction,659,0.38391502276176026
+all eligible passes,J03WOH,12,0.48,passer_direction,503,0.36182902584493043
+all eligible passes,J03WQQ,12,0.48,passer_direction,670,0.3656716417910448
+all eligible passes,J03WOY,12,0.48,passer_direction,566,0.3498233215547703
+all eligible passes,J03WR9,12,0.48,passer_direction,655,0.30229007633587784
+all eligible passes,J03WMX,12,0.48,passer_direction,722,0.3698060941828255
+all eligible passes,J03WN1,12,0.48,passer_direction,454,0.31938325991189426
+all eligible passes,J03WPY,12,0.48,most_advanced,659,0.06980273141122914
+all eligible passes,J03WOH,12,0.48,most_advanced,503,0.073558648111332
+all eligible passes,J03WQQ,12,0.48,most_advanced,670,0.07164179104477612
+all eligible passes,J03WOY,12,0.48,most_advanced,566,0.09540636042402827
+all eligible passes,J03WR9,12,0.48,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,12,0.48,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,12,0.48,most_advanced,454,0.10572687224669604
+all eligible passes,J03WPY,12,0.48,random,659,0.1
+all eligible passes,J03WOH,12,0.48,random,503,0.1
+all eligible passes,J03WQQ,12,0.48,random,670,0.10197346600331675
+all eligible passes,J03WOY,12,0.48,random,566,0.1
+all eligible passes,J03WR9,12,0.48,random,655,0.1
+all eligible passes,J03WMX,12,0.48,random,722,0.1
+all eligible passes,J03WN1,12,0.48,random,454,0.10469897209985315
+all eligible passes,J03WPY,13,0.52,ball_direction,659,0.34446130500758726
+all eligible passes,J03WOH,13,0.52,ball_direction,503,0.33001988071570576
+all eligible passes,J03WQQ,13,0.52,ball_direction,670,0.3358208955223881
+all eligible passes,J03WOY,13,0.52,ball_direction,566,0.30918727915194344
+all eligible passes,J03WR9,13,0.52,ball_direction,655,0.2748091603053435
+all eligible passes,J03WMX,13,0.52,ball_direction,722,0.32132963988919666
+all eligible passes,J03WN1,13,0.52,ball_direction,454,0.2511013215859031
+all eligible passes,J03WPY,13,0.52,nearest_teammate,659,0.2898330804248862
+all eligible passes,J03WOH,13,0.52,nearest_teammate,503,0.2584493041749503
+all eligible passes,J03WQQ,13,0.52,nearest_teammate,670,0.25522388059701495
+all eligible passes,J03WOY,13,0.52,nearest_teammate,566,0.2226148409893993
+all eligible passes,J03WR9,13,0.52,nearest_teammate,655,0.2580152671755725
+all eligible passes,J03WMX,13,0.52,nearest_teammate,722,0.26869806094182824
+all eligible passes,J03WN1,13,0.52,nearest_teammate,454,0.27312775330396477
+all eligible passes,J03WPY,13,0.52,passer_direction,659,0.38694992412746587
+all eligible passes,J03WOH,13,0.52,passer_direction,503,0.3499005964214712
+all eligible passes,J03WQQ,13,0.52,passer_direction,670,0.3582089552238806
+all eligible passes,J03WOY,13,0.52,passer_direction,566,0.34452296819787986
+all eligible passes,J03WR9,13,0.52,passer_direction,655,0.2961832061068702
+all eligible passes,J03WMX,13,0.52,passer_direction,722,0.3628808864265928
+all eligible passes,J03WN1,13,0.52,passer_direction,454,0.32599118942731276
+all eligible passes,J03WPY,13,0.52,most_advanced,659,0.06980273141122914
+all eligible passes,J03WOH,13,0.52,most_advanced,503,0.073558648111332
+all eligible passes,J03WQQ,13,0.52,most_advanced,670,0.07014925373134329
+all eligible passes,J03WOY,13,0.52,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,13,0.52,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,13,0.52,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,13,0.52,most_advanced,454,0.10572687224669604
+all eligible passes,J03WPY,13,0.52,random,659,0.1
+all eligible passes,J03WOH,13,0.52,random,503,0.1
+all eligible passes,J03WQQ,13,0.52,random,670,0.10197346600331675
+all eligible passes,J03WOY,13,0.52,random,566,0.1
+all eligible passes,J03WR9,13,0.52,random,655,0.1
+all eligible passes,J03WMX,13,0.52,random,722,0.1
+all eligible passes,J03WN1,13,0.52,random,454,0.10469897209985315
+all eligible passes,J03WPY,14,0.56,ball_direction,659,0.34294385432473445
+all eligible passes,J03WOH,14,0.56,ball_direction,503,0.3359840954274354
+all eligible passes,J03WQQ,14,0.56,ball_direction,670,0.3283582089552239
+all eligible passes,J03WOY,14,0.56,ball_direction,566,0.31625441696113077
+all eligible passes,J03WR9,14,0.56,ball_direction,655,0.27022900763358776
+all eligible passes,J03WMX,14,0.56,ball_direction,722,0.33102493074792244
+all eligible passes,J03WN1,14,0.56,ball_direction,454,0.2533039647577093
+all eligible passes,J03WPY,14,0.56,nearest_teammate,659,0.283763277693475
+all eligible passes,J03WOH,14,0.56,nearest_teammate,503,0.2624254473161034
+all eligible passes,J03WQQ,14,0.56,nearest_teammate,670,0.2537313432835821
+all eligible passes,J03WOY,14,0.56,nearest_teammate,566,0.22438162544169613
+all eligible passes,J03WR9,14,0.56,nearest_teammate,655,0.2595419847328244
+all eligible passes,J03WMX,14,0.56,nearest_teammate,722,0.2673130193905817
+all eligible passes,J03WN1,14,0.56,nearest_teammate,454,0.2709251101321586
+all eligible passes,J03WPY,14,0.56,passer_direction,659,0.37632776934749623
+all eligible passes,J03WOH,14,0.56,passer_direction,503,0.341948310139165
+all eligible passes,J03WQQ,14,0.56,passer_direction,670,0.3537313432835821
+all eligible passes,J03WOY,14,0.56,passer_direction,566,0.3374558303886926
+all eligible passes,J03WR9,14,0.56,passer_direction,655,0.29465648854961835
+all eligible passes,J03WMX,14,0.56,passer_direction,722,0.3670360110803324
+all eligible passes,J03WN1,14,0.56,passer_direction,454,0.31057268722466963
+all eligible passes,J03WPY,14,0.56,most_advanced,659,0.06980273141122914
+all eligible passes,J03WOH,14,0.56,most_advanced,503,0.073558648111332
+all eligible passes,J03WQQ,14,0.56,most_advanced,670,0.07014925373134329
+all eligible passes,J03WOY,14,0.56,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,14,0.56,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,14,0.56,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,14,0.56,most_advanced,454,0.10572687224669604
+all eligible passes,J03WPY,14,0.56,random,659,0.1
+all eligible passes,J03WOH,14,0.56,random,503,0.1
+all eligible passes,J03WQQ,14,0.56,random,670,0.10197346600331675
+all eligible passes,J03WOY,14,0.56,random,566,0.1
+all eligible passes,J03WR9,14,0.56,random,655,0.1
+all eligible passes,J03WMX,14,0.56,random,722,0.1
+all eligible passes,J03WN1,14,0.56,random,454,0.10469897209985315
+all eligible passes,J03WPY,15,0.6,ball_direction,659,0.3353566009104704
+all eligible passes,J03WOH,15,0.6,ball_direction,503,0.33399602385685884
+all eligible passes,J03WQQ,15,0.6,ball_direction,670,0.3119402985074627
+all eligible passes,J03WOY,15,0.6,ball_direction,566,0.31802120141342755
+all eligible passes,J03WR9,15,0.6,ball_direction,655,0.27938931297709924
+all eligible passes,J03WMX,15,0.6,ball_direction,722,0.32271468144044324
+all eligible passes,J03WN1,15,0.6,ball_direction,454,0.2488986784140969
+all eligible passes,J03WPY,15,0.6,nearest_teammate,659,0.28072837632776937
+all eligible passes,J03WOH,15,0.6,nearest_teammate,503,0.25646123260437376
+all eligible passes,J03WQQ,15,0.6,nearest_teammate,670,0.25223880597014925
+all eligible passes,J03WOY,15,0.6,nearest_teammate,566,0.22614840989399293
+all eligible passes,J03WR9,15,0.6,nearest_teammate,655,0.2564885496183206
+all eligible passes,J03WMX,15,0.6,nearest_teammate,722,0.26454293628808867
+all eligible passes,J03WN1,15,0.6,nearest_teammate,454,0.2709251101321586
+all eligible passes,J03WPY,15,0.6,passer_direction,659,0.37784522003034904
+all eligible passes,J03WOH,15,0.6,passer_direction,503,0.341948310139165
+all eligible passes,J03WQQ,15,0.6,passer_direction,670,0.3597014925373134
+all eligible passes,J03WOY,15,0.6,passer_direction,566,0.3374558303886926
+all eligible passes,J03WR9,15,0.6,passer_direction,655,0.2900763358778626
+all eligible passes,J03WMX,15,0.6,passer_direction,722,0.36426592797783935
+all eligible passes,J03WN1,15,0.6,passer_direction,454,0.28634361233480177
+all eligible passes,J03WPY,15,0.6,most_advanced,659,0.06980273141122914
+all eligible passes,J03WOH,15,0.6,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,15,0.6,most_advanced,670,0.06865671641791045
+all eligible passes,J03WOY,15,0.6,most_advanced,566,0.09540636042402827
+all eligible passes,J03WR9,15,0.6,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,15,0.6,most_advanced,722,0.06371191135734072
+all eligible passes,J03WN1,15,0.6,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,15,0.6,random,659,0.1
+all eligible passes,J03WOH,15,0.6,random,503,0.1
+all eligible passes,J03WQQ,15,0.6,random,670,0.10197346600331675
+all eligible passes,J03WOY,15,0.6,random,566,0.1
+all eligible passes,J03WR9,15,0.6,random,655,0.1
+all eligible passes,J03WMX,15,0.6,random,722,0.1
+all eligible passes,J03WN1,15,0.6,random,454,0.10469897209985315
+all eligible passes,J03WPY,16,0.64,ball_direction,659,0.3292867981790592
+all eligible passes,J03WOH,16,0.64,ball_direction,503,0.3359840954274354
+all eligible passes,J03WQQ,16,0.64,ball_direction,669,0.3153961136023916
+all eligible passes,J03WOY,16,0.64,ball_direction,566,0.30742049469964666
+all eligible passes,J03WR9,16,0.64,ball_direction,655,0.26717557251908397
+all eligible passes,J03WMX,16,0.64,ball_direction,722,0.31301939058171746
+all eligible passes,J03WN1,16,0.64,ball_direction,454,0.2533039647577093
+all eligible passes,J03WPY,16,0.64,nearest_teammate,659,0.27769347496206376
+all eligible passes,J03WOH,16,0.64,nearest_teammate,503,0.2524850894632207
+all eligible passes,J03WQQ,16,0.64,nearest_teammate,669,0.24663677130044842
+all eligible passes,J03WOY,16,0.64,nearest_teammate,566,0.2226148409893993
+all eligible passes,J03WR9,16,0.64,nearest_teammate,655,0.25190839694656486
+all eligible passes,J03WMX,16,0.64,nearest_teammate,722,0.26454293628808867
+all eligible passes,J03WN1,16,0.64,nearest_teammate,454,0.27312775330396477
+all eligible passes,J03WPY,16,0.64,passer_direction,659,0.37632776934749623
+all eligible passes,J03WOH,16,0.64,passer_direction,503,0.33399602385685884
+all eligible passes,J03WQQ,16,0.64,passer_direction,669,0.3721973094170404
+all eligible passes,J03WOY,16,0.64,passer_direction,566,0.32332155477031804
+all eligible passes,J03WR9,16,0.64,passer_direction,655,0.2870229007633588
+all eligible passes,J03WMX,16,0.64,passer_direction,722,0.3559556786703601
+all eligible passes,J03WN1,16,0.64,passer_direction,454,0.27312775330396477
+all eligible passes,J03WPY,16,0.64,most_advanced,659,0.06828528072837632
+all eligible passes,J03WOH,16,0.64,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,16,0.64,most_advanced,669,0.07025411061285501
+all eligible passes,J03WOY,16,0.64,most_advanced,566,0.09540636042402827
+all eligible passes,J03WR9,16,0.64,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,16,0.64,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,16,0.64,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,16,0.64,random,659,0.1
+all eligible passes,J03WOH,16,0.64,random,503,0.1
+all eligible passes,J03WQQ,16,0.64,random,669,0.10197641587776118
+all eligible passes,J03WOY,16,0.64,random,566,0.1
+all eligible passes,J03WR9,16,0.64,random,655,0.1
+all eligible passes,J03WMX,16,0.64,random,722,0.1
+all eligible passes,J03WN1,16,0.64,random,454,0.10469897209985315
+all eligible passes,J03WPY,17,0.68,ball_direction,659,0.32473444613050073
+all eligible passes,J03WOH,17,0.68,ball_direction,503,0.3379721669980119
+all eligible passes,J03WQQ,17,0.68,ball_direction,669,0.3243647234678625
+all eligible passes,J03WOY,17,0.68,ball_direction,566,0.303886925795053
+all eligible passes,J03WR9,17,0.68,ball_direction,655,0.2732824427480916
+all eligible passes,J03WMX,17,0.68,ball_direction,722,0.3033240997229917
+all eligible passes,J03WN1,17,0.68,ball_direction,454,0.2422907488986784
+all eligible passes,J03WPY,17,0.68,nearest_teammate,659,0.27617602427921095
+all eligible passes,J03WOH,17,0.68,nearest_teammate,503,0.2544731610337972
+all eligible passes,J03WQQ,17,0.68,nearest_teammate,669,0.242152466367713
+all eligible passes,J03WOY,17,0.68,nearest_teammate,566,0.21731448763250882
+all eligible passes,J03WR9,17,0.68,nearest_teammate,655,0.24732824427480915
+all eligible passes,J03WMX,17,0.68,nearest_teammate,722,0.26454293628808867
+all eligible passes,J03WN1,17,0.68,nearest_teammate,454,0.2753303964757709
+all eligible passes,J03WPY,17,0.68,passer_direction,659,0.37177541729893776
+all eligible passes,J03WOH,17,0.68,passer_direction,503,0.3399602385685885
+all eligible passes,J03WQQ,17,0.68,passer_direction,669,0.36472346786248133
+all eligible passes,J03WOY,17,0.68,passer_direction,566,0.31625441696113077
+all eligible passes,J03WR9,17,0.68,passer_direction,655,0.2900763358778626
+all eligible passes,J03WMX,17,0.68,passer_direction,722,0.35318559556786705
+all eligible passes,J03WN1,17,0.68,passer_direction,454,0.2599118942731278
+all eligible passes,J03WPY,17,0.68,most_advanced,659,0.06980273141122914
+all eligible passes,J03WOH,17,0.68,most_advanced,503,0.06759443339960239
+all eligible passes,J03WQQ,17,0.68,most_advanced,669,0.07174887892376682
+all eligible passes,J03WOY,17,0.68,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,17,0.68,most_advanced,655,0.061068702290076333
+all eligible passes,J03WMX,17,0.68,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,17,0.68,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,17,0.68,random,659,0.1
+all eligible passes,J03WOH,17,0.68,random,503,0.1
+all eligible passes,J03WQQ,17,0.68,random,669,0.10197641587776118
+all eligible passes,J03WOY,17,0.68,random,566,0.1
+all eligible passes,J03WR9,17,0.68,random,655,0.1
+all eligible passes,J03WMX,17,0.68,random,722,0.1
+all eligible passes,J03WN1,17,0.68,random,454,0.10469897209985315
+all eligible passes,J03WPY,18,0.72,ball_direction,659,0.3201820940819423
+all eligible passes,J03WOH,18,0.72,ball_direction,503,0.33399602385685884
+all eligible passes,J03WQQ,18,0.72,ball_direction,669,0.31390134529147984
+all eligible passes,J03WOY,18,0.72,ball_direction,566,0.30742049469964666
+all eligible passes,J03WR9,18,0.72,ball_direction,655,0.2778625954198473
+all eligible passes,J03WMX,18,0.72,ball_direction,722,0.296398891966759
+all eligible passes,J03WN1,18,0.72,ball_direction,454,0.2488986784140969
+all eligible passes,J03WPY,18,0.72,nearest_teammate,659,0.2731411229135053
+all eligible passes,J03WOH,18,0.72,nearest_teammate,503,0.2544731610337972
+all eligible passes,J03WQQ,18,0.72,nearest_teammate,669,0.23916292974588937
+all eligible passes,J03WOY,18,0.72,nearest_teammate,566,0.21554770318021202
+all eligible passes,J03WR9,18,0.72,nearest_teammate,655,0.24580152671755726
+all eligible passes,J03WMX,18,0.72,nearest_teammate,722,0.26454293628808867
+all eligible passes,J03WN1,18,0.72,nearest_teammate,454,0.2709251101321586
+all eligible passes,J03WPY,18,0.72,passer_direction,659,0.36722306525037934
+all eligible passes,J03WOH,18,0.72,passer_direction,503,0.3359840954274354
+all eligible passes,J03WQQ,18,0.72,passer_direction,669,0.3632286995515695
+all eligible passes,J03WOY,18,0.72,passer_direction,566,0.30742049469964666
+all eligible passes,J03WR9,18,0.72,passer_direction,655,0.28396946564885495
+all eligible passes,J03WMX,18,0.72,passer_direction,722,0.3490304709141274
+all eligible passes,J03WN1,18,0.72,passer_direction,454,0.2444933920704846
+all eligible passes,J03WPY,18,0.72,most_advanced,659,0.07132018209408195
+all eligible passes,J03WOH,18,0.72,most_advanced,503,0.06560636182902585
+all eligible passes,J03WQQ,18,0.72,most_advanced,669,0.07025411061285501
+all eligible passes,J03WOY,18,0.72,most_advanced,566,0.09540636042402827
+all eligible passes,J03WR9,18,0.72,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,18,0.72,most_advanced,722,0.06371191135734072
+all eligible passes,J03WN1,18,0.72,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,18,0.72,random,659,0.1
+all eligible passes,J03WOH,18,0.72,random,503,0.1
+all eligible passes,J03WQQ,18,0.72,random,669,0.10197641587776118
+all eligible passes,J03WOY,18,0.72,random,566,0.1
+all eligible passes,J03WR9,18,0.72,random,655,0.1
+all eligible passes,J03WMX,18,0.72,random,722,0.1
+all eligible passes,J03WN1,18,0.72,random,454,0.10469897209985315
+all eligible passes,J03WPY,19,0.76,ball_direction,659,0.3232169954476479
+all eligible passes,J03WOH,19,0.76,ball_direction,503,0.33001988071570576
+all eligible passes,J03WQQ,19,0.76,ball_direction,669,0.3034379671150972
+all eligible passes,J03WOY,19,0.76,ball_direction,566,0.2915194346289753
+all eligible passes,J03WR9,19,0.76,ball_direction,655,0.2748091603053435
+all eligible passes,J03WMX,19,0.76,ball_direction,722,0.2894736842105263
+all eligible passes,J03WN1,19,0.76,ball_direction,454,0.2444933920704846
+all eligible passes,J03WPY,19,0.76,nearest_teammate,659,0.2746585735963581
+all eligible passes,J03WOH,19,0.76,nearest_teammate,503,0.2544731610337972
+all eligible passes,J03WQQ,19,0.76,nearest_teammate,669,0.23916292974588937
+all eligible passes,J03WOY,19,0.76,nearest_teammate,566,0.2137809187279152
+all eligible passes,J03WR9,19,0.76,nearest_teammate,655,0.24580152671755726
+all eligible passes,J03WMX,19,0.76,nearest_teammate,722,0.26454293628808867
+all eligible passes,J03WN1,19,0.76,nearest_teammate,454,0.2665198237885463
+all eligible passes,J03WPY,19,0.76,passer_direction,659,0.3581183611532625
+all eligible passes,J03WOH,19,0.76,passer_direction,503,0.32007952286282304
+all eligible passes,J03WQQ,19,0.76,passer_direction,669,0.3632286995515695
+all eligible passes,J03WOY,19,0.76,passer_direction,566,0.303886925795053
+all eligible passes,J03WR9,19,0.76,passer_direction,655,0.2748091603053435
+all eligible passes,J03WMX,19,0.76,passer_direction,722,0.33518005540166207
+all eligible passes,J03WN1,19,0.76,passer_direction,454,0.2444933920704846
+all eligible passes,J03WPY,19,0.76,most_advanced,659,0.07132018209408195
+all eligible passes,J03WOH,19,0.76,most_advanced,503,0.06560636182902585
+all eligible passes,J03WQQ,19,0.76,most_advanced,669,0.07025411061285501
+all eligible passes,J03WOY,19,0.76,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,19,0.76,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,19,0.76,most_advanced,722,0.06371191135734072
+all eligible passes,J03WN1,19,0.76,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,19,0.76,random,659,0.1
+all eligible passes,J03WOH,19,0.76,random,503,0.1
+all eligible passes,J03WQQ,19,0.76,random,669,0.10197641587776118
+all eligible passes,J03WOY,19,0.76,random,566,0.1
+all eligible passes,J03WR9,19,0.76,random,655,0.1
+all eligible passes,J03WMX,19,0.76,random,722,0.1
+all eligible passes,J03WN1,19,0.76,random,454,0.10469897209985315
+all eligible passes,J03WPY,20,0.8,ball_direction,659,0.3141122913505311
+all eligible passes,J03WOH,20,0.8,ball_direction,503,0.3240556660039761
+all eligible passes,J03WQQ,20,0.8,ball_direction,669,0.30493273542600896
+all eligible passes,J03WOY,20,0.8,ball_direction,566,0.2879858657243816
+all eligible passes,J03WR9,20,0.8,ball_direction,655,0.2641221374045801
+all eligible passes,J03WMX,20,0.8,ball_direction,722,0.28116343490304707
+all eligible passes,J03WN1,20,0.8,ball_direction,454,0.23788546255506607
+all eligible passes,J03WPY,20,0.8,nearest_teammate,659,0.2701062215477997
+all eligible passes,J03WOH,20,0.8,nearest_teammate,503,0.2524850894632207
+all eligible passes,J03WQQ,20,0.8,nearest_teammate,669,0.23916292974588937
+all eligible passes,J03WOY,20,0.8,nearest_teammate,566,0.2137809187279152
+all eligible passes,J03WR9,20,0.8,nearest_teammate,655,0.24122137404580152
+all eligible passes,J03WMX,20,0.8,nearest_teammate,722,0.2631578947368421
+all eligible passes,J03WN1,20,0.8,nearest_teammate,454,0.2643171806167401
+all eligible passes,J03WPY,20,0.8,passer_direction,659,0.3550834597875569
+all eligible passes,J03WOH,20,0.8,passer_direction,503,0.3121272365805169
+all eligible passes,J03WQQ,20,0.8,passer_direction,669,0.3482810164424514
+all eligible passes,J03WOY,20,0.8,passer_direction,566,0.30742049469964666
+all eligible passes,J03WR9,20,0.8,passer_direction,655,0.27633587786259545
+all eligible passes,J03WMX,20,0.8,passer_direction,722,0.3365650969529086
+all eligible passes,J03WN1,20,0.8,passer_direction,454,0.23348017621145375
+all eligible passes,J03WPY,20,0.8,most_advanced,659,0.07132018209408195
+all eligible passes,J03WOH,20,0.8,most_advanced,503,0.06560636182902585
+all eligible passes,J03WQQ,20,0.8,most_advanced,669,0.07174887892376682
+all eligible passes,J03WOY,20,0.8,most_advanced,566,0.09540636042402827
+all eligible passes,J03WR9,20,0.8,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,20,0.8,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,20,0.8,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,20,0.8,random,659,0.1
+all eligible passes,J03WOH,20,0.8,random,503,0.1
+all eligible passes,J03WQQ,20,0.8,random,669,0.10197641587776118
+all eligible passes,J03WOY,20,0.8,random,566,0.1
+all eligible passes,J03WR9,20,0.8,random,655,0.1
+all eligible passes,J03WMX,20,0.8,random,722,0.1
+all eligible passes,J03WN1,20,0.8,random,454,0.10469897209985315
+all eligible passes,J03WPY,21,0.84,ball_direction,659,0.29893778452200304
+all eligible passes,J03WOH,21,0.84,ball_direction,503,0.3081510934393638
+all eligible passes,J03WQQ,21,0.84,ball_direction,669,0.3004484304932735
+all eligible passes,J03WOY,21,0.84,ball_direction,566,0.2791519434628975
+all eligible passes,J03WR9,21,0.84,ball_direction,655,0.26717557251908397
+all eligible passes,J03WMX,21,0.84,ball_direction,722,0.2839335180055402
+all eligible passes,J03WN1,21,0.84,ball_direction,454,0.23127753303964757
+all eligible passes,J03WPY,21,0.84,nearest_teammate,659,0.26100151745068284
+all eligible passes,J03WOH,21,0.84,nearest_teammate,503,0.2524850894632207
+all eligible passes,J03WQQ,21,0.84,nearest_teammate,669,0.2406576980568012
+all eligible passes,J03WOY,21,0.84,nearest_teammate,566,0.21024734982332155
+all eligible passes,J03WR9,21,0.84,nearest_teammate,655,0.23969465648854962
+all eligible passes,J03WMX,21,0.84,nearest_teammate,722,0.2631578947368421
+all eligible passes,J03WN1,21,0.84,nearest_teammate,454,0.2621145374449339
+all eligible passes,J03WPY,21,0.84,passer_direction,659,0.3535660091047041
+all eligible passes,J03WOH,21,0.84,passer_direction,503,0.30218687872763417
+all eligible passes,J03WQQ,21,0.84,passer_direction,669,0.34080717488789236
+all eligible passes,J03WOY,21,0.84,passer_direction,566,0.3127208480565371
+all eligible passes,J03WR9,21,0.84,passer_direction,655,0.2687022900763359
+all eligible passes,J03WMX,21,0.84,passer_direction,722,0.3365650969529086
+all eligible passes,J03WN1,21,0.84,passer_direction,454,0.23788546255506607
+all eligible passes,J03WPY,21,0.84,most_advanced,659,0.07132018209408195
+all eligible passes,J03WOH,21,0.84,most_advanced,503,0.06560636182902585
+all eligible passes,J03WQQ,21,0.84,most_advanced,669,0.07473841554559044
+all eligible passes,J03WOY,21,0.84,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,21,0.84,most_advanced,655,0.059541984732824425
+all eligible passes,J03WMX,21,0.84,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,21,0.84,most_advanced,454,0.10352422907488987
+all eligible passes,J03WPY,21,0.84,random,659,0.1
+all eligible passes,J03WOH,21,0.84,random,503,0.1
+all eligible passes,J03WQQ,21,0.84,random,669,0.10197641587776118
+all eligible passes,J03WOY,21,0.84,random,566,0.1
+all eligible passes,J03WR9,21,0.84,random,655,0.1
+all eligible passes,J03WMX,21,0.84,random,722,0.1
+all eligible passes,J03WN1,21,0.84,random,454,0.10469897209985315
+all eligible passes,J03WPY,22,0.88,ball_direction,659,0.2898330804248862
+all eligible passes,J03WOH,22,0.88,ball_direction,503,0.31411530815109345
+all eligible passes,J03WQQ,22,0.88,ball_direction,669,0.29895366218236175
+all eligible passes,J03WOY,22,0.88,ball_direction,566,0.28091872791519434
+all eligible passes,J03WR9,22,0.88,ball_direction,654,0.26605504587155965
+all eligible passes,J03WMX,22,0.88,ball_direction,722,0.27285318559556787
+all eligible passes,J03WN1,22,0.88,ball_direction,454,0.2290748898678414
+all eligible passes,J03WPY,22,0.88,nearest_teammate,659,0.26100151745068284
+all eligible passes,J03WOH,22,0.88,nearest_teammate,503,0.2524850894632207
+all eligible passes,J03WQQ,22,0.88,nearest_teammate,669,0.2406576980568012
+all eligible passes,J03WOY,22,0.88,nearest_teammate,566,0.2067137809187279
+all eligible passes,J03WR9,22,0.88,nearest_teammate,654,0.23547400611620795
+all eligible passes,J03WMX,22,0.88,nearest_teammate,722,0.2631578947368421
+all eligible passes,J03WN1,22,0.88,nearest_teammate,454,0.2599118942731278
+all eligible passes,J03WPY,22,0.88,passer_direction,659,0.3520485584218513
+all eligible passes,J03WOH,22,0.88,passer_direction,503,0.3081510934393638
+all eligible passes,J03WQQ,22,0.88,passer_direction,669,0.336322869955157
+all eligible passes,J03WOY,22,0.88,passer_direction,566,0.3003533568904594
+all eligible passes,J03WR9,22,0.88,passer_direction,654,0.27370030581039756
+all eligible passes,J03WMX,22,0.88,passer_direction,722,0.33933518005540164
+all eligible passes,J03WN1,22,0.88,passer_direction,454,0.23348017621145375
+all eligible passes,J03WPY,22,0.88,most_advanced,659,0.07283763277693475
+all eligible passes,J03WOH,22,0.88,most_advanced,503,0.06759443339960239
+all eligible passes,J03WQQ,22,0.88,most_advanced,669,0.07473841554559044
+all eligible passes,J03WOY,22,0.88,most_advanced,566,0.09717314487632508
+all eligible passes,J03WR9,22,0.88,most_advanced,654,0.05963302752293578
+all eligible passes,J03WMX,22,0.88,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,22,0.88,most_advanced,454,0.1013215859030837
+all eligible passes,J03WPY,22,0.88,random,659,0.1
+all eligible passes,J03WOH,22,0.88,random,503,0.1
+all eligible passes,J03WQQ,22,0.88,random,669,0.10197641587776118
+all eligible passes,J03WOY,22,0.88,random,566,0.1
+all eligible passes,J03WR9,22,0.88,random,654,0.1
+all eligible passes,J03WMX,22,0.88,random,722,0.1
+all eligible passes,J03WN1,22,0.88,random,454,0.10469897209985315
+all eligible passes,J03WPY,23,0.92,ball_direction,659,0.2822458270106222
+all eligible passes,J03WOH,23,0.92,ball_direction,503,0.30417495029821073
+all eligible passes,J03WQQ,23,0.92,ball_direction,669,0.3064275037369208
+all eligible passes,J03WOY,23,0.92,ball_direction,566,0.284452296819788
+all eligible passes,J03WR9,23,0.92,ball_direction,654,0.2492354740061162
+all eligible passes,J03WMX,23,0.92,ball_direction,722,0.27285318559556787
+all eligible passes,J03WN1,23,0.92,ball_direction,454,0.23788546255506607
+all eligible passes,J03WPY,23,0.92,nearest_teammate,659,0.26251896813353565
+all eligible passes,J03WOH,23,0.92,nearest_teammate,503,0.2504970178926441
+all eligible passes,J03WQQ,23,0.92,nearest_teammate,669,0.23916292974588937
+all eligible passes,J03WOY,23,0.92,nearest_teammate,566,0.2067137809187279
+all eligible passes,J03WR9,23,0.92,nearest_teammate,654,0.23700305810397554
+all eligible passes,J03WMX,23,0.92,nearest_teammate,722,0.2631578947368421
+all eligible passes,J03WN1,23,0.92,nearest_teammate,454,0.2599118942731278
+all eligible passes,J03WPY,23,0.92,passer_direction,659,0.3535660091047041
+all eligible passes,J03WOH,23,0.92,passer_direction,503,0.3081510934393638
+all eligible passes,J03WQQ,23,0.92,passer_direction,669,0.33183856502242154
+all eligible passes,J03WOY,23,0.92,passer_direction,566,0.30742049469964666
+all eligible passes,J03WR9,23,0.92,passer_direction,654,0.27217125382262997
+all eligible passes,J03WMX,23,0.92,passer_direction,722,0.3337950138504155
+all eligible passes,J03WN1,23,0.92,passer_direction,454,0.24669603524229075
+all eligible passes,J03WPY,23,0.92,most_advanced,659,0.07283763277693475
+all eligible passes,J03WOH,23,0.92,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,23,0.92,most_advanced,669,0.07623318385650224
+all eligible passes,J03WOY,23,0.92,most_advanced,566,0.09540636042402827
+all eligible passes,J03WR9,23,0.92,most_advanced,654,0.06116207951070336
+all eligible passes,J03WMX,23,0.92,most_advanced,722,0.06509695290858726
+all eligible passes,J03WN1,23,0.92,most_advanced,454,0.09691629955947137
+all eligible passes,J03WPY,23,0.92,random,659,0.1
+all eligible passes,J03WOH,23,0.92,random,503,0.1
+all eligible passes,J03WQQ,23,0.92,random,669,0.10197641587776118
+all eligible passes,J03WOY,23,0.92,random,566,0.1
+all eligible passes,J03WR9,23,0.92,random,654,0.1
+all eligible passes,J03WMX,23,0.92,random,722,0.1
+all eligible passes,J03WN1,23,0.92,random,454,0.10469897209985315
+all eligible passes,J03WPY,24,0.96,ball_direction,659,0.27921092564491656
+all eligible passes,J03WOH,24,0.96,ball_direction,503,0.3061630218687873
+all eligible passes,J03WQQ,24,0.96,ball_direction,669,0.30493273542600896
+all eligible passes,J03WOY,24,0.96,ball_direction,566,0.2862190812720848
+all eligible passes,J03WR9,24,0.96,ball_direction,654,0.24617737003058104
+all eligible passes,J03WMX,24,0.96,ball_direction,721,0.2829403606102635
+all eligible passes,J03WN1,24,0.96,ball_direction,454,0.23348017621145375
+all eligible passes,J03WPY,24,0.96,nearest_teammate,659,0.26251896813353565
+all eligible passes,J03WOH,24,0.96,nearest_teammate,503,0.2524850894632207
+all eligible passes,J03WQQ,24,0.96,nearest_teammate,669,0.23916292974588937
+all eligible passes,J03WOY,24,0.96,nearest_teammate,566,0.2067137809187279
+all eligible passes,J03WR9,24,0.96,nearest_teammate,654,0.23700305810397554
+all eligible passes,J03WMX,24,0.96,nearest_teammate,721,0.2593619972260749
+all eligible passes,J03WN1,24,0.96,nearest_teammate,454,0.2577092511013216
+all eligible passes,J03WPY,24,0.96,passer_direction,659,0.34749620637329287
+all eligible passes,J03WOH,24,0.96,passer_direction,503,0.3081510934393638
+all eligible passes,J03WQQ,24,0.96,passer_direction,669,0.3393124065769806
+all eligible passes,J03WOY,24,0.96,passer_direction,566,0.30742049469964666
+all eligible passes,J03WR9,24,0.96,passer_direction,654,0.2691131498470948
+all eligible passes,J03WMX,24,0.96,passer_direction,721,0.33841886269070737
+all eligible passes,J03WN1,24,0.96,passer_direction,454,0.23127753303964757
+all eligible passes,J03WPY,24,0.96,most_advanced,659,0.07283763277693475
+all eligible passes,J03WOH,24,0.96,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,24,0.96,most_advanced,669,0.07623318385650224
+all eligible passes,J03WOY,24,0.96,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,24,0.96,most_advanced,654,0.05963302752293578
+all eligible passes,J03WMX,24,0.96,most_advanced,721,0.0651872399445215
+all eligible passes,J03WN1,24,0.96,most_advanced,454,0.09691629955947137
+all eligible passes,J03WPY,24,0.96,random,659,0.1
+all eligible passes,J03WOH,24,0.96,random,503,0.1
+all eligible passes,J03WQQ,24,0.96,random,669,0.10197641587776118
+all eligible passes,J03WOY,24,0.96,random,566,0.1
+all eligible passes,J03WR9,24,0.96,random,654,0.1
+all eligible passes,J03WMX,24,0.96,random,721,0.1
+all eligible passes,J03WN1,24,0.96,random,454,0.10469897209985315
+all eligible passes,J03WPY,25,1.0,ball_direction,659,0.2867981790591806
+all eligible passes,J03WOH,25,1.0,ball_direction,503,0.2982107355864811
+all eligible passes,J03WQQ,25,1.0,ball_direction,669,0.28699551569506726
+all eligible passes,J03WOY,25,1.0,ball_direction,566,0.2756183745583039
+all eligible passes,J03WR9,25,1.0,ball_direction,654,0.24464831804281345
+all eligible passes,J03WMX,25,1.0,ball_direction,721,0.2843273231622746
+all eligible passes,J03WN1,25,1.0,ball_direction,454,0.22466960352422907
+all eligible passes,J03WPY,25,1.0,nearest_teammate,659,0.2564491654021244
+all eligible passes,J03WOH,25,1.0,nearest_teammate,503,0.24254473161033796
+all eligible passes,J03WQQ,25,1.0,nearest_teammate,669,0.23617339312406577
+all eligible passes,J03WOY,25,1.0,nearest_teammate,566,0.2067137809187279
+all eligible passes,J03WR9,25,1.0,nearest_teammate,654,0.23547400611620795
+all eligible passes,J03WMX,25,1.0,nearest_teammate,721,0.2593619972260749
+all eligible passes,J03WN1,25,1.0,nearest_teammate,454,0.2555066079295154
+all eligible passes,J03WPY,25,1.0,passer_direction,659,0.33839150227617604
+all eligible passes,J03WOH,25,1.0,passer_direction,503,0.3081510934393638
+all eligible passes,J03WQQ,25,1.0,passer_direction,669,0.32585949177877427
+all eligible passes,J03WOY,25,1.0,passer_direction,566,0.30742049469964666
+all eligible passes,J03WR9,25,1.0,passer_direction,654,0.26758409785932724
+all eligible passes,J03WMX,25,1.0,passer_direction,721,0.3273231622746186
+all eligible passes,J03WN1,25,1.0,passer_direction,454,0.2290748898678414
+all eligible passes,J03WPY,25,1.0,most_advanced,659,0.07587253414264036
+all eligible passes,J03WOH,25,1.0,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,25,1.0,most_advanced,669,0.07623318385650224
+all eligible passes,J03WOY,25,1.0,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,25,1.0,most_advanced,654,0.05963302752293578
+all eligible passes,J03WMX,25,1.0,most_advanced,721,0.0651872399445215
+all eligible passes,J03WN1,25,1.0,most_advanced,454,0.0947136563876652
+all eligible passes,J03WPY,25,1.0,random,659,0.1
+all eligible passes,J03WOH,25,1.0,random,503,0.1
+all eligible passes,J03WQQ,25,1.0,random,669,0.10197641587776118
+all eligible passes,J03WOY,25,1.0,random,566,0.1
+all eligible passes,J03WR9,25,1.0,random,654,0.1
+all eligible passes,J03WMX,25,1.0,random,721,0.1
+all eligible passes,J03WN1,25,1.0,random,454,0.10469897209985315
+all eligible passes,J03WPY,26,1.04,ball_direction,659,0.28072837632776937
+all eligible passes,J03WOH,26,1.04,ball_direction,503,0.28628230616302186
+all eligible passes,J03WQQ,26,1.04,ball_direction,669,0.28400597907324365
+all eligible passes,J03WOY,26,1.04,ball_direction,566,0.27208480565371024
+all eligible passes,J03WR9,26,1.04,ball_direction,654,0.26452599388379205
+all eligible passes,J03WMX,26,1.04,ball_direction,721,0.2787794729542302
+all eligible passes,J03WN1,26,1.04,ball_direction,454,0.22466960352422907
+all eligible passes,J03WPY,26,1.04,nearest_teammate,659,0.25948406676783003
+all eligible passes,J03WOH,26,1.04,nearest_teammate,503,0.24055666003976142
+all eligible passes,J03WQQ,26,1.04,nearest_teammate,669,0.23467862481315396
+all eligible passes,J03WOY,26,1.04,nearest_teammate,566,0.19964664310954064
+all eligible passes,J03WR9,26,1.04,nearest_teammate,654,0.23547400611620795
+all eligible passes,J03WMX,26,1.04,nearest_teammate,721,0.2565880721220527
+all eligible passes,J03WN1,26,1.04,nearest_teammate,454,0.2577092511013216
+all eligible passes,J03WPY,26,1.04,passer_direction,659,0.3338391502276176
+all eligible passes,J03WOH,26,1.04,passer_direction,503,0.3081510934393638
+all eligible passes,J03WQQ,26,1.04,passer_direction,669,0.3153961136023916
+all eligible passes,J03WOY,26,1.04,passer_direction,566,0.30742049469964666
+all eligible passes,J03WR9,26,1.04,passer_direction,654,0.26452599388379205
+all eligible passes,J03WMX,26,1.04,passer_direction,721,0.3287101248266297
+all eligible passes,J03WN1,26,1.04,passer_direction,454,0.23348017621145375
+all eligible passes,J03WPY,26,1.04,most_advanced,659,0.07587253414264036
+all eligible passes,J03WOH,26,1.04,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,26,1.04,most_advanced,669,0.07473841554559044
+all eligible passes,J03WOY,26,1.04,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,26,1.04,most_advanced,654,0.06116207951070336
+all eligible passes,J03WMX,26,1.04,most_advanced,721,0.0651872399445215
+all eligible passes,J03WN1,26,1.04,most_advanced,454,0.0947136563876652
+all eligible passes,J03WPY,26,1.04,random,659,0.1
+all eligible passes,J03WOH,26,1.04,random,503,0.1
+all eligible passes,J03WQQ,26,1.04,random,669,0.10197641587776118
+all eligible passes,J03WOY,26,1.04,random,566,0.1
+all eligible passes,J03WR9,26,1.04,random,654,0.1
+all eligible passes,J03WMX,26,1.04,random,721,0.1
+all eligible passes,J03WN1,26,1.04,random,454,0.10469897209985315
+all eligible passes,J03WPY,27,1.08,ball_direction,659,0.27769347496206376
+all eligible passes,J03WOH,27,1.08,ball_direction,503,0.2962226640159046
+all eligible passes,J03WQQ,27,1.08,ball_direction,669,0.28101644245142005
+all eligible passes,J03WOY,27,1.08,ball_direction,566,0.26855123674911663
+all eligible passes,J03WR9,27,1.08,ball_direction,654,0.26605504587155965
+all eligible passes,J03WMX,27,1.08,ball_direction,721,0.26490984743411927
+all eligible passes,J03WN1,27,1.08,ball_direction,454,0.20484581497797358
+all eligible passes,J03WPY,27,1.08,nearest_teammate,659,0.26707132018209406
+all eligible passes,J03WOH,27,1.08,nearest_teammate,503,0.23856858846918488
+all eligible passes,J03WQQ,27,1.08,nearest_teammate,669,0.23168908819133036
+all eligible passes,J03WOY,27,1.08,nearest_teammate,566,0.1978798586572438
+all eligible passes,J03WR9,27,1.08,nearest_teammate,654,0.23394495412844038
+all eligible passes,J03WMX,27,1.08,nearest_teammate,721,0.2579750346740638
+all eligible passes,J03WN1,27,1.08,nearest_teammate,454,0.2555066079295154
+all eligible passes,J03WPY,27,1.08,passer_direction,659,0.330804248861912
+all eligible passes,J03WOH,27,1.08,passer_direction,503,0.3121272365805169
+all eligible passes,J03WQQ,27,1.08,passer_direction,669,0.3064275037369208
+all eligible passes,J03WOY,27,1.08,passer_direction,566,0.30212014134275617
+all eligible passes,J03WR9,27,1.08,passer_direction,654,0.25535168195718655
+all eligible passes,J03WMX,27,1.08,passer_direction,721,0.31900138696255204
+all eligible passes,J03WN1,27,1.08,passer_direction,454,0.22466960352422907
+all eligible passes,J03WPY,27,1.08,most_advanced,659,0.07587253414264036
+all eligible passes,J03WOH,27,1.08,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,27,1.08,most_advanced,669,0.07324364723467862
+all eligible passes,J03WOY,27,1.08,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,27,1.08,most_advanced,654,0.06269113149847094
+all eligible passes,J03WMX,27,1.08,most_advanced,721,0.0651872399445215
+all eligible passes,J03WN1,27,1.08,most_advanced,454,0.0947136563876652
+all eligible passes,J03WPY,27,1.08,random,659,0.1
+all eligible passes,J03WOH,27,1.08,random,503,0.1
+all eligible passes,J03WQQ,27,1.08,random,669,0.10197641587776118
+all eligible passes,J03WOY,27,1.08,random,566,0.1
+all eligible passes,J03WR9,27,1.08,random,654,0.1
+all eligible passes,J03WMX,27,1.08,random,721,0.1
+all eligible passes,J03WN1,27,1.08,random,454,0.10469897209985315
+all eligible passes,J03WPY,28,1.12,ball_direction,659,0.283763277693475
+all eligible passes,J03WOH,28,1.12,ball_direction,503,0.2982107355864811
+all eligible passes,J03WQQ,28,1.12,ball_direction,669,0.28101644245142005
+all eligible passes,J03WOY,28,1.12,ball_direction,566,0.2791519434628975
+all eligible passes,J03WR9,28,1.12,ball_direction,654,0.26299694189602446
+all eligible passes,J03WMX,28,1.12,ball_direction,721,0.27600554785020803
+all eligible passes,J03WN1,28,1.12,ball_direction,454,0.2092511013215859
+all eligible passes,J03WPY,28,1.12,nearest_teammate,659,0.26555386949924126
+all eligible passes,J03WOH,28,1.12,nearest_teammate,503,0.24055666003976142
+all eligible passes,J03WQQ,28,1.12,nearest_teammate,669,0.23168908819133036
+all eligible passes,J03WOY,28,1.12,nearest_teammate,566,0.19434628975265017
+all eligible passes,J03WR9,28,1.12,nearest_teammate,654,0.23700305810397554
+all eligible passes,J03WMX,28,1.12,nearest_teammate,721,0.2579750346740638
+all eligible passes,J03WN1,28,1.12,nearest_teammate,454,0.2533039647577093
+all eligible passes,J03WPY,28,1.12,passer_direction,659,0.3277693474962064
+all eligible passes,J03WOH,28,1.12,passer_direction,503,0.31411530815109345
+all eligible passes,J03WQQ,28,1.12,passer_direction,669,0.3034379671150972
+all eligible passes,J03WOY,28,1.12,passer_direction,566,0.303886925795053
+all eligible passes,J03WR9,28,1.12,passer_direction,654,0.24770642201834864
+all eligible passes,J03WMX,28,1.12,passer_direction,721,0.31484049930651875
+all eligible passes,J03WN1,28,1.12,passer_direction,454,0.2290748898678414
+all eligible passes,J03WPY,28,1.12,most_advanced,659,0.07890743550834597
+all eligible passes,J03WOH,28,1.12,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,28,1.12,most_advanced,669,0.07324364723467862
+all eligible passes,J03WOY,28,1.12,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,28,1.12,most_advanced,654,0.06269113149847094
+all eligible passes,J03WMX,28,1.12,most_advanced,721,0.0651872399445215
+all eligible passes,J03WN1,28,1.12,most_advanced,454,0.0947136563876652
+all eligible passes,J03WPY,28,1.12,random,659,0.1
+all eligible passes,J03WOH,28,1.12,random,503,0.1
+all eligible passes,J03WQQ,28,1.12,random,669,0.10197641587776118
+all eligible passes,J03WOY,28,1.12,random,566,0.1
+all eligible passes,J03WR9,28,1.12,random,654,0.1
+all eligible passes,J03WMX,28,1.12,random,721,0.1
+all eligible passes,J03WN1,28,1.12,random,454,0.10469897209985315
+all eligible passes,J03WPY,29,1.16,ball_direction,659,0.26251896813353565
+all eligible passes,J03WOH,29,1.16,ball_direction,503,0.30417495029821073
+all eligible passes,J03WQQ,29,1.16,ball_direction,669,0.2765321375186846
+all eligible passes,J03WOY,29,1.16,ball_direction,566,0.2667844522968198
+all eligible passes,J03WR9,29,1.16,ball_direction,654,0.2706422018348624
+all eligible passes,J03WMX,29,1.16,ball_direction,721,0.26490984743411927
+all eligible passes,J03WN1,29,1.16,ball_direction,454,0.21806167400881057
+all eligible passes,J03WPY,29,1.16,nearest_teammate,659,0.26403641881638845
+all eligible passes,J03WOH,29,1.16,nearest_teammate,503,0.24453280318091453
+all eligible passes,J03WQQ,29,1.16,nearest_teammate,669,0.23318385650224216
+all eligible passes,J03WOY,29,1.16,nearest_teammate,566,0.19081272084805653
+all eligible passes,J03WR9,29,1.16,nearest_teammate,654,0.23394495412844038
+all eligible passes,J03WMX,29,1.16,nearest_teammate,721,0.2538141470180305
+all eligible passes,J03WN1,29,1.16,nearest_teammate,454,0.24669603524229075
+all eligible passes,J03WPY,29,1.16,passer_direction,659,0.3292867981790592
+all eligible passes,J03WOH,29,1.16,passer_direction,503,0.3081510934393638
+all eligible passes,J03WQQ,29,1.16,passer_direction,669,0.31390134529147984
+all eligible passes,J03WOY,29,1.16,passer_direction,566,0.3003533568904594
+all eligible passes,J03WR9,29,1.16,passer_direction,654,0.2492354740061162
+all eligible passes,J03WMX,29,1.16,passer_direction,721,0.31900138696255204
+all eligible passes,J03WN1,29,1.16,passer_direction,454,0.22246696035242292
+all eligible passes,J03WPY,29,1.16,most_advanced,659,0.07738998482549317
+all eligible passes,J03WOH,29,1.16,most_advanced,503,0.07157057654075547
+all eligible passes,J03WQQ,29,1.16,most_advanced,669,0.07473841554559044
+all eligible passes,J03WOY,29,1.16,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,29,1.16,most_advanced,654,0.06269113149847094
+all eligible passes,J03WMX,29,1.16,most_advanced,721,0.06657420249653259
+all eligible passes,J03WN1,29,1.16,most_advanced,454,0.09691629955947137
+all eligible passes,J03WPY,29,1.16,random,659,0.1
+all eligible passes,J03WOH,29,1.16,random,503,0.1
+all eligible passes,J03WQQ,29,1.16,random,669,0.10197641587776118
+all eligible passes,J03WOY,29,1.16,random,566,0.1
+all eligible passes,J03WR9,29,1.16,random,654,0.1
+all eligible passes,J03WMX,29,1.16,random,721,0.1
+all eligible passes,J03WN1,29,1.16,random,454,0.10469897209985315
+all eligible passes,J03WPY,30,1.2,ball_direction,659,0.2473444613050076
+all eligible passes,J03WOH,30,1.2,ball_direction,503,0.2962226640159046
+all eligible passes,J03WQQ,30,1.2,ball_direction,669,0.2944693572496263
+all eligible passes,J03WOY,30,1.2,ball_direction,566,0.2597173144876325
+all eligible passes,J03WR9,30,1.2,ball_direction,654,0.2599388379204893
+all eligible passes,J03WMX,30,1.2,ball_direction,721,0.26629680998613037
+all eligible passes,J03WN1,30,1.2,ball_direction,454,0.21365638766519823
+all eligible passes,J03WPY,30,1.2,nearest_teammate,659,0.25948406676783003
+all eligible passes,J03WOH,30,1.2,nearest_teammate,503,0.24453280318091453
+all eligible passes,J03WQQ,30,1.2,nearest_teammate,669,0.23168908819133036
+all eligible passes,J03WOY,30,1.2,nearest_teammate,566,0.1872791519434629
+all eligible passes,J03WR9,30,1.2,nearest_teammate,654,0.22782874617737003
+all eligible passes,J03WMX,30,1.2,nearest_teammate,721,0.24965325936199723
+all eligible passes,J03WN1,30,1.2,nearest_teammate,454,0.24669603524229075
+all eligible passes,J03WPY,30,1.2,passer_direction,659,0.3186646433990895
+all eligible passes,J03WOH,30,1.2,passer_direction,503,0.31411530815109345
+all eligible passes,J03WQQ,30,1.2,passer_direction,669,0.3004484304932735
+all eligible passes,J03WOY,30,1.2,passer_direction,566,0.2879858657243816
+all eligible passes,J03WR9,30,1.2,passer_direction,654,0.24617737003058104
+all eligible passes,J03WMX,30,1.2,passer_direction,721,0.3120665742024965
+all eligible passes,J03WN1,30,1.2,passer_direction,454,0.22026431718061673
+all eligible passes,J03WPY,30,1.2,most_advanced,659,0.07738998482549317
+all eligible passes,J03WOH,30,1.2,most_advanced,503,0.06958250497017893
+all eligible passes,J03WQQ,30,1.2,most_advanced,669,0.07473841554559044
+all eligible passes,J03WOY,30,1.2,most_advanced,566,0.09363957597173145
+all eligible passes,J03WR9,30,1.2,most_advanced,654,0.06269113149847094
+all eligible passes,J03WMX,30,1.2,most_advanced,721,0.06657420249653259
+all eligible passes,J03WN1,30,1.2,most_advanced,454,0.1013215859030837
+all eligible passes,J03WPY,30,1.2,random,659,0.1
+all eligible passes,J03WOH,30,1.2,random,503,0.1
+all eligible passes,J03WQQ,30,1.2,random,669,0.10197641587776118
+all eligible passes,J03WOY,30,1.2,random,566,0.1
+all eligible passes,J03WR9,30,1.2,random,654,0.1
+all eligible passes,J03WMX,30,1.2,random,721,0.1
+all eligible passes,J03WN1,30,1.2,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,0,0.0,ball_direction,658,0.425531914893617
+background: common to primary and background offsets,J03WOH,0,0.0,ball_direction,501,0.43313373253493015
+background: common to primary and background offsets,J03WQQ,0,0.0,ball_direction,668,0.4101796407185629
+background: common to primary and background offsets,J03WOY,0,0.0,ball_direction,566,0.4081272084805654
+background: common to primary and background offsets,J03WR9,0,0.0,ball_direction,653,0.39509954058192953
+background: common to primary and background offsets,J03WMX,0,0.0,ball_direction,720,0.39861111111111114
+background: common to primary and background offsets,J03WN1,0,0.0,ball_direction,454,0.3722466960352423
+background: common to primary and background offsets,J03WPY,0,0.0,nearest_teammate,658,0.2993920972644377
+background: common to primary and background offsets,J03WOH,0,0.0,nearest_teammate,501,0.27944111776447106
+background: common to primary and background offsets,J03WQQ,0,0.0,nearest_teammate,668,0.281437125748503
+background: common to primary and background offsets,J03WOY,0,0.0,nearest_teammate,566,0.25618374558303886
+background: common to primary and background offsets,J03WR9,0,0.0,nearest_teammate,653,0.2725880551301684
+background: common to primary and background offsets,J03WMX,0,0.0,nearest_teammate,720,0.2986111111111111
+background: common to primary and background offsets,J03WN1,0,0.0,nearest_teammate,454,0.30616740088105726
+background: common to primary and background offsets,J03WPY,0,0.0,passer_direction,658,0.425531914893617
+background: common to primary and background offsets,J03WOH,0,0.0,passer_direction,501,0.4031936127744511
+background: common to primary and background offsets,J03WQQ,0,0.0,passer_direction,668,0.3847305389221557
+background: common to primary and background offsets,J03WOY,0,0.0,passer_direction,566,0.41872791519434627
+background: common to primary and background offsets,J03WR9,0,0.0,passer_direction,653,0.32618683001531396
+background: common to primary and background offsets,J03WMX,0,0.0,passer_direction,720,0.42777777777777776
+background: common to primary and background offsets,J03WN1,0,0.0,passer_direction,454,0.3876651982378855
+background: common to primary and background offsets,J03WPY,0,0.0,most_advanced,658,0.060790273556231005
+background: common to primary and background offsets,J03WOH,0,0.0,most_advanced,501,0.06986027944111776
+background: common to primary and background offsets,J03WQQ,0,0.0,most_advanced,668,0.07035928143712575
+background: common to primary and background offsets,J03WOY,0,0.0,most_advanced,566,0.09717314487632508
+background: common to primary and background offsets,J03WR9,0,0.0,most_advanced,653,0.05819295558958652
+background: common to primary and background offsets,J03WMX,0,0.0,most_advanced,720,0.0625
+background: common to primary and background offsets,J03WN1,0,0.0,most_advanced,454,0.1013215859030837
+background: common to primary and background offsets,J03WPY,0,0.0,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,0,0.0,random,501,0.1
+background: common to primary and background offsets,J03WQQ,0,0.0,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,0,0.0,random,566,0.1
+background: common to primary and background offsets,J03WR9,0,0.0,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,0,0.0,random,720,0.1
+background: common to primary and background offsets,J03WN1,0,0.0,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,5,0.2,ball_direction,658,0.3556231003039514
+background: common to primary and background offsets,J03WOH,5,0.2,ball_direction,501,0.3373253493013972
+background: common to primary and background offsets,J03WQQ,5,0.2,ball_direction,668,0.3323353293413174
+background: common to primary and background offsets,J03WOY,5,0.2,ball_direction,566,0.3215547703180212
+background: common to primary and background offsets,J03WR9,5,0.2,ball_direction,653,0.28177641653905056
+background: common to primary and background offsets,J03WMX,5,0.2,ball_direction,720,0.3416666666666667
+background: common to primary and background offsets,J03WN1,5,0.2,ball_direction,454,0.2687224669603524
+background: common to primary and background offsets,J03WPY,5,0.2,nearest_teammate,658,0.303951367781155
+background: common to primary and background offsets,J03WOH,5,0.2,nearest_teammate,501,0.2654690618762475
+background: common to primary and background offsets,J03WQQ,5,0.2,nearest_teammate,668,0.27095808383233533
+background: common to primary and background offsets,J03WOY,5,0.2,nearest_teammate,566,0.2420494699646643
+background: common to primary and background offsets,J03WR9,5,0.2,nearest_teammate,653,0.26033690658499237
+background: common to primary and background offsets,J03WMX,5,0.2,nearest_teammate,720,0.2875
+background: common to primary and background offsets,J03WN1,5,0.2,nearest_teammate,454,0.2973568281938326
+background: common to primary and background offsets,J03WPY,5,0.2,passer_direction,658,0.4027355623100304
+background: common to primary and background offsets,J03WOH,5,0.2,passer_direction,501,0.3772455089820359
+background: common to primary and background offsets,J03WQQ,5,0.2,passer_direction,668,0.3907185628742515
+background: common to primary and background offsets,J03WOY,5,0.2,passer_direction,566,0.38869257950530034
+background: common to primary and background offsets,J03WR9,5,0.2,passer_direction,653,0.31393568147013784
+background: common to primary and background offsets,J03WMX,5,0.2,passer_direction,720,0.4125
+background: common to primary and background offsets,J03WN1,5,0.2,passer_direction,454,0.3788546255506608
+background: common to primary and background offsets,J03WPY,5,0.2,most_advanced,658,0.06231003039513678
+background: common to primary and background offsets,J03WOH,5,0.2,most_advanced,501,0.06986027944111776
+background: common to primary and background offsets,J03WQQ,5,0.2,most_advanced,668,0.06736526946107785
+background: common to primary and background offsets,J03WOY,5,0.2,most_advanced,566,0.09717314487632508
+background: common to primary and background offsets,J03WR9,5,0.2,most_advanced,653,0.05819295558958652
+background: common to primary and background offsets,J03WMX,5,0.2,most_advanced,720,0.06388888888888888
+background: common to primary and background offsets,J03WN1,5,0.2,most_advanced,454,0.09691629955947137
+background: common to primary and background offsets,J03WPY,5,0.2,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,5,0.2,random,501,0.1
+background: common to primary and background offsets,J03WQQ,5,0.2,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,5,0.2,random,566,0.1
+background: common to primary and background offsets,J03WR9,5,0.2,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,5,0.2,random,720,0.1
+background: common to primary and background offsets,J03WN1,5,0.2,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,10,0.4,ball_direction,658,0.33890577507598785
+background: common to primary and background offsets,J03WOH,10,0.4,ball_direction,501,0.3373253493013972
+background: common to primary and background offsets,J03WQQ,10,0.4,ball_direction,668,0.3413173652694611
+background: common to primary and background offsets,J03WOY,10,0.4,ball_direction,566,0.31802120141342755
+background: common to primary and background offsets,J03WR9,10,0.4,ball_direction,653,0.28483920367534454
+background: common to primary and background offsets,J03WMX,10,0.4,ball_direction,720,0.3125
+background: common to primary and background offsets,J03WN1,10,0.4,ball_direction,454,0.2555066079295154
+background: common to primary and background offsets,J03WPY,10,0.4,nearest_teammate,658,0.2933130699088146
+background: common to primary and background offsets,J03WOH,10,0.4,nearest_teammate,501,0.25948103792415167
+background: common to primary and background offsets,J03WQQ,10,0.4,nearest_teammate,668,0.25748502994011974
+background: common to primary and background offsets,J03WOY,10,0.4,nearest_teammate,566,0.22791519434628976
+background: common to primary and background offsets,J03WR9,10,0.4,nearest_teammate,653,0.2572741194486983
+background: common to primary and background offsets,J03WMX,10,0.4,nearest_teammate,720,0.27361111111111114
+background: common to primary and background offsets,J03WN1,10,0.4,nearest_teammate,454,0.27973568281938327
+background: common to primary and background offsets,J03WPY,10,0.4,passer_direction,658,0.3905775075987842
+background: common to primary and background offsets,J03WOH,10,0.4,passer_direction,501,0.3652694610778443
+background: common to primary and background offsets,J03WQQ,10,0.4,passer_direction,668,0.3712574850299401
+background: common to primary and background offsets,J03WOY,10,0.4,passer_direction,566,0.3657243816254417
+background: common to primary and background offsets,J03WR9,10,0.4,passer_direction,653,0.3001531393568147
+background: common to primary and background offsets,J03WMX,10,0.4,passer_direction,720,0.3736111111111111
+background: common to primary and background offsets,J03WN1,10,0.4,passer_direction,454,0.3237885462555066
+background: common to primary and background offsets,J03WPY,10,0.4,most_advanced,658,0.06838905775075987
+background: common to primary and background offsets,J03WOH,10,0.4,most_advanced,501,0.06986027944111776
+background: common to primary and background offsets,J03WQQ,10,0.4,most_advanced,668,0.07035928143712575
+background: common to primary and background offsets,J03WOY,10,0.4,most_advanced,566,0.09717314487632508
+background: common to primary and background offsets,J03WR9,10,0.4,most_advanced,653,0.05972434915773354
+background: common to primary and background offsets,J03WMX,10,0.4,most_advanced,720,0.06666666666666667
+background: common to primary and background offsets,J03WN1,10,0.4,most_advanced,454,0.10352422907488987
+background: common to primary and background offsets,J03WPY,10,0.4,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,10,0.4,random,501,0.1
+background: common to primary and background offsets,J03WQQ,10,0.4,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,10,0.4,random,566,0.1
+background: common to primary and background offsets,J03WR9,10,0.4,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,10,0.4,random,720,0.1
+background: common to primary and background offsets,J03WN1,10,0.4,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,20,0.8,ball_direction,658,0.31458966565349544
+background: common to primary and background offsets,J03WOH,20,0.8,ball_direction,501,0.3253493013972056
+background: common to primary and background offsets,J03WQQ,20,0.8,ball_direction,668,0.30538922155688625
+background: common to primary and background offsets,J03WOY,20,0.8,ball_direction,566,0.2879858657243816
+background: common to primary and background offsets,J03WR9,20,0.8,ball_direction,653,0.2649310872894334
+background: common to primary and background offsets,J03WMX,20,0.8,ball_direction,720,0.28055555555555556
+background: common to primary and background offsets,J03WN1,20,0.8,ball_direction,454,0.23788546255506607
+background: common to primary and background offsets,J03WPY,20,0.8,nearest_teammate,658,0.270516717325228
+background: common to primary and background offsets,J03WOH,20,0.8,nearest_teammate,501,0.25349301397205587
+background: common to primary and background offsets,J03WQQ,20,0.8,nearest_teammate,668,0.23952095808383234
+background: common to primary and background offsets,J03WOY,20,0.8,nearest_teammate,566,0.2137809187279152
+background: common to primary and background offsets,J03WR9,20,0.8,nearest_teammate,653,0.24196018376722817
+background: common to primary and background offsets,J03WMX,20,0.8,nearest_teammate,720,0.2625
+background: common to primary and background offsets,J03WN1,20,0.8,nearest_teammate,454,0.2643171806167401
+background: common to primary and background offsets,J03WPY,20,0.8,passer_direction,658,0.3556231003039514
+background: common to primary and background offsets,J03WOH,20,0.8,passer_direction,501,0.313373253493014
+background: common to primary and background offsets,J03WQQ,20,0.8,passer_direction,668,0.3473053892215569
+background: common to primary and background offsets,J03WOY,20,0.8,passer_direction,566,0.30742049469964666
+background: common to primary and background offsets,J03WR9,20,0.8,passer_direction,653,0.2771822358346095
+background: common to primary and background offsets,J03WMX,20,0.8,passer_direction,720,0.33611111111111114
+background: common to primary and background offsets,J03WN1,20,0.8,passer_direction,454,0.23348017621145375
+background: common to primary and background offsets,J03WPY,20,0.8,most_advanced,658,0.06990881458966565
+background: common to primary and background offsets,J03WOH,20,0.8,most_advanced,501,0.06387225548902195
+background: common to primary and background offsets,J03WQQ,20,0.8,most_advanced,668,0.0718562874251497
+background: common to primary and background offsets,J03WOY,20,0.8,most_advanced,566,0.09540636042402827
+background: common to primary and background offsets,J03WR9,20,0.8,most_advanced,653,0.05819295558958652
+background: common to primary and background offsets,J03WMX,20,0.8,most_advanced,720,0.06388888888888888
+background: common to primary and background offsets,J03WN1,20,0.8,most_advanced,454,0.10352422907488987
+background: common to primary and background offsets,J03WPY,20,0.8,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,20,0.8,random,501,0.1
+background: common to primary and background offsets,J03WQQ,20,0.8,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,20,0.8,random,566,0.1
+background: common to primary and background offsets,J03WR9,20,0.8,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,20,0.8,random,720,0.1
+background: common to primary and background offsets,J03WN1,20,0.8,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,30,1.2,ball_direction,658,0.24772036474164133
+background: common to primary and background offsets,J03WOH,30,1.2,ball_direction,501,0.29740518962075846
+background: common to primary and background offsets,J03WQQ,30,1.2,ball_direction,668,0.2949101796407186
+background: common to primary and background offsets,J03WOY,30,1.2,ball_direction,566,0.2597173144876325
+background: common to primary and background offsets,J03WR9,30,1.2,ball_direction,653,0.26033690658499237
+background: common to primary and background offsets,J03WMX,30,1.2,ball_direction,720,0.26666666666666666
+background: common to primary and background offsets,J03WN1,30,1.2,ball_direction,454,0.21365638766519823
+background: common to primary and background offsets,J03WPY,30,1.2,nearest_teammate,658,0.25987841945288753
+background: common to primary and background offsets,J03WOH,30,1.2,nearest_teammate,501,0.24550898203592814
+background: common to primary and background offsets,J03WQQ,30,1.2,nearest_teammate,668,0.23203592814371257
+background: common to primary and background offsets,J03WOY,30,1.2,nearest_teammate,566,0.1872791519434629
+background: common to primary and background offsets,J03WR9,30,1.2,nearest_teammate,653,0.22817764165390506
+background: common to primary and background offsets,J03WMX,30,1.2,nearest_teammate,720,0.25
+background: common to primary and background offsets,J03WN1,30,1.2,nearest_teammate,454,0.24669603524229075
+background: common to primary and background offsets,J03WPY,30,1.2,passer_direction,658,0.3191489361702128
+background: common to primary and background offsets,J03WOH,30,1.2,passer_direction,501,0.3153692614770459
+background: common to primary and background offsets,J03WQQ,30,1.2,passer_direction,668,0.3008982035928144
+background: common to primary and background offsets,J03WOY,30,1.2,passer_direction,566,0.2879858657243816
+background: common to primary and background offsets,J03WR9,30,1.2,passer_direction,653,0.24655436447166923
+background: common to primary and background offsets,J03WMX,30,1.2,passer_direction,720,0.3125
+background: common to primary and background offsets,J03WN1,30,1.2,passer_direction,454,0.22026431718061673
+background: common to primary and background offsets,J03WPY,30,1.2,most_advanced,658,0.07598784194528875
+background: common to primary and background offsets,J03WOH,30,1.2,most_advanced,501,0.06786427145708583
+background: common to primary and background offsets,J03WQQ,30,1.2,most_advanced,668,0.0748502994011976
+background: common to primary and background offsets,J03WOY,30,1.2,most_advanced,566,0.09363957597173145
+background: common to primary and background offsets,J03WR9,30,1.2,most_advanced,653,0.06125574272588055
+background: common to primary and background offsets,J03WMX,30,1.2,most_advanced,720,0.06527777777777778
+background: common to primary and background offsets,J03WN1,30,1.2,most_advanced,454,0.1013215859030837
+background: common to primary and background offsets,J03WPY,30,1.2,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,30,1.2,random,501,0.1
+background: common to primary and background offsets,J03WQQ,30,1.2,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,30,1.2,random,566,0.1
+background: common to primary and background offsets,J03WR9,30,1.2,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,30,1.2,random,720,0.1
+background: common to primary and background offsets,J03WN1,30,1.2,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,40,1.6,ball_direction,658,0.2629179331306991
+background: common to primary and background offsets,J03WOH,40,1.6,ball_direction,501,0.2694610778443114
+background: common to primary and background offsets,J03WQQ,40,1.6,ball_direction,668,0.26646706586826346
+background: common to primary and background offsets,J03WOY,40,1.6,ball_direction,566,0.2579505300353357
+background: common to primary and background offsets,J03WR9,40,1.6,ball_direction,653,0.225114854517611
+background: common to primary and background offsets,J03WMX,40,1.6,ball_direction,720,0.26666666666666666
+background: common to primary and background offsets,J03WN1,40,1.6,ball_direction,454,0.21145374449339208
+background: common to primary and background offsets,J03WPY,40,1.6,nearest_teammate,658,0.24924012158054712
+background: common to primary and background offsets,J03WOH,40,1.6,nearest_teammate,501,0.2435129740518962
+background: common to primary and background offsets,J03WQQ,40,1.6,nearest_teammate,668,0.218562874251497
+background: common to primary and background offsets,J03WOY,40,1.6,nearest_teammate,566,0.19434628975265017
+background: common to primary and background offsets,J03WR9,40,1.6,nearest_teammate,653,0.22052067381316998
+background: common to primary and background offsets,J03WMX,40,1.6,nearest_teammate,720,0.2388888888888889
+background: common to primary and background offsets,J03WN1,40,1.6,nearest_teammate,454,0.23788546255506607
+background: common to primary and background offsets,J03WPY,40,1.6,passer_direction,658,0.2933130699088146
+background: common to primary and background offsets,J03WOH,40,1.6,passer_direction,501,0.25349301397205587
+background: common to primary and background offsets,J03WQQ,40,1.6,passer_direction,668,0.2754491017964072
+background: common to primary and background offsets,J03WOY,40,1.6,passer_direction,566,0.2579505300353357
+background: common to primary and background offsets,J03WR9,40,1.6,passer_direction,653,0.2327718223583461
+background: common to primary and background offsets,J03WMX,40,1.6,passer_direction,720,0.275
+background: common to primary and background offsets,J03WN1,40,1.6,passer_direction,454,0.22687224669603523
+background: common to primary and background offsets,J03WPY,40,1.6,most_advanced,658,0.07598784194528875
+background: common to primary and background offsets,J03WOH,40,1.6,most_advanced,501,0.0658682634730539
+background: common to primary and background offsets,J03WQQ,40,1.6,most_advanced,668,0.08233532934131736
+background: common to primary and background offsets,J03WOY,40,1.6,most_advanced,566,0.09187279151943463
+background: common to primary and background offsets,J03WR9,40,1.6,most_advanced,653,0.06584992343032159
+background: common to primary and background offsets,J03WMX,40,1.6,most_advanced,720,0.06666666666666667
+background: common to primary and background offsets,J03WN1,40,1.6,most_advanced,454,0.10352422907488987
+background: common to primary and background offsets,J03WPY,40,1.6,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,40,1.6,random,501,0.1
+background: common to primary and background offsets,J03WQQ,40,1.6,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,40,1.6,random,566,0.1
+background: common to primary and background offsets,J03WR9,40,1.6,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,40,1.6,random,720,0.1
+background: common to primary and background offsets,J03WN1,40,1.6,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,50,2.0,ball_direction,658,0.2613981762917933
+background: common to primary and background offsets,J03WOH,50,2.0,ball_direction,501,0.2634730538922156
+background: common to primary and background offsets,J03WQQ,50,2.0,ball_direction,668,0.23652694610778444
+background: common to primary and background offsets,J03WOY,50,2.0,ball_direction,566,0.22968197879858657
+background: common to primary and background offsets,J03WR9,50,2.0,ball_direction,653,0.21592649310872894
+background: common to primary and background offsets,J03WMX,50,2.0,ball_direction,720,0.25833333333333336
+background: common to primary and background offsets,J03WN1,50,2.0,ball_direction,454,0.20704845814977973
+background: common to primary and background offsets,J03WPY,50,2.0,nearest_teammate,658,0.22796352583586627
+background: common to primary and background offsets,J03WOH,50,2.0,nearest_teammate,501,0.2435129740518962
+background: common to primary and background offsets,J03WQQ,50,2.0,nearest_teammate,668,0.21407185628742514
+background: common to primary and background offsets,J03WOY,50,2.0,nearest_teammate,566,0.19081272084805653
+background: common to primary and background offsets,J03WR9,50,2.0,nearest_teammate,653,0.22052067381316998
+background: common to primary and background offsets,J03WMX,50,2.0,nearest_teammate,720,0.22777777777777777
+background: common to primary and background offsets,J03WN1,50,2.0,nearest_teammate,454,0.22246696035242292
+background: common to primary and background offsets,J03WPY,50,2.0,passer_direction,658,0.2826747720364742
+background: common to primary and background offsets,J03WOH,50,2.0,passer_direction,501,0.22554890219560877
+background: common to primary and background offsets,J03WQQ,50,2.0,passer_direction,668,0.26047904191616766
+background: common to primary and background offsets,J03WOY,50,2.0,passer_direction,566,0.2226148409893993
+background: common to primary and background offsets,J03WR9,50,2.0,passer_direction,653,0.22970903522205208
+background: common to primary and background offsets,J03WMX,50,2.0,passer_direction,720,0.23472222222222222
+background: common to primary and background offsets,J03WN1,50,2.0,passer_direction,454,0.2290748898678414
+background: common to primary and background offsets,J03WPY,50,2.0,most_advanced,658,0.07598784194528875
+background: common to primary and background offsets,J03WOH,50,2.0,most_advanced,501,0.06786427145708583
+background: common to primary and background offsets,J03WQQ,50,2.0,most_advanced,668,0.08383233532934131
+background: common to primary and background offsets,J03WOY,50,2.0,most_advanced,566,0.09540636042402827
+background: common to primary and background offsets,J03WR9,50,2.0,most_advanced,653,0.06738131699846861
+background: common to primary and background offsets,J03WMX,50,2.0,most_advanced,720,0.06805555555555555
+background: common to primary and background offsets,J03WN1,50,2.0,most_advanced,454,0.1013215859030837
+background: common to primary and background offsets,J03WPY,50,2.0,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,50,2.0,random,501,0.1
+background: common to primary and background offsets,J03WQQ,50,2.0,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,50,2.0,random,566,0.1
+background: common to primary and background offsets,J03WR9,50,2.0,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,50,2.0,random,720,0.1
+background: common to primary and background offsets,J03WN1,50,2.0,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,75,3.0,ball_direction,658,0.22340425531914893
+background: common to primary and background offsets,J03WOH,75,3.0,ball_direction,501,0.23952095808383234
+background: common to primary and background offsets,J03WQQ,75,3.0,ball_direction,668,0.21107784431137724
+background: common to primary and background offsets,J03WOY,75,3.0,ball_direction,566,0.21201413427561838
+background: common to primary and background offsets,J03WR9,75,3.0,ball_direction,653,0.18989280245022971
+background: common to primary and background offsets,J03WMX,75,3.0,ball_direction,720,0.22361111111111112
+background: common to primary and background offsets,J03WN1,75,3.0,ball_direction,454,0.15859030837004406
+background: common to primary and background offsets,J03WPY,75,3.0,nearest_teammate,658,0.19148936170212766
+background: common to primary and background offsets,J03WOH,75,3.0,nearest_teammate,501,0.22554890219560877
+background: common to primary and background offsets,J03WQQ,75,3.0,nearest_teammate,668,0.21107784431137724
+background: common to primary and background offsets,J03WOY,75,3.0,nearest_teammate,566,0.18904593639575973
+background: common to primary and background offsets,J03WR9,75,3.0,nearest_teammate,653,0.20980091883614088
+background: common to primary and background offsets,J03WMX,75,3.0,nearest_teammate,720,0.1986111111111111
+background: common to primary and background offsets,J03WN1,75,3.0,nearest_teammate,454,0.20484581497797358
+background: common to primary and background offsets,J03WPY,75,3.0,passer_direction,658,0.23404255319148937
+background: common to primary and background offsets,J03WOH,75,3.0,passer_direction,501,0.2275449101796407
+background: common to primary and background offsets,J03WQQ,75,3.0,passer_direction,668,0.22005988023952097
+background: common to primary and background offsets,J03WOY,75,3.0,passer_direction,566,0.19257950530035337
+background: common to primary and background offsets,J03WR9,75,3.0,passer_direction,653,0.22052067381316998
+background: common to primary and background offsets,J03WMX,75,3.0,passer_direction,720,0.2125
+background: common to primary and background offsets,J03WN1,75,3.0,passer_direction,454,0.18502202643171806
+background: common to primary and background offsets,J03WPY,75,3.0,most_advanced,658,0.0790273556231003
+background: common to primary and background offsets,J03WOH,75,3.0,most_advanced,501,0.06786427145708583
+background: common to primary and background offsets,J03WQQ,75,3.0,most_advanced,668,0.07934131736526946
+background: common to primary and background offsets,J03WOY,75,3.0,most_advanced,566,0.09187279151943463
+background: common to primary and background offsets,J03WR9,75,3.0,most_advanced,653,0.06891271056661562
+background: common to primary and background offsets,J03WMX,75,3.0,most_advanced,720,0.0763888888888889
+background: common to primary and background offsets,J03WN1,75,3.0,most_advanced,454,0.11013215859030837
+background: common to primary and background offsets,J03WPY,75,3.0,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,75,3.0,random,501,0.1
+background: common to primary and background offsets,J03WQQ,75,3.0,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,75,3.0,random,566,0.1
+background: common to primary and background offsets,J03WR9,75,3.0,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,75,3.0,random,720,0.1
+background: common to primary and background offsets,J03WN1,75,3.0,random,454,0.10469897209985315
+background: common to primary and background offsets,J03WPY,100,4.0,ball_direction,658,0.19908814589665655
+background: common to primary and background offsets,J03WOH,100,4.0,ball_direction,501,0.1936127744510978
+background: common to primary and background offsets,J03WQQ,100,4.0,ball_direction,668,0.18263473053892215
+background: common to primary and background offsets,J03WOY,100,4.0,ball_direction,566,0.16607773851590105
+background: common to primary and background offsets,J03WR9,100,4.0,ball_direction,653,0.17457886676875958
+background: common to primary and background offsets,J03WMX,100,4.0,ball_direction,720,0.19722222222222222
+background: common to primary and background offsets,J03WN1,100,4.0,ball_direction,454,0.1696035242290749
+background: common to primary and background offsets,J03WPY,100,4.0,nearest_teammate,658,0.196048632218845
+background: common to primary and background offsets,J03WOH,100,4.0,nearest_teammate,501,0.2155688622754491
+background: common to primary and background offsets,J03WQQ,100,4.0,nearest_teammate,668,0.20059880239520958
+background: common to primary and background offsets,J03WOY,100,4.0,nearest_teammate,566,0.18374558303886926
+background: common to primary and background offsets,J03WR9,100,4.0,nearest_teammate,653,0.20673813169984687
+background: common to primary and background offsets,J03WMX,100,4.0,nearest_teammate,720,0.20972222222222223
+background: common to primary and background offsets,J03WN1,100,4.0,nearest_teammate,454,0.19162995594713655
+background: common to primary and background offsets,J03WPY,100,4.0,passer_direction,658,0.21428571428571427
+background: common to primary and background offsets,J03WOH,100,4.0,passer_direction,501,0.25149700598802394
+background: common to primary and background offsets,J03WQQ,100,4.0,passer_direction,668,0.18712574850299402
+background: common to primary and background offsets,J03WOY,100,4.0,passer_direction,566,0.1978798586572438
+background: common to primary and background offsets,J03WR9,100,4.0,passer_direction,653,0.20367534456355282
+background: common to primary and background offsets,J03WMX,100,4.0,passer_direction,720,0.18194444444444444
+background: common to primary and background offsets,J03WN1,100,4.0,passer_direction,454,0.18722466960352424
+background: common to primary and background offsets,J03WPY,100,4.0,most_advanced,658,0.07446808510638298
+background: common to primary and background offsets,J03WOH,100,4.0,most_advanced,501,0.07385229540918163
+background: common to primary and background offsets,J03WQQ,100,4.0,most_advanced,668,0.08383233532934131
+background: common to primary and background offsets,J03WOY,100,4.0,most_advanced,566,0.08833922261484099
+background: common to primary and background offsets,J03WR9,100,4.0,most_advanced,653,0.06738131699846861
+background: common to primary and background offsets,J03WMX,100,4.0,most_advanced,720,0.075
+background: common to primary and background offsets,J03WN1,100,4.0,most_advanced,454,0.11013215859030837
+background: common to primary and background offsets,J03WPY,100,4.0,random,658,0.09999999999999999
+background: common to primary and background offsets,J03WOH,100,4.0,random,501,0.1
+background: common to primary and background offsets,J03WQQ,100,4.0,random,668,0.101979374584165
+background: common to primary and background offsets,J03WOY,100,4.0,random,566,0.1
+background: common to primary and background offsets,J03WR9,100,4.0,random,653,0.09999999999999999
+background: common to primary and background offsets,J03WMX,100,4.0,random,720,0.1
+background: common to primary and background offsets,J03WN1,100,4.0,random,454,0.10469897209985315

@@ -1,0 +1,714 @@
+{
+ "title": "Phase 3 training manifest",
+ "manuscript": "Access-2026-57296",
+ "prepared_by": "Phase 2",
+ "fitted_weights": "none; no model was trained in Phase 1 or Phase 2",
+ "protocol": {
+  "file": "phase_02_protocol.json",
+  "sha256": "28ed120dd9723bc819169191d37443d00f8aa59cce76b4083769e809bfad74b9",
+  "configuration_id": "phase2-causal9-v1"
+ },
+ "preprocessing": {
+  "primary": "causal9: trailing quadratic fit over 9 frames, velocity from the same fit",
+  "tensors": {
+   "0.0": {
+    "config_id": "causal_8ae922f93a",
+    "folder": "revision/phase_01_audit/cache/causal_8ae922f93a",
+    "config": {
+     "preprocessing_mode": "causal",
+     "lead_s": 0.0,
+     "anchor": "sync_frame",
+     "stride": 3,
+     "fps": 25,
+     "version": 1,
+     "filter": "trailing least-squares polynomial",
+     "window": 9,
+     "poly": 2,
+     "velocity": "slope of the same fit",
+     "offsets": [
+      -36,
+      -33,
+      -30,
+      -27,
+      -24,
+      -21,
+      -18,
+      -15,
+      -12,
+      -9,
+      -6,
+      -3,
+      0
+     ],
+     "lineup_at": "cutoff",
+     "side_from": "frames <= cutoff",
+     "config_id": "causal_8ae922f93a"
+    },
+    "files_sha256": {
+     "J03WMX.npz": "8cd2d50ee3f8edd52c66dad0e8a7828ef7ed0de12da4bb541d2d8f6d7fb2e313",
+     "J03WN1.npz": "5e1a342bfc287fa926ec6891f0fe5e19dd171a46aed155289117815523fa17ef",
+     "J03WOH.npz": "a5414425b610100608dd05f8b44a43967f71e1ef136927adea0dc7c0f45c151e",
+     "J03WOY.npz": "790bc7a985eeefbffd28429643ac8ce4b517358e46c5224569965a09d61b0a9d",
+     "J03WPY.npz": "6d54bbf11e4b2b5f55f61824c4121528fb3e989cced8d03ab746e728022a0794",
+     "J03WQQ.npz": "474d578f72aabd40e0ed0ccea2a0c43354d6605137250efec0898b32bf0bc2b7",
+     "J03WR9.npz": "9065eaa07b5ce967b7772377562bd7b6e178c7ba94ba065fdf92736a5f8f20f8"
+    }
+   },
+   "0.2": {
+    "config_id": "causal_3913cff01e",
+    "folder": "revision/phase_01_audit/cache/causal_3913cff01e",
+    "config": {
+     "preprocessing_mode": "causal",
+     "lead_s": 0.2,
+     "anchor": "sync_frame",
+     "stride": 3,
+     "fps": 25,
+     "version": 1,
+     "filter": "trailing least-squares polynomial",
+     "window": 9,
+     "poly": 2,
+     "velocity": "slope of the same fit",
+     "offsets": [
+      -36,
+      -33,
+      -30,
+      -27,
+      -24,
+      -21,
+      -18,
+      -15,
+      -12,
+      -9,
+      -6,
+      -3,
+      0
+     ],
+     "lineup_at": "cutoff",
+     "side_from": "frames <= cutoff",
+     "config_id": "causal_3913cff01e"
+    },
+    "files_sha256": {
+     "J03WMX.npz": "1c6d83d86b681bd5ba30208d09f4a86e667fa33d59600565c166931a88dff062",
+     "J03WN1.npz": "368c4ac3766f453e5d5d9bdc6fd34e2ef063ac74c8373688e2efa1ffd99d7d8d",
+     "J03WOH.npz": "fec92fd49d985c0c3586fabcbcd8237c9d1663c0a1ad21127b7aff55cda3c0a6",
+     "J03WOY.npz": "32530799966732018fc22d4faaf4ef6babfce4f4167bca7baee146d6839e8fe1",
+     "J03WPY.npz": "04e28fe38ab045bddc94fd18ea1fa7d730006230bba306120f6cf46db305bc84",
+     "J03WQQ.npz": "34007b8ea80c63046cc390fc1c9a28006fe0293bdddda15b6bc73352910f4e71",
+     "J03WR9.npz": "3f192ec13748f08c4163a77e0c1bd35e768671bb3d2c60abddf7db11d8219ae7"
+    }
+   },
+   "0.4": {
+    "config_id": "causal_3ae8b336b3",
+    "folder": "revision/phase_01_audit/cache/causal_3ae8b336b3",
+    "config": {
+     "preprocessing_mode": "causal",
+     "lead_s": 0.4,
+     "anchor": "sync_frame",
+     "stride": 3,
+     "fps": 25,
+     "version": 1,
+     "filter": "trailing least-squares polynomial",
+     "window": 9,
+     "poly": 2,
+     "velocity": "slope of the same fit",
+     "offsets": [
+      -36,
+      -33,
+      -30,
+      -27,
+      -24,
+      -21,
+      -18,
+      -15,
+      -12,
+      -9,
+      -6,
+      -3,
+      0
+     ],
+     "lineup_at": "cutoff",
+     "side_from": "frames <= cutoff",
+     "config_id": "causal_3ae8b336b3"
+    },
+    "files_sha256": {
+     "J03WMX.npz": "e84fc0ad668bc2236f83da949bdbc177b801eabb4339bfb118f6043fbac83932",
+     "J03WN1.npz": "4c02224409d537b3d2c22116853759e0de17f9b25e2dc454414ca1a214ccc9d6",
+     "J03WOH.npz": "9ed43a475b10f8911326be582c2c3b8da649ad85f00decd2ae0da1abbc5e0c58",
+     "J03WOY.npz": "90294194cfa8a807e8bb2c806e7902b3ea3241d74f7bf3d217854cfd9ce34ccf",
+     "J03WPY.npz": "24bea5c2e3e669dae3809db5929d305adee5f2bd1c13ca4e999b9f0b937fb3d0",
+     "J03WQQ.npz": "83223c7d6ff81304136d5ba1f35885945df6327e7d3caffc42e4583f15a10958",
+     "J03WR9.npz": "c3dadc86f0a4bd3e4fbebd99d6967b99adbc41c55809edd2862e20501a76f743"
+    }
+   },
+   "0.8": {
+    "config_id": "causal_e57401d1ad",
+    "folder": "revision/phase_01_audit/cache/causal_e57401d1ad",
+    "config": {
+     "preprocessing_mode": "causal",
+     "lead_s": 0.8,
+     "anchor": "sync_frame",
+     "stride": 3,
+     "fps": 25,
+     "version": 1,
+     "filter": "trailing least-squares polynomial",
+     "window": 9,
+     "poly": 2,
+     "velocity": "slope of the same fit",
+     "offsets": [
+      -36,
+      -33,
+      -30,
+      -27,
+      -24,
+      -21,
+      -18,
+      -15,
+      -12,
+      -9,
+      -6,
+      -3,
+      0
+     ],
+     "lineup_at": "cutoff",
+     "side_from": "frames <= cutoff",
+     "config_id": "causal_e57401d1ad"
+    },
+    "files_sha256": {
+     "J03WMX.npz": "b002bc1b18545c756fb2ba58b6d331f3523b5168fdfead8daf890ff96c761bd2",
+     "J03WN1.npz": "de8b3976f8e529e6edea119509f8ec6f783fc41107c44115202fe701e5a143ae",
+     "J03WOH.npz": "6b823e989771af8123a0f3c209865ac23f59b51db7797e6e9cf3690df859015a",
+     "J03WOY.npz": "7e8b8efab15f0737665a9cbdc8d77fc8179855745a0d018f73f6de766ab099bc",
+     "J03WPY.npz": "f9a6f5d00a8a535bed0bfb7e7dc065c13b2c2334043560189f3bcdcfb5a7c94d",
+     "J03WQQ.npz": "dbc816b5128bd3a1a13359c90626ee833526966fce34869170225050e2499092",
+     "J03WR9.npz": "deef78f34fbe6fab6cb42e2a837c1c87dee646c44451052b78bfc13134164849"
+    }
+   },
+   "1.2": {
+    "config_id": "causal_e3eb085dc2",
+    "folder": "revision/phase_01_audit/cache/causal_e3eb085dc2",
+    "config": {
+     "preprocessing_mode": "causal",
+     "lead_s": 1.2,
+     "anchor": "sync_frame",
+     "stride": 3,
+     "fps": 25,
+     "version": 1,
+     "filter": "trailing least-squares polynomial",
+     "window": 9,
+     "poly": 2,
+     "velocity": "slope of the same fit",
+     "offsets": [
+      -36,
+      -33,
+      -30,
+      -27,
+      -24,
+      -21,
+      -18,
+      -15,
+      -12,
+      -9,
+      -6,
+      -3,
+      0
+     ],
+     "lineup_at": "cutoff",
+     "side_from": "frames <= cutoff",
+     "config_id": "causal_e3eb085dc2"
+    },
+    "files_sha256": {
+     "J03WMX.npz": "158523c642d51659111a88e0c0d062a7871bd9bc62591b17bf354b78fadc02e4",
+     "J03WN1.npz": "749817ff4cd90b188a9496a71d9e0fb084bc5ab9a30102a0c32df64ce4635b63",
+     "J03WOH.npz": "a1553de4a3f0a6210847288dfd5318f9847bedc3e3562130ffa2be24242fb934",
+     "J03WOY.npz": "ad58979c4b49d7b74349b16aa8d6ffdfbf19692a49ddbb0bcf82f883dd23245a",
+     "J03WPY.npz": "8804266e70e7bf3d41e2f9d7bed1eab81a24bae15b877025c1af50e3f1dcd050",
+     "J03WQQ.npz": "456b775643fc32a4f55f50b18691a329852476eb7659ec3ed1a2d5eed41c91ad",
+     "J03WR9.npz": "8fc0f3c8a50cd4c60ad3e28053cd955c40fe45bbc57a28e3992313d3060b14c7"
+    }
+   }
+  },
+  "sensitivity": [
+   "causal7",
+   "causal13",
+   "cutoff_aware",
+   "raw_backward"
+  ],
+  "forbidden": "the original mode (filtfilt over the half); it uses future frames",
+  "check": "Phase 2 rebuilt every pass at the five offsets and found differences of exactly 0 from these tensors"
+ },
+ "candidate_offsets_s": [
+  0.0,
+  0.2,
+  0.4,
+  0.8,
+  1.2
+ ],
+ "no_qualifying_offset": {
+  "outer_folds": 7,
+  "inner_folds": 42,
+  "meaning": "no fold has an independently selected single offset; train and report every candidate offset",
+  "fallback": "none; 0.4 s only as the published reference"
+ },
+ "outer_folds": [
+  {
+   "fold": 1,
+   "test_match": "J03WPY",
+   "early_stopping_match": "J03WOH",
+   "training_matches": [
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "independently_selected_offset": null,
+   "selection_result": "NO QUALIFYING OFFSET",
+   "lead_times_to_report_s": [
+    0.0,
+    0.2,
+    0.4,
+    0.8,
+    1.2
+   ],
+   "published_reference_offset_s": 0.4,
+   "secondary_tolerance_selections": {
+    "1 points": "NO QUALIFYING OFFSET",
+    "2 points": "NO QUALIFYING OFFSET",
+    "3 points": "NO QUALIFYING OFFSET",
+    "5 points": "0.20"
+   },
+   "passes": {
+    "training": 3064,
+    "early_stopping": 503,
+    "test": 659
+   },
+   "pretraining_matches": [
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "standardisation_fitted_on": [
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "sample_filter": "eligible_all_primary in configurations/phase_03_eligible_passes.csv",
+   "fitted_weights": null
+  },
+  {
+   "fold": 2,
+   "test_match": "J03WOH",
+   "early_stopping_match": "J03WQQ",
+   "training_matches": [
+    "J03WPY",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "independently_selected_offset": null,
+   "selection_result": "NO QUALIFYING OFFSET",
+   "lead_times_to_report_s": [
+    0.0,
+    0.2,
+    0.4,
+    0.8,
+    1.2
+   ],
+   "published_reference_offset_s": 0.4,
+   "secondary_tolerance_selections": {
+    "1 points": "NO QUALIFYING OFFSET",
+    "2 points": "NO QUALIFYING OFFSET",
+    "3 points": "1.20",
+    "5 points": "0.20"
+   },
+   "passes": {
+    "training": 3054,
+    "early_stopping": 669,
+    "test": 503
+   },
+   "pretraining_matches": [
+    "J03WPY",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "standardisation_fitted_on": [
+    "J03WPY",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "sample_filter": "eligible_all_primary in configurations/phase_03_eligible_passes.csv",
+   "fitted_weights": null
+  },
+  {
+   "fold": 3,
+   "test_match": "J03WQQ",
+   "early_stopping_match": "J03WOY",
+   "training_matches": [
+    "J03WPY",
+    "J03WOH",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "independently_selected_offset": null,
+   "selection_result": "NO QUALIFYING OFFSET",
+   "lead_times_to_report_s": [
+    0.0,
+    0.2,
+    0.4,
+    0.8,
+    1.2
+   ],
+   "published_reference_offset_s": 0.4,
+   "secondary_tolerance_selections": {
+    "1 points": "NO QUALIFYING OFFSET",
+    "2 points": "NO QUALIFYING OFFSET",
+    "3 points": "1.20",
+    "5 points": "0.20"
+   },
+   "passes": {
+    "training": 2991,
+    "early_stopping": 566,
+    "test": 669
+   },
+   "pretraining_matches": [
+    "J03WPY",
+    "J03WOH",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "standardisation_fitted_on": [
+    "J03WPY",
+    "J03WOH",
+    "J03WR9",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "sample_filter": "eligible_all_primary in configurations/phase_03_eligible_passes.csv",
+   "fitted_weights": null
+  },
+  {
+   "fold": 4,
+   "test_match": "J03WOY",
+   "early_stopping_match": "J03WR9",
+   "training_matches": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "independently_selected_offset": null,
+   "selection_result": "NO QUALIFYING OFFSET",
+   "lead_times_to_report_s": [
+    0.0,
+    0.2,
+    0.4,
+    0.8,
+    1.2
+   ],
+   "published_reference_offset_s": 0.4,
+   "secondary_tolerance_selections": {
+    "1 points": "NO QUALIFYING OFFSET",
+    "2 points": "1.20",
+    "3 points": "1.20",
+    "5 points": "0.20"
+   },
+   "passes": {
+    "training": 3006,
+    "early_stopping": 654,
+    "test": 566
+   },
+   "pretraining_matches": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "standardisation_fitted_on": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WMX",
+    "J03WN1"
+   ],
+   "sample_filter": "eligible_all_primary in configurations/phase_03_eligible_passes.csv",
+   "fitted_weights": null
+  },
+  {
+   "fold": 5,
+   "test_match": "J03WR9",
+   "early_stopping_match": "J03WMX",
+   "training_matches": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WN1"
+   ],
+   "independently_selected_offset": null,
+   "selection_result": "NO QUALIFYING OFFSET",
+   "lead_times_to_report_s": [
+    0.0,
+    0.2,
+    0.4,
+    0.8,
+    1.2
+   ],
+   "published_reference_offset_s": 0.4,
+   "secondary_tolerance_selections": {
+    "1 points": "NO QUALIFYING OFFSET",
+    "2 points": "NO QUALIFYING OFFSET",
+    "3 points": "1.20",
+    "5 points": "0.80"
+   },
+   "passes": {
+    "training": 2851,
+    "early_stopping": 721,
+    "test": 654
+   },
+   "pretraining_matches": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WN1"
+   ],
+   "standardisation_fitted_on": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WN1"
+   ],
+   "sample_filter": "eligible_all_primary in configurations/phase_03_eligible_passes.csv",
+   "fitted_weights": null
+  },
+  {
+   "fold": 6,
+   "test_match": "J03WMX",
+   "early_stopping_match": "J03WN1",
+   "training_matches": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9"
+   ],
+   "independently_selected_offset": null,
+   "selection_result": "NO QUALIFYING OFFSET",
+   "lead_times_to_report_s": [
+    0.0,
+    0.2,
+    0.4,
+    0.8,
+    1.2
+   ],
+   "published_reference_offset_s": 0.4,
+   "secondary_tolerance_selections": {
+    "1 points": "NO QUALIFYING OFFSET",
+    "2 points": "NO QUALIFYING OFFSET",
+    "3 points": "1.20",
+    "5 points": "0.80"
+   },
+   "passes": {
+    "training": 3051,
+    "early_stopping": 454,
+    "test": 721
+   },
+   "pretraining_matches": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9"
+   ],
+   "standardisation_fitted_on": [
+    "J03WPY",
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9"
+   ],
+   "sample_filter": "eligible_all_primary in configurations/phase_03_eligible_passes.csv",
+   "fitted_weights": null
+  },
+  {
+   "fold": 7,
+   "test_match": "J03WN1",
+   "early_stopping_match": "J03WPY",
+   "training_matches": [
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX"
+   ],
+   "independently_selected_offset": null,
+   "selection_result": "NO QUALIFYING OFFSET",
+   "lead_times_to_report_s": [
+    0.0,
+    0.2,
+    0.4,
+    0.8,
+    1.2
+   ],
+   "published_reference_offset_s": 0.4,
+   "secondary_tolerance_selections": {
+    "1 points": "NO QUALIFYING OFFSET",
+    "2 points": "NO QUALIFYING OFFSET",
+    "3 points": "NO QUALIFYING OFFSET",
+    "5 points": "0.80"
+   },
+   "passes": {
+    "training": 3113,
+    "early_stopping": 659,
+    "test": 454
+   },
+   "pretraining_matches": [
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX"
+   ],
+   "standardisation_fitted_on": [
+    "J03WOH",
+    "J03WQQ",
+    "J03WOY",
+    "J03WR9",
+    "J03WMX"
+   ],
+   "sample_filter": "eligible_all_primary in configurations/phase_03_eligible_passes.csv",
+   "fitted_weights": null
+  }
+ ],
+ "inner_folds_file": "inner_fold_definitions.json",
+ "early_stopping_rule": "the match that follows the test match in the fixed match order; fixed here before any training",
+ "eligible_passes": {
+  "file": "configurations/phase_03_eligible_passes.csv",
+  "sha256": "695aacd3ee9fc6018f12bca240e97ac3f2033b16e562080d15bb34fa16ec7e1a",
+  "counts": {
+   "0.0s": 4230,
+   "0.2s": 4230,
+   "0.4s": 4229,
+   "0.8s": 4228,
+   "1.2s": 4226,
+   "all_primary": 4226
+  },
+  "main_population": "eligible_all_primary, the same passes at every offset"
+ },
+ "exclusions": [
+  "completed open-play pass (Play_Pass, Play_Cross); one XML event; window inside the half; 9 or 10 team-mates and 10 or 11 opponents (config.py); receiver on the pitch at the cutoff; no missing value in the window",
+  "no imputation; a window with a missing value is not eligible; counts reported",
+  "All events are kept in the primary population. Sensitivity 1 removes the 16 passes that share passer and emitted frame with another pass. Sensitivity 2 removes every pass that shares its emitted frame with any other pass (108)."
+ ],
+ "sensitivity_populations": {
+  "without_same_passer_collisions": 4210,
+  "without_any_shared_frame": 4118
+ },
+ "standardisation": "mean and standard deviation from the training matches of the fold only, on the corrected inputs of the same offset; the same values for pretraining, fine-tuning, early stopping and test; saved per fold",
+ "pretraining": "again on corrected inputs, training matches of the fold only; the old encoder must not be used",
+ "model": {
+  "architecture": "unchanged",
+  "parameters": 35909,
+  "settings": {
+   "LR": 0.001,
+   "EPOCHS": 60,
+   "PATIENCE": 8,
+   "MODEL_SELECTION_METRIC": "val_top1",
+   "AUGMENT_MIRROR": true,
+   "TTA_MIRROR": true,
+   "USE_PRETRAIN": true,
+   "PRETRAIN_WINDOWS": 20000,
+   "PRETRAIN_EPOCHS": 8
+  },
+  "batch_size": 256
+ },
+ "required_runs": [
+  "main model at each of the five offsets",
+  "main model without ball features (retrained)",
+  "main model without velocity features, all objects (retrained)",
+  "main model without ball velocity only (retrained)",
+  "cross-offset evaluation",
+  "gradient boosting at each offset"
+ ],
+ "required_baselines": [
+  "nearest team-mate",
+  "ball direction",
+  "passer direction",
+  "most advanced",
+  "random",
+  "gradient boosting"
+ ],
+ "recommended_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "seed_note": "ten seeds for the main and ablation models; the seeds are averaged within a match before any statistics",
+ "evaluation": {
+  "primary_metric": "top-1 accuracy per held-out match, then the unweighted mean of seven matches",
+  "uncertainty": "paired bootstrap over matches and exact sign-flip test, as in the Phase 2 protocol",
+  "comparisons": "Holm within families fixed before training",
+  "report": "all five offsets and all seven matches, also the unfavourable ones"
+ },
+ "checksums": {
+  "pass_table": "2da7a04924800056f4d712ae4b810d5be6d9f0b695cb1cfcf6a0822e1ccaab7e",
+  "selections": "bff78f44f3e784462055af632e6c0d080ec5fe6a9ccff61feff33bb099c8e55d",
+  "event_and_information_xml": {
+   "DFL_02_01_matchinformation_DFL-COM-000001_DFL-MAT-J03WMX.xml": "a884728647a564cf8b20e5223a1d04a5da6f6725e1e506c8651505327c197ba9",
+   "DFL_02_01_matchinformation_DFL-COM-000001_DFL-MAT-J03WN1.xml": "5490286436c86e6f80a538d2b1b379d0efd016e0defcaf594bc59d9ef5079f4c",
+   "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WOH.xml": "f23b3ee13b988b1ff9a0bce438c416dac47e71355bbc7ee1dab21aaf3e33c18c",
+   "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WOY.xml": "4c497fac683eee8292901c18ca02c0be1d9609d0b9d4bd8aa092c61f9e0b19e9",
+   "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WPY.xml": "566dd5e4c86e124ab90fcdba51100881f0436e22afa71832945a451a2d95a420",
+   "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WQQ.xml": "e976aa0c5dba862cfa898ea57ec226efce9d1bc04b23b8d775908db86aa6fa41",
+   "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WR9.xml": "429b584e89df3e3e8b81f4bd0d004b38bd0b4298bb390b8fb43efccb60963e01",
+   "DFL_03_02_events_raw_DFL-COM-000001_DFL-MAT-J03WMX.xml": "6f9741ea62e9dee35b604942e1dad2ac0a4dc3fce14ef2f3858aa12b74dafe00",
+   "DFL_03_02_events_raw_DFL-COM-000001_DFL-MAT-J03WN1.xml": "d7fa1d4445e3215eb79ec62fabefa4779b4974e496195c2fdc25624c375a9b9b",
+   "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WOH.xml": "abc27e3268e6126fb3e6e90bff5cca8d4586a5e0cefe9bd59bf32871e89d8544",
+   "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WOY.xml": "dbb014df1b80d5c99b7fb806a278432c445a5fdd99f59d379d601f20eaf7e142",
+   "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WPY.xml": "e440a3adf9a38d3e4ce4289343a59a3b5f76018a78e97c765114f7817591fb3c",
+   "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WQQ.xml": "b79ccc1ee3de5ba662546a9a21304784642d00a791ccc1175550eaa463ea0074",
+   "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WR9.xml": "31735a2d7b9008c44cae9b6ac43ab38ddeaa435d0416265ec0ebfebf53b3c982"
+  },
+  "tracking_xml_bytes": {
+   "DFL_04_03_positions_raw_observed_DFL-COM-000001_DFL-MAT-J03WMX.xml": 418524833,
+   "DFL_04_03_positions_raw_observed_DFL-COM-000001_DFL-MAT-J03WN1.xml": 391722803,
+   "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WOH.xml": 348945715,
+   "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WOY.xml": 362567859,
+   "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WPY.xml": 371688499,
+   "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WQQ.xml": 356219423,
+   "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WR9.xml": 372934140
+  },
+  "original_files": "../phase_01_audit/logs/original_checksums_before.txt"
+ },
+ "limitations": [
+  "All seven matches were examined before, in the original research and in Phase 1. Results are retrospective.",
+  "Seven matches only; five are home games of the same club.",
+  "No annotated ball-contact times. Offsets are relative to the emitted synchronised frame.",
+  "Both synchronisers read frames after the frame they emit. The causal filter does not change that.",
+  "No qualifying offset exists in the primary grid. An excess above zero is not proof of leakage, and an excess of zero is not proof of its absence.",
+  "The passes have two different receivers for the same input in six pairs (12 passes).",
+  "The Phase 1 filter was chosen on four of the matches with signal criteria only; repeating the choice in each fold gave the same filter.",
+  "The standardisation of the original pretraining differs from that of fine-tuning (Phase 1, issue P1-15)."
+ ]
+}

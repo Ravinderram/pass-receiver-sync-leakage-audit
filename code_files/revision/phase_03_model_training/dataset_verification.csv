@@ -1,0 +1,123 @@
+﻿check,result,detail
+Phase 3 protocol checksum,pass,09f7989565ce014197abe461d11d9e711879c11c43368d0a20f0a0734d79299f
+Phase 2 manifest checksum,pass,d88190403764d2eb675cf6cff3862c68920d8aedb1a7f259b9b6e2832606970c
+eligible pass list checksum,pass,695aacd3ee9fc6018f12bca240e97ac3f2033b16e562080d15bb34fa16ec7e1a
+pass table checksum,pass,2da7a04924800056f4d712ae4b810d5be6d9f0b695cb1cfcf6a0822e1ccaab7e
+seven match ids,pass,J03WPY J03WOH J03WQQ J03WOY J03WR9 J03WMX J03WN1
+fold 1 isolation and equality with the manifest,pass,"test J03WPY, validation J03WOH"
+fold 2 isolation and equality with the manifest,pass,"test J03WOH, validation J03WQQ"
+fold 3 isolation and equality with the manifest,pass,"test J03WQQ, validation J03WOY"
+fold 4 isolation and equality with the manifest,pass,"test J03WOY, validation J03WR9"
+fold 5 isolation and equality with the manifest,pass,"test J03WR9, validation J03WMX"
+fold 6 isolation and equality with the manifest,pass,"test J03WMX, validation J03WN1"
+fold 7 isolation and equality with the manifest,pass,"test J03WN1, validation J03WPY"
+"tensor J03WPY at 0.0 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,659 passes
+rules J03WPY at 0.0 s equal Phase 2 for every pass,pass,
+"tensor J03WOH at 0.0 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,503 passes
+rules J03WOH at 0.0 s equal Phase 2 for every pass,pass,
+"tensor J03WQQ at 0.0 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,669 passes
+rules J03WQQ at 0.0 s equal Phase 2 for every pass,pass,
+"tensor J03WOY at 0.0 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,566 passes
+rules J03WOY at 0.0 s equal Phase 2 for every pass,pass,
+"tensor J03WR9 at 0.0 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,654 passes
+rules J03WR9 at 0.0 s equal Phase 2 for every pass,pass,
+"tensor J03WMX at 0.0 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,721 passes
+rules J03WMX at 0.0 s equal Phase 2 for every pass,pass,
+"tensor J03WN1 at 0.0 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,454 passes
+rules J03WN1 at 0.0 s equal Phase 2 for every pass,pass,
+"4,226 passes at 0.0 s",pass,4226
+"tensor J03WPY at 0.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,659 passes
+rules J03WPY at 0.2 s equal Phase 2 for every pass,pass,
+same passes in J03WPY at 0.2 s,pass,
+"tensor J03WOH at 0.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,503 passes
+rules J03WOH at 0.2 s equal Phase 2 for every pass,pass,
+same passes in J03WOH at 0.2 s,pass,
+"tensor J03WQQ at 0.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,669 passes
+rules J03WQQ at 0.2 s equal Phase 2 for every pass,pass,
+same passes in J03WQQ at 0.2 s,pass,
+"tensor J03WOY at 0.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,566 passes
+rules J03WOY at 0.2 s equal Phase 2 for every pass,pass,
+same passes in J03WOY at 0.2 s,pass,
+"tensor J03WR9 at 0.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,654 passes
+rules J03WR9 at 0.2 s equal Phase 2 for every pass,pass,
+same passes in J03WR9 at 0.2 s,pass,
+"tensor J03WMX at 0.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,721 passes
+rules J03WMX at 0.2 s equal Phase 2 for every pass,pass,
+same passes in J03WMX at 0.2 s,pass,
+"tensor J03WN1 at 0.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,454 passes
+rules J03WN1 at 0.2 s equal Phase 2 for every pass,pass,
+same passes in J03WN1 at 0.2 s,pass,
+"4,226 passes at 0.2 s",pass,4226
+"tensor J03WPY at 0.4 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,659 passes
+rules J03WPY at 0.4 s equal Phase 2 for every pass,pass,
+same passes in J03WPY at 0.4 s,pass,
+"tensor J03WOH at 0.4 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,503 passes
+rules J03WOH at 0.4 s equal Phase 2 for every pass,pass,
+same passes in J03WOH at 0.4 s,pass,
+"tensor J03WQQ at 0.4 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,669 passes
+rules J03WQQ at 0.4 s equal Phase 2 for every pass,pass,
+same passes in J03WQQ at 0.4 s,pass,
+"tensor J03WOY at 0.4 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,566 passes
+rules J03WOY at 0.4 s equal Phase 2 for every pass,pass,
+same passes in J03WOY at 0.4 s,pass,
+"tensor J03WR9 at 0.4 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,654 passes
+rules J03WR9 at 0.4 s equal Phase 2 for every pass,pass,
+same passes in J03WR9 at 0.4 s,pass,
+"tensor J03WMX at 0.4 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,721 passes
+rules J03WMX at 0.4 s equal Phase 2 for every pass,pass,
+same passes in J03WMX at 0.4 s,pass,
+"tensor J03WN1 at 0.4 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,454 passes
+rules J03WN1 at 0.4 s equal Phase 2 for every pass,pass,
+same passes in J03WN1 at 0.4 s,pass,
+"4,226 passes at 0.4 s",pass,4226
+"tensor J03WPY at 0.8 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,659 passes
+rules J03WPY at 0.8 s equal Phase 2 for every pass,pass,
+same passes in J03WPY at 0.8 s,pass,
+"tensor J03WOH at 0.8 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,503 passes
+rules J03WOH at 0.8 s equal Phase 2 for every pass,pass,
+same passes in J03WOH at 0.8 s,pass,
+"tensor J03WQQ at 0.8 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,669 passes
+rules J03WQQ at 0.8 s equal Phase 2 for every pass,pass,
+same passes in J03WQQ at 0.8 s,pass,
+"tensor J03WOY at 0.8 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,566 passes
+rules J03WOY at 0.8 s equal Phase 2 for every pass,pass,
+same passes in J03WOY at 0.8 s,pass,
+"tensor J03WR9 at 0.8 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,654 passes
+rules J03WR9 at 0.8 s equal Phase 2 for every pass,pass,
+same passes in J03WR9 at 0.8 s,pass,
+"tensor J03WMX at 0.8 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,721 passes
+rules J03WMX at 0.8 s equal Phase 2 for every pass,pass,
+same passes in J03WMX at 0.8 s,pass,
+"tensor J03WN1 at 0.8 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,454 passes
+rules J03WN1 at 0.8 s equal Phase 2 for every pass,pass,
+same passes in J03WN1 at 0.8 s,pass,
+"4,226 passes at 0.8 s",pass,4226
+"tensor J03WPY at 1.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,659 passes
+rules J03WPY at 1.2 s equal Phase 2 for every pass,pass,
+same passes in J03WPY at 1.2 s,pass,
+"tensor J03WOH at 1.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,503 passes
+rules J03WOH at 1.2 s equal Phase 2 for every pass,pass,
+same passes in J03WOH at 1.2 s,pass,
+"tensor J03WQQ at 1.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,669 passes
+rules J03WQQ at 1.2 s equal Phase 2 for every pass,pass,
+same passes in J03WQQ at 1.2 s,pass,
+"tensor J03WOY at 1.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,566 passes
+rules J03WOY at 1.2 s equal Phase 2 for every pass,pass,
+same passes in J03WOY at 1.2 s,pass,
+"tensor J03WR9 at 1.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,654 passes
+rules J03WR9 at 1.2 s equal Phase 2 for every pass,pass,
+same passes in J03WR9 at 1.2 s,pass,
+"tensor J03WMX at 1.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,721 passes
+rules J03WMX at 1.2 s equal Phase 2 for every pass,pass,
+same passes in J03WMX at 1.2 s,pass,
+"tensor J03WN1 at 1.2 s: checksum, shape, finite, one passer, receiver among the candidates, passer not a candidate, empty slots are zero, opponents and ball marked",pass,454 passes
+rules J03WN1 at 1.2 s equal Phase 2 for every pass,pass,
+same passes in J03WN1 at 1.2 s,pass,
+"4,226 passes at 1.2 s",pass,4226
+macro accuracy at 0.0 s equals Phase 2,pass,"ball direction 40.6, nearest 28.4"
+macro accuracy at 0.2 s equals Phase 2,pass,"ball direction 32.0, nearest 27.5"
+macro accuracy at 0.4 s equals Phase 2,pass,"ball direction 31.2, nearest 26.4"
+macro accuracy at 0.8 s equals Phase 2,pass,"ball direction 28.8, nearest 24.9"
+macro accuracy at 1.2 s equals Phase 2,pass,"ball direction 26.3, nearest 23.5"
+window steps end at the cutoff,pass,"{""preprocessing_mode"": ""causal"", ""lead_s"": 0.4, ""anchor"": ""sync_frame"", ""stride"": 3, ""fps"": 25, ""version"": 1, ""filter"": ""trailing least-squares polynomial"", ""window"": 9, ""poly"": 2, ""velocity"": ""slope of the same fit"", ""offsets"": [-36, -33, -30, -27, -24, -21, -18, -15, -12, -9, -6, -3, 0], ""lineup_a"
+414 original files unchanged,pass,

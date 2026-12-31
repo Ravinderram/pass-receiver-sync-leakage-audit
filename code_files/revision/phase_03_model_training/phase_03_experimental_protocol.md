@@ -1,0 +1,136 @@
+# Phase 3 protocol
+
+Readable copy of `phase_03_experimental_protocol.json`, SHA-256 `09f7989565ce014197abe461d11d9e711879c11c43368d0a20f0a0734d79299f`.
+
+- **title:** Phase 3 protocol: corrected model training and baseline evaluation
+- **manuscript:** Access-2026-57296
+- **version:** 1.0
+- **frozen at:** 2026-12-29T19:38:41+01:00
+- **manifest:** 
+  - **file:** ../phase_02_offset_validation/phase_03_training_manifest.json
+  - **sha256:** d88190403764d2eb675cf6cff3862c68920d8aedb1a7f259b9b6e2832606970c
+- **status of the data:** All seven matches were examined before, in the original research, Phase 1 and Phase 2. This is an internal, retrospective evaluation, not an external test.
+- **known before freezing:** Phase 2 accuracies of the parameter-free rules; Phase 1 accuracies of the old models on corrected inputs (J03WMX and J03WN1). No model trained on corrected inputs had been evaluated.
+- **offsets s:** 
+  - 0.0
+  - 0.2
+  - 0.4
+  - 0.8
+  - 1.2
+- **offsets frames:** 
+  - 0
+  - 5
+  - 10
+  - 20
+  - 30
+- **seeds:** 
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+- **folds:** 
+  - {'fold': 1, 'test_match': 'J03WPY', 'early_stopping_match': 'J03WOH', 'training_matches': ['J03WQQ', 'J03WOY', 'J03WR9', 'J03WMX', 'J03WN1']}
+  - {'fold': 2, 'test_match': 'J03WOH', 'early_stopping_match': 'J03WQQ', 'training_matches': ['J03WPY', 'J03WOY', 'J03WR9', 'J03WMX', 'J03WN1']}
+  - {'fold': 3, 'test_match': 'J03WQQ', 'early_stopping_match': 'J03WOY', 'training_matches': ['J03WPY', 'J03WOH', 'J03WR9', 'J03WMX', 'J03WN1']}
+  - {'fold': 4, 'test_match': 'J03WOY', 'early_stopping_match': 'J03WR9', 'training_matches': ['J03WPY', 'J03WOH', 'J03WQQ', 'J03WMX', 'J03WN1']}
+  - {'fold': 5, 'test_match': 'J03WR9', 'early_stopping_match': 'J03WMX', 'training_matches': ['J03WPY', 'J03WOH', 'J03WQQ', 'J03WOY', 'J03WN1']}
+  - {'fold': 6, 'test_match': 'J03WMX', 'early_stopping_match': 'J03WN1', 'training_matches': ['J03WPY', 'J03WOH', 'J03WQQ', 'J03WOY', 'J03WR9']}
+  - {'fold': 7, 'test_match': 'J03WN1', 'early_stopping_match': 'J03WPY', 'training_matches': ['J03WOH', 'J03WQQ', 'J03WOY', 'J03WR9', 'J03WMX']}
+- **population:** eligible_all_primary: the same 4,226 passes at every offset. Repeated and ambiguous events are kept, as in Phase 2.
+- **preprocessing:** causal: trailing quadratic fit over 9 frames; tensors 13 x 23 x 11 from Phase 1, checked by checksum; window ends exactly at the cutoff
+- **standardisation:** mean and standard deviation of x, y, vx, vy, separately for players and ball (original function), fitted on the five training matches at the offset of the run. The same numbers are used for pretraining, training, validation and test.
+- **model:** 
+  - **source:** step8_model.PassReceiverNet, unchanged
+  - **parameters:** 35909
+- **training:** 
+  - **optimiser:** Adam
+  - **learning rate:** 0.001
+  - **batch size:** 256
+  - **max epochs:** 60
+  - **patience:** 8
+  - **loss:** cross-entropy over the present team-mates
+  - **selection:** best validation top-1, first epoch wins ties
+  - **augmentation:** mirror copy of every training pass
+  - **test time:** logits averaged over the pass and its mirror image (original setting, also used for validation)
+  - **precision:** 32-bit floating point; no mixed precision
+  - **scheduler:** none
+  - **hyperparameter search:** none
+- **pretraining:** 
+  - **task:** predict the displacement of every object 1.0 s after the end of the window (original task); no receiver labels
+  - **inputs:** random in-play windows of the five training matches, corrected filter, the same 13-step window
+  - **target:** difference of filtered positions 25 frames later; used only as a target
+  - **windows requested:** 20000
+  - **epochs:** 8
+  - **batch size:** 512
+  - **learning rate:** 0.001
+  - **window sampling seed:** 0
+  - **encoders:** one encoder per fold, offset and seed (350), because the standardisation depends on fold and offset
+  - **difference from original:** The original project used one encoder with seed 0 for all model seeds. The saved encoder file also contains the untrained scoring head, so all original seeds started from identical weights and differed only in the order of the batches. Here the pretraining seed equals the model seed, so a seed changes the start weights, the pretraining and the batch order. The seed spread is therefore more honest and may be larger.
+- **baselines:** 
+  - **rules:** random (expected value), most advanced, nearest team-mate, ball direction, passer direction: Phase 2 functions applied to the Phase 3 tensors
+  - **gradient boosting:** step7_baselines.candidate_features and HistGradientBoostingClassifier(max_iter=300, learning_rate=0.08), unchanged, trained on the same five matches as the model (the original used the validation match as well). It uses no ball features. With more than 10,000 candidate rows it stops early on a random 10% of the TRAINING rows, so it depends on its seed: ten seeds, reported like the model.
+- **metrics:** 
+  - **primary:** top-1 accuracy: mean over the ten seeds inside each held-out match, then the unweighted mean of the seven matches
+  - **secondary:** 
+    - top-2
+    - top-3
+    - top-5
+    - MRR
+    - mean and median rank
+    - cross-entropy
+    - Brier score (sum over candidates, 0 to 2)
+    - ECE, 10 equal-width bins, top-1 probability
+  - **descriptive:** 
+    - candidate ROC-AUC
+    - candidate average precision
+    - pass-weighted accuracy
+    - seed ensemble (mean probability), reported separately
+- **statistics:** 
+  - **unit:** match; seeds are averaged first
+  - **bootstrap:** 10,000 resamples of the seven matches, paired, percentile 95%
+  - **test:** exact two-sided sign-flip over 128 patterns
+  - **smallest p:** 0.015625
+  - **correction:** Holm inside each family
+  - **families:** 
+    - **primary A:** model minus gradient boosting, top-1, five offsets
+    - **primary B:** model minus ball direction, top-1, five offsets
+    - **secondary C:** model minus nearest team-mate and minus passer direction, five offsets each
+    - **secondary D:** model top-1: 0.2 - 0.0, 0.4 - 0.2, 0.8 - 0.4, 1.2 - 0.8 s
+    - **secondary E:** cross-offset, model trained at 0.0 s and tested at 0.4 s: minus the same model at 0.0 s; minus the model trained at 0.4 s
+  - **exploratory:** everything else, without correction
+- **cross offset:** every frozen model at all five offsets on the same passes, with its own standardisation; no new selection
+- **original split:** 
+  - **training:** 
+    - J03WPY
+    - J03WOH
+    - J03WQQ
+    - J03WOY
+  - **validation:** J03WR9
+  - **test:** 
+    - J03WMX
+    - J03WN1
+  - **offsets s:** 
+    - 0.0
+    - 0.4
+  - **seeds:** 
+    - 0
+    - 1
+    - 2
+  - **population:** all eligible passes at the offset, as in the original
+  - **encoder:** one encoder per offset with seed 0 for all three seeds, as in the original
+  - **gradient boosting:** trained on the five non-test matches with seed 0, as in the original
+  - **remaining differences:** 
+    - causal filter instead of the two-way filter
+    - window ends at the cutoff instead of one frame earlier
+    - line-up and side read at the cutoff
+    - pretraining uses the standardisation of the fine-tuning step
+    - pretraining windows are drawn again
+- **failures:** a failed run is repeated at most twice from its last checkpoint; every failure is logged and reported; no seed is dropped
+- **test access:** held-out matches are read only by the evaluation scripts, after the checkpoint is frozen with a checksum
+- **amendments:** numbered files; this file is never edited

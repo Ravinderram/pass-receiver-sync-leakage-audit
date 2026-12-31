@@ -1,0 +1,33 @@
+﻿area,check,passed,value,expected,tolerance
+checksums,Phase 3 protocol,True,,,
+checksums,Phase 2 training manifest,True,,,
+checksums,Phase 4 manifest is the one in the protocol,True,,,
+dataset,35 tensor files have the checksum of the manifest,True,35,35,
+dataset,common passes,True,4226,4226,
+dataset,same passes at all offsets,True,,,
+checkpoints,350 models have the checksum listed in the Phase 4 manifest,True,350,350,
+checkpoints,all configurations match,True,,,
+encoders,"350 encoders intact, each used by its own model",True,,,
+encoders,encoders read training matches only,True,,,
+folds,"seven folds, every match held out once, five training matches, no overlap",True,,,
+folds,protocol folds equal the Phase 4 protocol,True,,,
+seeds,ten seeds for every fold and offset,True,,,
+standardisation,35 sets computed again from the training matches equal the stored ones,True,,,
+window,"13 steps from -36 to 0 frames, causal filter",True,,,
+window,"tensors rebuilt from the raw data are bit-identical (0.0 and 0.4 s, all matches)",True,14,14,
+predictions,rows,True,211300,211300,
+predictions,no pass missing or double,True,,,
+window,cutoff frame = emitted frame - 25 x offset,True,,,
+metrics,top1 from the saved probabilities,True,1.1e-16,0,1e-6
+metrics,top1 by offset,True,0.6935 0.6638 0.6381 0.5508 0.4952,0.6935 0.6638 0.6381 0.5508 0.4952,
+metrics,top3 from the saved probabilities,True,2.2e-16,0,1e-6
+metrics,top3 by offset,True,0.9263 0.9116 0.8981 0.8550 0.8200,0.9263 0.9116 0.8981 0.8550 0.8200,
+metrics,mrr from the saved probabilities,True,2.2e-16,0,1e-6
+metrics,mrr by offset,True,0.8136 0.7937 0.7761 0.7147 0.6740,0.8136 0.7937 0.7761 0.7147 0.6740,
+metrics,nll from the saved probabilities,True,1.7e-10,0,1e-6
+metrics,nll by offset,True,0.8963 0.9655 1.0353 1.2774 1.4327,0.8963 0.9655 1.0353 1.2774 1.4327,
+metrics,brier from the saved probabilities,True,1.2e-10,0,1e-6
+metrics,brier by offset,True,0.4242 0.4554 0.4863 0.5883 0.6501,0.4242 0.4554 0.4863 0.5883 0.6501,
+reproduction,35 checkpoints: largest probability difference,True,3.0e-08,0,1e-5
+reproduction,35 checkpoints: same predicted player for every pass,True,,,
+reproduction,three runs trained again with the Phase 4 code give identical encoders and models,True,3,3,

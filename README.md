@@ -1,308 +1,88 @@
-# What Synchronisation Costs a Pass-Receiver Model
+# Synchronisation and Leakage in Pass-Receiver Prediction: code, version 2.0.0
 
-A leakage audit of event–tracking synchronisation in soccer, on the seven-match
-public IDSSE dataset.
+Code, result tables and main predictions for the revised manuscript "Synchronisation and Leakage in Pass-Receiver Prediction: A Seven-Match Study".
 
-This repository contains the full analysis pipeline for the paper *What
-Synchronisation Costs a Pass-Receiver Model: A Leakage Audit on a Seven-Match
-Public Dataset*. One command regenerates every table and figure in the paper from
-the raw data.
+## Why there is a version 2
 
----
+Version 1.0.0 contains an error. Its low-pass filter ran forwards and backwards over a whole half, so the model inputs used tracking frames after the cutoff. Its results also came from a single split of the matches. **Do not use the numbers of version 1.0.0.**
 
-## What this is, and what it is not
+| | Version 1.0.0 | Version 2.0.0 |
+|---|---|---|
+| Velocity filter | two-sided, reads later frames | quadratic fit over the nine most recent frames |
+| Validation | one split, two test matches | seven leave-one-match-out folds |
+| Seeds | 3 | 10 |
+| Top-1 accuracy, window ends at the emitted frame | 83.1% | 69.3% |
+| Top-1 accuracy, window ends 0.4 s earlier | 65.6% | 63.8% |
+| Model without ball input | not trained | 63.2% and 60.9% |
+| Timing reference | estimated kick time | human reference times (ELASTIC) for three matches |
+| External data | none | three Metrica matches |
 
-Pass-receiver prediction is normally evaluated on event and tracking data joined
-by an automatic synchronisation algorithm, and that join is treated as settled
-preprocessing. This project asks what the remaining temporal placement costs a
-downstream model.
+An offset does not guarantee that a window is free of leakage. With our synchroniser, 7.6% of the windows at 0.4 s still end after the human reference time.
 
-**It is not a state-of-the-art receiver model.** The model here is deliberately
-small (35,909 parameters). It exists to be audited; a larger architecture would
-make the timing question harder to isolate, not easier. If you want a strong
-receiver model, look at the graph and message-passing work cited in the paper.
+## Archive and older files
 
-**It does not claim to have discovered synchronisation error.** That has been
-reported before, notably by Biermann et al. (2023). The contribution is the
-downstream consequence: what the emitted frame does to a model trained on it,
-and diagnostics for detecting that.
+Version 2.0.0 is archived on Zenodo: https://doi.org/10.5281/zenodo.25838892
 
-**It does not measure a true synchronisation offset.** The IDSSE release carries
-no annotated ball-contact timestamp, so every offset in this repository is
-defined relative to the frame the synchroniser emits. Nothing here is expressed
-as "before ball contact", and the code will not let you write it that way either.
+These files in this repository belong to version 1.0.0 and are kept only as a record. Their numbers are superseded: `Figures`, `results`, `report.html`, and in `code_files` the folder `Json_files`, `README.md`, `REAL_RUN_STATUS.md`, `UPDATE_NOTES.md`, `CHANGELOG.md` and `requirements.txt`. For version 2.0.0, install the `requirements.txt` in the top folder. The complete version 1.0.0 is under the tag `v1.0.0`.
 
----
-
-## Headline results
-
-All from run `a95b7a72bb`, seven matches, 4,229 usable open-play passes, three
-seeds.
-
-**A shortcut is available at the emitted frame.** A parameter-free rule that
-follows the ball's velocity direction identifies the receiver on 70.9% of passes
-at the frames DataBallPy emits, against a 27.6% nearest-teammate yardstick. The
-ball is already moving at a median 15.49 m/s there.
-
-**A model trained there depends on it.** Cross-offset evaluation, top-1 accuracy:
-
-| trained at | tested 0.0 s | tested 0.4 s | tested 1.2 s |
-|---|---|---|---|
-| 0.0 s | **0.831** | 0.441 | 0.391 |
-| 0.4 s (canonical) | 0.445 | **0.657** | 0.438 |
-
-The emitted-frame model loses 0.390 when moved 0.4 s earlier, falling below the
-model trained at that offset. Masking the ball at inference, with no retraining,
-costs it 0.356 top-1 against 0.142 for the canonical model.
-
-**The audited model.** Trained 0.4 s before the emitted frame: pooled top-1
-0.656 (SD 0.007 over seeds), against 0.458 for gradient boosting and 0.276 for
-nearest teammate. McNemar on identical passes gives exact p < 10⁻³⁰ against both.
-
-**Most interventions do not survive their own error bars.** At three seeds, no
-individual ablation intervention has a 95% interval excluding zero, and four of
-six change sign between runs. Self-supervised pretraining on ~10⁶ unlabelled
-frames comes out at −1.25 pp.
-
----
-
-## Requirements
-
-```bash
-pip install -r requirements.txt
-```
-
-Python 3.10+, PyTorch 2.x (CPU or CUDA), floodlight ≥1.2.0, numpy, pandas,
-scipy, scikit-learn, matplotlib, mplsoccer.
-
-`databallpy` is deliberately **not** in `requirements.txt`: it pins numpy
-incompatibly with floodlight. It is needed only by `step20_databallpy.py`.
-Install it in a separate environment, run that one script there, and copy
-`work/databallpy_comparison.csv` back.
-
----
-
-## Getting the data
-
-The dataset is Bassek et al. (2025), *An integrated dataset of spatiotemporal
-and event data in elite soccer*, Scientific Data 12:195, CC-BY, on figshare at
-`doi:10.6084/m9.figshare.28196177`. It is not redistributed here.
-
-**Recommended: local mode.** Download the archive, then set one variable in
-`config.py`:
-
-```python
-IDSSE_LOCAL_DATA_DIR = r"C:\Users\you\Downloads\IDSSE"   # or your path
-```
-
-or export `IDSSE_DATA_DIR` instead of editing the file. With this set the
-project reads that folder and makes no network call: `netguard.py` patches
-`socket.connect` for the run, a missing match is an error naming it rather than
-a download, and every run prints
+## Quick check without raw data
 
 ```
-DATA SOURCE: LOCAL IDSSE (/path/to/IDSSE)
-NETWORK DOWNLOAD: DISABLED
+pip install pandas pyarrow
+python check_results.py
 ```
 
-The folder is read recursively and never written to. Its layout does not matter:
-`step0_inspect_local_data.py` classifies files by opening them, so a flat folder,
-one folder per match, or anything else works, and unrelated files in the same
-folder are ignored.
+This recomputes the network accuracies of Table 9 from the saved predictions.
 
-**Alternative: let floodlight fetch it.** Leave `IDSSE_LOCAL_DATA_DIR` as `None`
-and `floodlight.io.datasets.IDSSEDataset` downloads ~2.4 GB from figshare on
-first use.
+## Contents
 
----
-
-## Running it
-
-```bash
-python step0_inspect_local_data.py --full     # what is in the data folder
-python step1_load.py --all                    # prove every match parses
-python verify/reproduce_all.py --with-data --with-pretrain
-```
-
-The last command runs the whole pipeline and writes
-`work/reproduce_all_report.json` naming each stage, its exit code and duration,
-so a stage that did not run is never presented as having run.
-
-Useful flags: `--only=step23,section8`, `--skip=size_curve`, `--continue` (do not
-stop at the first failure).
-
-For the ten-seed robustness mode on the unstable ablation rows:
-
-```bash
-python step12_ablation.py --robust
-python verify/table4_ablation.py --robust
-```
-
-**Quick mode** (`--quick`, or `PRX_QUICK=1`) shrinks epochs, seeds and grids so
-the plumbing can be exercised in minutes on the synthetic fixture. It is not a
-smaller experiment; its numbers mean nothing about football, and its outputs
-carry `quick-` in the run id so they cannot be mistaken for results.
-
----
-
-## How the results are kept honest
-
-The recurring failure mode in this project's history was numbers from different
-training runs appearing side by side as though they came from one. Four
-mechanisms now prevent that, and all of them fail closed.
-
-**One canonical configuration.** `config.py` ends with a block listing the
-constants that define the run: fit matches, validation match, test matches, lead
-time, epoch cap, early stopping, seeds, architecture, preprocessing,
-augmentation, pretraining. `canonical_config()` returns them as a dict.
-
-**A run id.** `provenance.py` hashes that config, the sample arrays, the raw
-local files and the pretrained encoder into a short id. Every results CSV carries
-`run_id, seed, lead_s, anchor, model_variant, test_match` as its first columns,
-and the verification scripts recompute the id and refuse to report a file that
-does not match:
-
-```
-no predictions for run id 4f2ab9c113. Run step23_canonical.py first.
-```
-
-**One trainer.** `experiment.py` holds the only training function and a
-checkpoint cache keyed on config, lead, anchor, seed and the actual fit arrays.
-The canonical run, the lead sweep, the cross-offset matrix and the ablation share
-the same checkpoint at the canonical offset rather than each training their own.
-
-**Three gates.** `verify/data_provenance.py` checks the parsed matches against
-the frame counts published in the dataset paper *and* against the authors' own
-census in `reference/idsse_reference_counts.json` (1,002,644 frames, 11,137 event
-rows, 5,241 `Play_Pass`, 140 `Play_Cross`); it exits 1 outside quick mode unless
-the verdict is `REAL`. `verify/no_quick_results.py` fails if a quick-mode result
-reaches a paper-facing file. `verify/real_run_summary.py` writes
-`work/REAL_RUN_SUMMARY.md` headed `Valid for paper reporting: YES/NO` with the
-reason.
-
----
-
-## Repository layout
-
-**Shared modules**
-
-| file | holds |
+| Folder in `code_files` | Content |
 |---|---|
-| `config.py` | every setting, including the canonical run definition |
-| `provenance.py` | run ids, fingerprints, run metadata, the stale-result guard |
-| `experiment.py` | the one training function, normaliser, checkpoint cache |
-| `metrics_lib.py` | every metric definition, computed from exported predictions |
-| `probes.py` | the parameter-free probes and the temporal-shape diagnostic |
-| `local_data.py`, `netguard.py` | local-only data loading, no-network enforcement |
-| `providers/` | adapters so the probes can run on another dataset |
+| top level, `providers`, `verify`, `reference` | Pipeline of version 1.0.0. The new code imports its loader, synchroniser and network, and the leakage tests need it. Its own results are superseded. |
+| `revision/phase_01_audit` | Tests for future frames, past-only filters, corrected input tensors |
+| `revision/phase_02_offset_validation` | Pass table, parameter-free probes, selection of the offset without the test match |
+| `revision/phase_03_model_training` | Pretraining, network and baselines, cross-offset test, statistics, predictions for held-out matches |
+| `revision/phase_04_ablation_analysis` | Models without ball or velocity inputs, masking, other filters |
+| `revision/phase_05_validation` | Added settings, number of training matches, temporal-shape diagnostic, ELASTIC and Metrica tests |
+| `revision/paper_figures` | Scripts of the data figures in the paper |
 
-**Pipeline**
+The CSV files in each folder are the result tables. The files `*protocol*` and `phase_05b_plan.md` are the plans, written before the tests they describe. Analyses added later are marked as exploratory.
 
-| step | does |
-|---|---|
-| `step0_inspect_local_data.py` | inspect the local data folder before anything trains |
-| `step1_load.py` – `step5_dataset.py` | load, extract passes, synchronise, filter, build samples |
-| `step7_baselines.py` | random, most-advanced, nearest teammate, gradient boosting |
-| `step8_model.py`, `step9_train.py` | the model; history versus single frame |
-| `step11_pretrain.py` | self-supervised encoder on unlabelled frames |
-| `step12_ablation.py` | seven interventions, typed individual vs composite |
-| `step23_canonical.py` | **the canonical run**: per-pass predictions and metadata |
-| `step24_cross_offset.py` | train-offset × test-offset matrix |
-| `step25_ball_mask.py` | ball masking at inference, no retraining |
-| `step26_flatness_validation.py` | synthetic validation of the diagnostic |
-| `step27_kick_proxy.py` | estimated kick proxy as a second anchor |
-| `step28_masella_probe.py` | passer-facing angle as a one-line probe |
-| `step29_cross_provider.py` | the same probes on a second provider |
-| `step30_size_curve.py` | training size versus intervention gain |
-| `step31_paper_figures.py`, `step32_pitch_figures.py` | figures, all from results files |
+`out_of_fold_predictions.parquet` has one row for each pass, offset and seed (4,226 passes, 5 offsets, 10 seeds) with the probabilities of all candidates.
 
-**Verification** (`verify/`): `reproduce_all.py`, `data_provenance.py`,
-`sample_flow.py`, `section8_results.py`, `table3_sync.py`, `table4_ablation.py`,
-`architecture_checks.py`, `no_quick_results.py`, `real_run_summary.py`.
+## Data
 
-**Outputs**: everything generated lands in `work/` (CSVs, per-pass predictions,
-run metadata, checkpoints) and `figures/`. Neither is tracked.
+No raw data are included. Please get them from their authors.
 
----
+| Data | Source | Place |
+|---|---|---|
+| IDSSE, seven matches | Bassek et al. 2025, doi:10.6084/m9.figshare.28196177, CC BY 4.0 | any folder; set the environment variable `IDSSE_DATA_DIR` |
+| ELASTIC reference times | Kim et al. 2026, doi:10.1145/3799682.3841035, repository of the authors | `revision/phase_05_validation/external_data/elastic` |
+| Metrica sample data | https://github.com/metrica-sports/sample-data | `revision/phase_05_validation/external_data/metrica` |
 
-## Key outputs
+The tables and predictions here are derived from these data. Player and match identifiers are those of the public IDSSE release.
 
-| file | contents |
-|---|---|
-| `work/metrics_predictions_<run_id>.csv` | per-pass logits, probabilities, top-k, rank, hit flags, receiver position — the source of every result-section number |
-| `work/run_metadata.json` | what produced it: config, splits, seeds, selected epoch per seed, parameter count, sample counts |
-| `work/canonical_metrics_summary.csv` | top-1/2/3/5, MRR, mean rank, Brier, ECE, pair-level AUC and AP |
-| `work/paired_tests.csv` | McNemar against each baseline on identical passes |
-| `work/cross_offset_matrix.csv`, `ball_mask_summary.csv` | the dependence experiments |
-| `work/ablation_summary.csv`, `size_curve_summary.csv` | gains with paired seed spread and intervals |
-| `work/REAL_RUN_SUMMARY.md` | the whole run written up, headed valid or not valid for reporting |
+## Run the analysis again
 
----
+The analysis was run on Windows 11 with Python 3.12, PyTorch 2.5.1 (CUDA 12.1) and one RTX 4060 laptop GPU. Other systems were not tested. Install `requirements.txt`, then work in `code_files`:
 
-## Known limitations
+1. `python step1_load.py --all`, `python step2_passes.py`, `python step3_sync.py` write the parsed matches and the synchronised passes to `work`.
+2. `revision/phase_01_audit/code/run_all.ps1`
+3. `revision/phase_02_offset_validation/scripts/run_all.ps1`
+4. In `revision/phase_03_model_training/scripts`: scripts `01` to `04`, then `python run_phase_03.py --resume`, then `14_phase_04_manifest.py`.
+5. In `revision/phase_04_ablation_analysis/scripts`: `01`, `02`, `prepare_filters.py`, then `python run_phase_04.py --resume`.
+6. In `revision/phase_05_validation/scripts`: `python run_phase_05.py --resume`, then `analysis_5a.py`, `figures_5a.py`, `verify_5a.py`. For the external tests: `elastic_match.py`, `elastic_timing.py`, `elastic_models.py`, `metrica_convert.py`, `metrica_eval.py`, `external_analysis.py`.
 
-These are properties of the study, not bugs.
+The comparison with DataBallPy also expects the seven matches in the cache folder of DataBallPy, see `run_04_databallpy.py`.
 
-- **One dataset, one league, one family of synchronisation methods.** The
-  cross-provider comparison is implemented (`providers/pff.py`) but was not run,
-  because the PFF FC World Cup 2022 release was unavailable. This is the most
-  important open question for the argument.
-- **No ground-truth contact time.** Every offset is relative to the emitted
-  frame. The kick proxy in step 27 is an estimate with a filter-induced late bias
-  that fails on 20.5% of passes.
-- **Ball masking is out-of-distribution.** The contrast between two models is
-  interpretable; the absolute drops are not. A retrained ball-free model would be
-  a stronger control and was not run.
-- **Three seeds.** The `--robust` ten-seed mode is implemented but was not
-  executed, so the reported sign instabilities should be confirmed at higher seed
-  counts.
-- **The diagnostic has a stated blind spot.** It separates a step-like leak from
-  a gradual ramp but cannot resolve a gradual rise; step 26 measures where that
-  boundary falls. The earlier version of the rule labelled all three legitimate
-  synthetic cases as leaks, which is why it was replaced.
+A full run trains several thousand small models, about one day of computing on this laptop. Training stops and resumes without a change in the result. Another GPU, driver or PyTorch version can change the last digits.
 
----
+The tests in the `tests` folders run with pytest on the CPU (`P3_DEVICE=cpu`). Most of them need the raw data and the files written by the steps above.
 
-## Citation
+## Not included
 
-If you use this code or its findings:
+Raw data, cached tensors, model weights, the predictions of the ablation runs, and the scripts that wrote internal reports. Some tables and plans name these files.
 
-```bibtex
-@article{singh2026synchronisation,
-  author  = {Singh, Ranjit},
-  title   = {What Synchronisation Costs a Pass-Receiver Model:
-             A Leakage Audit on a Seven-Match Public Dataset},
-  journal = {[under review]},
-  year    = {2026}
-}
-```
+## Licence and citation
 
-Please also cite the dataset:
-
-```bibtex
-@article{bassek2025idsse,
-  author  = {Bassek, Manuel and Rein, Robert and Weber, Hendrik and Memmert, Daniel},
-  title   = {An integrated dataset of spatiotemporal and event data in elite soccer},
-  journal = {Scientific Data},
-  volume  = {12},
-  pages   = {195},
-  year    = {2025},
-  doi     = {10.1038/s41597-025-04505-y}
-}
-```
-
----
-
-## Licence
-
-Code: [MIT](LICENSE). The IDSSE dataset is CC-BY 4.0 and is not redistributed
-here; obtain it from figshare and cite the authors.
-
----
-
-## Acknowledgements
-
-Thanks to the IDSSE authors for releasing full-match tracking and event data
-under an open licence, without which this audit would not have been possible,
-and for publishing the companion code whose descriptive statistics are used here
-as an independent check on parsing.
+Code: MIT, see `LICENSE`. To cite this version, see `CITATION.cff` and the DOI on Zenodo.

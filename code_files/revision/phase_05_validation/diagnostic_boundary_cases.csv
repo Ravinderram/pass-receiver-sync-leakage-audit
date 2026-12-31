@@ -1,0 +1,25 @@
+﻿boundary,side,expected,label,legacy,rise,share,mean_excess,profile,as_expected
+rise tolerance 0.03 (rise must be larger),below,flat_at_yardstick,flat_at_yardstick,ok,0.029998999999999998,,0.0023076153846153845,0 0 0 0 0 0 0 0 0 0 0 0 0.029999,True
+rise tolerance 0.03 (rise must be larger),at,flat_at_yardstick,flat_at_yardstick,ok,0.03,,0.0023076923076923075,0 0 0 0 0 0 0 0 0 0 0 0 0.03,True
+rise tolerance 0.03 (rise must be larger),above,localised_rise,localised_rise,ok,0.030001,1.0,0.002307769230769231,0 0 0 0 0 0 0 0 0 0 0 0 0.030001,True
+fall tolerance -0.03 (rise must be smaller),below,falling,falling,ok,-0.030001,,-0.002307769230769231,0 0 0 0 0 0 0 0 0 0 0 0 -0.030001,True
+fall tolerance -0.03 (rise must be smaller),at,flat_at_yardstick,flat_at_yardstick,ok,-0.03,,-0.0023076923076923075,0 0 0 0 0 0 0 0 0 0 0 0 -0.03,True
+fall tolerance -0.03 (rise must be smaller),above,flat_at_yardstick,flat_at_yardstick,ok,-0.029998999999999998,,-0.0023076153846153845,0 0 0 0 0 0 0 0 0 0 0 0 -0.029999,True
+margin 0.04 (mean excess must be larger),below,flat_at_yardstick,flat_at_yardstick,ok,0.0,,0.039999,0.039999 0.039999 0.039999 0.039999 0.039999 0.039999 0.039999 0.039999 0.039999 0.039999 0.039999 0.039999 0.039999,True
+margin 0.04 (mean excess must be larger),at,flat_at_yardstick,flat_at_yardstick,ok,0.0,,0.039999999999999994,0.04 0.04 0.04 0.04 0.04 0.04 0.04 0.04 0.04 0.04 0.04 0.04 0.04,True
+margin 0.04 (mean excess must be larger),above,flat_above_yardstick,flat_above_yardstick,ok,0.0,,0.040001,0.040001 0.040001 0.040001 0.040001 0.040001 0.040001 0.040001 0.040001 0.040001 0.040001 0.040001 0.040001 0.040001,True
+share 0.70 (share must be at least),below,gradual_rise,gradual_rise,leak,1.0,0.6999989999999999,0.19230807692307694,0 0 0 0 0 0 0 0.300001 0.300001 0.300001 0.300001 0.300001 1,True
+share 0.70 (share must be at least),at,localised_rise,localised_rise,leak,1.0,0.7,0.19230769230769232,0 0 0 0 0 0 0 0.3 0.3 0.3 0.3 0.3 1,True
+share 0.70 (share must be at least),above,localised_rise,localised_rise,leak,1.0,0.700001,0.1923073076923077,0 0 0 0 0 0 0 0.299999 0.299999 0.299999 0.299999 0.299999 1,True
+legacy: rise of the probe 0.10,below,ok,localised_rise,ok,0.099999,1.0,0.00769223076923077,0 0 0 0 0 0 0 0 0 0 0 0 0.099999,True
+legacy: rise of the probe 0.10,at,ok,localised_rise,ok,0.1,1.0,0.007692307692307693,0 0 0 0 0 0 0 0 0 0 0 0 0.1,True
+legacy: rise of the probe 0.10,above,leak,localised_rise,leak,0.100001,1.0,0.007692384615384616,0 0 0 0 0 0 0 0 0 0 0 0 0.100001,True
+legacy: final excess 0.12,below,ok,flat_above_yardstick,ok,-1.3877787807814457e-17,,0.11999899999999998,0.119999 0.119999 0.119999 0.119999 0.119999 0.119999 0.119999 0.119999 0.119999 0.119999 0.119999 0.119999 0.119999,True
+legacy: final excess 0.12,at,ok,flat_above_yardstick,ok,0.0,,0.12000000000000004,0.12 0.12 0.12 0.12 0.12 0.12 0.12 0.12 0.12 0.12 0.12 0.12 0.12,True
+legacy: final excess 0.12,above,leak,flat_above_yardstick,leak,1.3877787807814457e-17,,0.12000100000000001,0.120001 0.120001 0.120001 0.120001 0.120001 0.120001 0.120001 0.120001 0.120001 0.120001 0.120001 0.120001 0.120001,True
+rounding: 0.33 - 0.30 with tolerance 0.03,at,flat_at_yardstick,localised_rise,ok,0.030000000000000027,1.0,0.0023076923076923096,"probe 0.30, last step 0.33; yardstick 0.30",False
+denominator: rise exactly 0,at,flat_at_yardstick,flat_at_yardstick,ok,0.0,,0.0,0 0 0 0 0 0 0 0 0 0 0 0 0,True
+denominator: negative rise,below,falling,falling,ok,-0.20000000000000004,,0.18461538461538465,0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0.2 0,True
+"hump in the middle, no total rise",other,flat_above_yardstick,flat_above_yardstick,ok,0.0,,0.15384615384615385,0 0 0 0 0.4 0.4 0.4 0.4 0.4 0 0 0 0,True
+"early peak, then fall, small total rise (share below 0)",other,gradual_rise,gradual_rise,leak,0.2,-1.4999999999999998,0.13076923076923078,0 0 0 0 0 0 0 0.5 0.5 0.5 0 0 0.2,True
+dip before the last quarter (share above 1),other,localised_rise,localised_rise,leak,0.09999999999999999,2.0000000000000004,0.08461538461538462,0.1 0.1 0.1 0.1 0.1 0.1 0.1 0 0 0 0.1 0.1 0.2,True

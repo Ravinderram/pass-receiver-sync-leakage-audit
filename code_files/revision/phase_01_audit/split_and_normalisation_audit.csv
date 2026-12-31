@@ -1,0 +1,26 @@
+﻿check,finding,evidence,status
+match-level separation,each match is in exactly one split,"fit=['J03WPY', 'J03WOH', 'J03WQQ', 'J03WOY']; validation=J03WR9; test=['J03WMX', 'J03WN1']; 7 distinct of 7",PASS
+sample counts,"{'fit': 2398, 'validation': 655, 'test': 1176}","manuscript 2,398 / 655 / 1,176",PASS
+pass rows belong to their match,every sample row points to a pass of the same match,4229 samples checked,PASS
+duplicate tensors,"0 identical tensors in different matches, 8 within a match","hash of all 4,229 canonical tensors",PASS
+duplicate pass events,0 exact duplicates; 108 passes share a synchronised frame with another pass of the same match,"passes_synced.csv, all 4,230 rows",PASS
+team overlap across splits,test teams never appear in fit or validation; one team is in all fit and validation matches,"{'Fortuna Duesseldorf': ['J03WPY', 'J03WOH', 'J03WQQ', 'J03WOY', 'J03WR9']}",PASS
+"normaliser, seed 0",stored statistics equal those recomputed from the four fit matches,max difference to fit-only 0.00e+00; to all-seven-match statistics 5.87e-01,PASS
+"checkpoint selection, seed 0",selected epoch is the first maximum of VALIDATION top-1,"stored epoch 26, argmax validation 26, argmax test 33; test top-1 at selected epoch 0.6539, best test epoch 0.6641",PASS
+"early stopping, seed 0",training stopped 8 epochs after the last validation improvement,"epochs run 35, last improvement 26",PASS
+parameter count,35909 values in the stored state,"manuscript 35,909",PASS
+"normaliser, seed 1",stored statistics equal those recomputed from the four fit matches,max difference to fit-only 0.00e+00; to all-seven-match statistics 5.87e-01,PASS
+"checkpoint selection, seed 1",selected epoch is the first maximum of VALIDATION top-1,"stored epoch 41, argmax validation 41, argmax test 32; test top-1 at selected epoch 0.6505, best test epoch 0.6599",PASS
+"early stopping, seed 1",training stopped 8 epochs after the last validation improvement,"epochs run 50, last improvement 41",PASS
+"normaliser, seed 2",stored statistics equal those recomputed from the four fit matches,max difference to fit-only 0.00e+00; to all-seven-match statistics 5.87e-01,PASS
+"checkpoint selection, seed 2",selected epoch is the first maximum of VALIDATION top-1,"stored epoch 40, argmax validation 40, argmax test 45; test top-1 at selected epoch 0.6641, best test epoch 0.6667",PASS
+"early stopping, seed 2",training stopped 8 epochs after the last validation improvement,"epochs run 49, last improvement 40",PASS
+self-supervised pretraining,pretraining windows come from the four fit matches only,"['J03WPY', 'J03WOH', 'J03WQQ', 'J03WOY']",PASS
+augmentation,"mirror flips y and vy only, applied after the split to fit samples (and to inputs at test time)",other features unchanged: True,PASS
+receiver identity in the input,0 of 1176 tensors changed when the recipient was swapped for another team-mate,"test matches, label changed for every pass",PASS
+candidate ordering,team-mates in ascending teamsheet slot; order does not depend on the receiver,most frequent fit class 7 is right on 0.108 of test passes (chance about 0.100),PASS
+per-epoch test monitoring,test accuracy was computed every epoch and written to canonical_history.csv; it enters no decision inside the canonical run,experiment.fit_model: selection and patience use val_top1 only,PASS
+choice of the 0.4 s offset,"chosen on held-out test match J03WMX, not on training or validation data","config.py of the three earlier project versions (25 Aug to 9 Sep 2026): 'Measured on J03WMX, the ball-direction shortcut decays to the level of the nearest-teammate baseline by about 0.36 s of lead, so we use 0.4 s'; the comment was reworded in version 5; Table 7 of the paper is computed on the two test matches",FAIL
+test accuracy during development,early stopping was introduced after test-match curves had been inspected,"CHANGELOG.md lines 97-132: test accuracy 0.693 at about epoch 20, 0.654 at epoch 40 on J03WMX",FAIL
+pretraining inputs,the pretraining windows use the same non-causal filtered data,step11_pretrain.py reads clean_<match>.npz; only fit matches,FAIL
+pretraining normaliser,"pretraining pools players and ball in one normaliser, fine-tuning uses two","step11_pretrain.py against experiment.fit_normaliser; inconsistency, not leakage",PASS WITH NOTE
